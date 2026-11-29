@@ -8959,6 +8959,34 @@
           }
         }
       ]
+    },
+    {
+      "observedAt": "2026-11-29T07:31:29.468Z",
+      "changes": [
+        {
+          "type": "changed",
+          "id": "127",
+          "title": "1PC  多功能  健身收纳包",
+          "before": {
+            "active": true,
+            "priceMinCny": 30.5,
+            "priceMaxCny": 30.5,
+            "weightMinG": 565,
+            "weightMaxG": 565,
+            "score": 50,
+            "status": "谨慎评估"
+          },
+          "after": {
+            "active": true,
+            "priceMinCny": 30.5,
+            "priceMaxCny": 30.5,
+            "weightMinG": 565,
+            "weightMaxG": 565,
+            "score": 50,
+            "status": "谨慎评估"
+          }
+        }
+      ]
     }
   ]
 }
