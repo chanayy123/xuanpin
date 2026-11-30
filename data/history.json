@@ -8987,6 +8987,48 @@
           }
         }
       ]
+    },
+    {
+      "observedAt": "2026-11-30T08:27:41.759Z",
+      "changes": [
+        {
+          "type": "added",
+          "id": "129",
+          "title": "1PC 涤纶 行李箱套（图案对称）",
+          "after": {
+            "active": true,
+            "priceMinCny": 12,
+            "priceMaxCny": 15.3,
+            "weightMinG": 130,
+            "weightMaxG": 280,
+            "score": 74,
+            "status": "普通测款"
+          }
+        },
+        {
+          "type": "changed",
+          "id": "4",
+          "title": "1PC  涤纶  抽绳背包",
+          "before": {
+            "active": true,
+            "priceMinCny": 5,
+            "priceMaxCny": 6.8,
+            "weightMinG": 33,
+            "weightMaxG": 59,
+            "score": 100,
+            "status": "可优先测款"
+          },
+          "after": {
+            "active": true,
+            "priceMinCny": 5,
+            "priceMaxCny": 6.8,
+            "weightMinG": 33,
+            "weightMaxG": 59,
+            "score": 100,
+            "status": "可优先测款"
+          }
+        }
+      ]
     }
   ]
 }

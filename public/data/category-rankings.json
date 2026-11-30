@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T07:31:29.581Z",
-  "catalogGeneratedAt": "2026-11-29T07:31:14.107Z",
-  "catalogObservedAt": "2026-11-29T07:31:29.468Z",
-  "catalogHash": "2f8ee2368dda3312e97e3386dd6a891d1dc3f094594e96bf8ba41ece2209889a",
+  "generatedAt": "2026-11-30T08:27:41.913Z",
+  "catalogGeneratedAt": "2026-11-30T08:27:29.325Z",
+  "catalogObservedAt": "2026-11-30T08:27:41.759Z",
+  "catalogHash": "52dce88833966275cf8157059e33462ada7dffcfc8cb07f7c771fd31ec4eb4a9",
   "scope": {
     "title": "现有供应目录的品类初测优先级",
     "market": "目标市场：Temu 美国站；排名未计入未经核实的市场销量",
     "source": "https://taojinchuhai.cn/merchant/selection",
-    "sourceProductCount": 111,
-    "activeProductCount": 111,
-    "currentObservedProductCount": 111,
+    "sourceProductCount": 112,
+    "activeProductCount": 112,
+    "currentObservedProductCount": 112,
     "awaitingPresenceReviewCount": 0,
     "categoryCount": 51,
-    "coveredProductCount": 111,
+    "coveredProductCount": 112,
     "inactiveExcludedCount": 0,
     "uniqueSourceLeafCount": 78,
     "purpose": "先决定最值得打样和验证的品类；不是最终销量或利润排名"
@@ -831,7 +831,7 @@
     "controlCount": 1,
     "reviewCount": 4,
     "needsDataCount": 10,
-    "productCount": 111,
+    "productCount": 112,
     "categoryCount": 51,
     "marketVerifiedCategoryCount": 0,
     "salesAnalysisReady": false,
@@ -850,9 +850,9 @@
   },
   "comparison": {
     "available": true,
-    "previousGeneratedAt": "2026-11-28T07:52:37.948Z",
-    "previousCatalogObservedAt": "2026-11-28T07:52:37.791Z",
-    "previousCatalogHash": "0be18972825835b5c72baacc63cce01459e8586521e5fc05dcc559e1933ea4b7",
+    "previousGeneratedAt": "2026-11-29T07:31:29.581Z",
+    "previousCatalogObservedAt": "2026-11-29T07:31:29.468Z",
+    "previousCatalogHash": "2f8ee2368dda3312e97e3386dd6a891d1dc3f094594e96bf8ba41ece2209889a",
     "basis": "与严格早于今天（上海时区）的上一有效采集日基线比较；仅模型版本、策略权重和运营判断相同时可比。首日或切换口径不倒算变化。"
   },
   "methodology": {
@@ -2083,7 +2083,7 @@
       "recommendedProducts": [
         {
           "id": "4",
-          "title": "1PC  涤纶  休闲健身束口袋",
+          "title": "1PC  涤纶  抽绳背包",
           "sourceUrl": "https://taojinchuhai.cn/merchant/selection/goods/4",
           "image": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/08/10/e1051f70-ba3e-4ed4-ab2a-80435ceecad0.png",
           "sourceCategory": {
@@ -2225,7 +2225,7 @@
       "products": [
         {
           "id": "4",
-          "title": "1PC  涤纶  休闲健身束口袋",
+          "title": "1PC  涤纶  抽绳背包",
           "sourceUrl": "https://taojinchuhai.cn/merchant/selection/goods/4",
           "image": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/08/10/e1051f70-ba3e-4ed4-ab2a-80435ceecad0.png",
           "sourceCategory": {
@@ -11394,7 +11394,7 @@
       "rank": 18,
       "score": 77.8,
       "status": "candidate",
-      "productCount": 1,
+      "productCount": 2,
       "sourceCategories": [
         {
           "id": "274",
@@ -11402,54 +11402,55 @@
         }
       ],
       "productIds": [
-        "48"
+        "48",
+        "129"
       ],
       "isControl": false,
       "confidence": {
         "supplyCoveragePct": 100,
         "marketCoveragePct": 0,
         "label": "供应资料覆盖率；市场证据未验证",
-        "sampleSize": 1
+        "sampleSize": 2
       },
       "dimensions": {
         "workflowFit": {
           "score": 82,
           "weight": 30,
-          "knownCount": 1,
-          "totalCount": 1,
-          "scoredProductCount": 1,
+          "knownCount": 2,
+          "totalCount": 2,
+          "scoredProductCount": 2,
           "basis": "运营先验 + 目录字段；逐商品得分的中位数"
         },
         "costEfficiency": {
           "score": 75,
           "weight": 25,
-          "knownCount": 1,
-          "totalCount": 1,
-          "scoredProductCount": 1,
+          "knownCount": 2,
+          "totalCount": 2,
+          "scoredProductCount": 2,
           "basis": "逐商品选定SKU/发货字段的得分中位数"
         },
         "logistics": {
           "score": 90,
           "weight": 20,
-          "knownCount": 1,
-          "totalCount": 1,
-          "scoredProductCount": 1,
+          "knownCount": 2,
+          "totalCount": 2,
+          "scoredProductCount": 2,
           "basis": "逐商品选定SKU/发货字段的得分中位数"
         },
         "operations": {
           "score": 57,
           "weight": 20,
-          "knownCount": 1,
-          "totalCount": 1,
-          "scoredProductCount": 1,
+          "knownCount": 2,
+          "totalCount": 2,
+          "scoredProductCount": 2,
           "basis": "运营先验 + 目录字段；逐商品得分的中位数"
         },
         "fulfillment": {
           "score": 100,
           "weight": 5,
-          "knownCount": 1,
-          "totalCount": 1,
-          "scoredProductCount": 1,
+          "knownCount": 2,
+          "totalCount": 2,
+          "scoredProductCount": 2,
           "basis": "逐商品选定SKU/发货字段的得分中位数"
         }
       },
@@ -11460,7 +11461,7 @@
       ],
       "risks": [
         "箱型、把手位置与拉伸后的印花表现未知",
-        "当前只有1款供应商品；不能代表整个市场或供应商多样性",
+        "覆盖当前来源 2 款，均来自同一目录，供应商独立性未核验",
         "需求、竞争、真实核价与利润证据未齐，不作为销量或盈利预测"
       ],
       "nextSteps": [
@@ -11601,6 +11602,167 @@
           "skuCount": 4,
           "delivery": "24小时发货",
           "craft": "热转印",
+          "material": "涤纶",
+          "score": 77.8,
+          "components": {
+            "workflowFit": 82,
+            "costEfficiency": 75,
+            "logistics": 90,
+            "operations": 57,
+            "fulfillment": 100
+          },
+          "supplyCoveragePct": 100,
+          "coverageSignals": {
+            "skuPrice": true,
+            "skuWeight": true,
+            "skuDimensions": true,
+            "craft": true,
+            "source": true,
+            "delivery": true
+          },
+          "observedCurrent": true,
+          "status": "candidate",
+          "reasons": [
+            "同SKU供货价 ¥12",
+            "同SKU物流参考重 130g",
+            "源站承诺24小时发货"
+          ],
+          "risks": [
+            "SKU套数未明确识别，报价按该SKU整包记录，不折算单件"
+          ]
+        },
+        {
+          "id": "129",
+          "title": "1PC 涤纶 行李箱套（图案对称）",
+          "sourceUrl": "https://taojinchuhai.cn/merchant/selection/goods/129",
+          "image": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/11/30/21b212a7-94c5-45fe-a969-0e4ae0abc775.jpeg",
+          "sourceCategory": {
+            "id": "274",
+            "name": "行李箱套"
+          },
+          "selectedSku": {
+            "id": "410",
+            "supplyPriceCny": 12,
+            "weightG": 130,
+            "dimensions": {
+              "lengthCm": 24,
+              "widthCm": 23,
+              "heightCm": 1
+            },
+            "volumetricWeightG": 110.4,
+            "referenceWeightG": 130,
+            "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+            "specs": [
+              {
+                "name": "尺码",
+                "value": "S"
+              }
+            ],
+            "specLabel": "尺码：S",
+            "packUnits": null
+          },
+          "skus": [
+            {
+              "id": "410",
+              "supplyPriceCny": 12,
+              "weightG": 130,
+              "dimensions": {
+                "lengthCm": 24,
+                "widthCm": 23,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 110.4,
+              "referenceWeightG": 130,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "尺码",
+                  "value": "S"
+                }
+              ],
+              "specLabel": "尺码：S",
+              "packUnits": null
+            },
+            {
+              "id": "411",
+              "supplyPriceCny": 13,
+              "weightG": 170,
+              "dimensions": {
+                "lengthCm": 24,
+                "widthCm": 23,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 110.4,
+              "referenceWeightG": 170,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "尺码",
+                  "value": "M"
+                }
+              ],
+              "specLabel": "尺码：M",
+              "packUnits": null
+            },
+            {
+              "id": "412",
+              "supplyPriceCny": 14.3,
+              "weightG": 230,
+              "dimensions": {
+                "lengthCm": 24,
+                "widthCm": 23,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 110.4,
+              "referenceWeightG": 230,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "尺码",
+                  "value": "L"
+                }
+              ],
+              "specLabel": "尺码：L",
+              "packUnits": null
+            },
+            {
+              "id": "413",
+              "supplyPriceCny": 15.3,
+              "weightG": 280,
+              "dimensions": {
+                "lengthCm": 24,
+                "widthCm": 23,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 110.4,
+              "referenceWeightG": 280,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "尺码",
+                  "value": "XL"
+                }
+              ],
+              "specLabel": "尺码：XL",
+              "packUnits": null
+            }
+          ],
+          "selectedSkuPolicy": "最便宜的完整SKU；价格、实重、尺寸始终对应同一SKU。无完整SKU则只展示已有字段。",
+          "priceRangeCny": {
+            "min": 12,
+            "median": 13.65,
+            "max": 15.3,
+            "count": 4
+          },
+          "weightRangeG": {
+            "min": 130,
+            "median": 200,
+            "max": 280,
+            "count": 4
+          },
+          "skuCount": 4,
+          "delivery": "24小时发货",
+          "craft": "热成印",
           "material": "涤纶",
           "score": 77.8,
           "components": {
@@ -11792,6 +11954,167 @@
           "risks": [
             "SKU套数未明确识别，报价按该SKU整包记录，不折算单件"
           ]
+        },
+        {
+          "id": "129",
+          "title": "1PC 涤纶 行李箱套（图案对称）",
+          "sourceUrl": "https://taojinchuhai.cn/merchant/selection/goods/129",
+          "image": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/11/30/21b212a7-94c5-45fe-a969-0e4ae0abc775.jpeg",
+          "sourceCategory": {
+            "id": "274",
+            "name": "行李箱套"
+          },
+          "selectedSku": {
+            "id": "410",
+            "supplyPriceCny": 12,
+            "weightG": 130,
+            "dimensions": {
+              "lengthCm": 24,
+              "widthCm": 23,
+              "heightCm": 1
+            },
+            "volumetricWeightG": 110.4,
+            "referenceWeightG": 130,
+            "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+            "specs": [
+              {
+                "name": "尺码",
+                "value": "S"
+              }
+            ],
+            "specLabel": "尺码：S",
+            "packUnits": null
+          },
+          "skus": [
+            {
+              "id": "410",
+              "supplyPriceCny": 12,
+              "weightG": 130,
+              "dimensions": {
+                "lengthCm": 24,
+                "widthCm": 23,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 110.4,
+              "referenceWeightG": 130,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "尺码",
+                  "value": "S"
+                }
+              ],
+              "specLabel": "尺码：S",
+              "packUnits": null
+            },
+            {
+              "id": "411",
+              "supplyPriceCny": 13,
+              "weightG": 170,
+              "dimensions": {
+                "lengthCm": 24,
+                "widthCm": 23,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 110.4,
+              "referenceWeightG": 170,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "尺码",
+                  "value": "M"
+                }
+              ],
+              "specLabel": "尺码：M",
+              "packUnits": null
+            },
+            {
+              "id": "412",
+              "supplyPriceCny": 14.3,
+              "weightG": 230,
+              "dimensions": {
+                "lengthCm": 24,
+                "widthCm": 23,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 110.4,
+              "referenceWeightG": 230,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "尺码",
+                  "value": "L"
+                }
+              ],
+              "specLabel": "尺码：L",
+              "packUnits": null
+            },
+            {
+              "id": "413",
+              "supplyPriceCny": 15.3,
+              "weightG": 280,
+              "dimensions": {
+                "lengthCm": 24,
+                "widthCm": 23,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 110.4,
+              "referenceWeightG": 280,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "尺码",
+                  "value": "XL"
+                }
+              ],
+              "specLabel": "尺码：XL",
+              "packUnits": null
+            }
+          ],
+          "selectedSkuPolicy": "最便宜的完整SKU；价格、实重、尺寸始终对应同一SKU。无完整SKU则只展示已有字段。",
+          "priceRangeCny": {
+            "min": 12,
+            "median": 13.65,
+            "max": 15.3,
+            "count": 4
+          },
+          "weightRangeG": {
+            "min": 130,
+            "median": 200,
+            "max": 280,
+            "count": 4
+          },
+          "skuCount": 4,
+          "delivery": "24小时发货",
+          "craft": "热成印",
+          "material": "涤纶",
+          "score": 77.8,
+          "components": {
+            "workflowFit": 82,
+            "costEfficiency": 75,
+            "logistics": 90,
+            "operations": 57,
+            "fulfillment": 100
+          },
+          "supplyCoveragePct": 100,
+          "coverageSignals": {
+            "skuPrice": true,
+            "skuWeight": true,
+            "skuDimensions": true,
+            "craft": true,
+            "source": true,
+            "delivery": true
+          },
+          "observedCurrent": true,
+          "status": "candidate",
+          "reasons": [
+            "同SKU供货价 ¥12",
+            "同SKU物流参考重 130g",
+            "源站承诺24小时发货"
+          ],
+          "risks": [
+            "SKU套数未明确识别，报价按该SKU整包记录，不折算单件"
+          ]
         }
       ],
       "stats": {
@@ -11799,28 +12122,28 @@
           "min": 12,
           "median": 13.65,
           "max": 15.3,
-          "count": 4
+          "count": 8
         },
         "referenceWeightG": {
           "min": 130,
           "median": 200,
           "max": 280,
-          "count": 4
+          "count": 8
         },
         "entrySupplyPriceCny": {
           "min": 12,
           "median": 12,
           "max": 12,
-          "count": 1
+          "count": 2
         },
         "entryReferenceWeightG": {
           "min": 130,
           "median": 130,
           "max": 130,
-          "count": 1
+          "count": 2
         },
-        "skuCount": 4,
-        "validQuoteSkuCount": 4
+        "skuCount": 8,
+        "validQuoteSkuCount": 8
       },
       "marketEvidence": {
         "demand": null,

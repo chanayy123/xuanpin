@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "source": "https://taojinchuhai.cn/merchant/selection",
-  "sourceTotal": 111,
-  "activeCount": 111,
-  "generatedAt": "2026-11-29T07:31:14.107Z",
-  "catalogHash": "2f8ee2368dda3312e97e3386dd6a891d1dc3f094594e96bf8ba41ece2209889a",
+  "sourceTotal": 112,
+  "activeCount": 112,
+  "generatedAt": "2026-11-30T08:27:29.325Z",
+  "catalogHash": "52dce88833966275cf8157059e33462ada7dffcfc8cb07f7c771fd31ec4eb4a9",
   "categories": [
     {
       "nodeType": "ALL",
@@ -14,7 +14,7 @@
       "categoryPath": null,
       "sort": 0,
       "favoriteCount": 0,
-      "goodsCount": 111,
+      "goodsCount": 112,
       "children": []
     },
     {
@@ -1449,7 +1449,7 @@
       "categoryPath": "95",
       "sort": 4,
       "favoriteCount": 0,
-      "goodsCount": 28,
+      "goodsCount": 29,
       "children": [
         {
           "nodeType": "CATEGORY",
@@ -1459,7 +1459,7 @@
           "categoryPath": "95,96",
           "sort": 0,
           "favoriteCount": 0,
-          "goodsCount": 14,
+          "goodsCount": 15,
           "children": [
             {
               "nodeType": "CATEGORY",
@@ -1568,7 +1568,7 @@
               "categoryPath": "95,96,274",
               "sort": 8,
               "favoriteCount": 0,
-              "goodsCount": 1,
+              "goodsCount": 2,
               "children": []
             }
           ]
@@ -2998,6 +2998,159 @@
     }
   ],
   "products": [
+    {
+      "id": "129",
+      "title": "1PC 涤纶 行李箱套（图案对称）",
+      "category": {
+        "id": "274",
+        "name": "行李箱套",
+        "breadcrumbs": [
+          {
+            "id": "95",
+            "name": "箱包配饰"
+          },
+          {
+            "id": "96",
+            "name": "包袋"
+          },
+          {
+            "id": "274",
+            "name": "行李箱套"
+          }
+        ]
+      },
+      "platforms": [
+        "Temu"
+      ],
+      "price": {
+        "minCny": 12,
+        "maxCny": 15.3,
+        "currency": "CNY"
+      },
+      "weight": {
+        "minG": 130,
+        "maxG": 280
+      },
+      "delivery": {
+        "code": 0,
+        "text": "24小时发货"
+      },
+      "warehouse": "义乌仓自送",
+      "material": "涤纶",
+      "craft": "热成印",
+      "customizable": false,
+      "origin": "浙江省",
+      "images": [
+        "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/11/30/21b212a7-94c5-45fe-a969-0e4ae0abc775.jpeg",
+        "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/11/30/f9d40687-2a36-49ae-a7e6-f29143c7341f.jpeg",
+        "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/11/30/1ae813c7-214a-4fa8-9856-267b88ebcf78.jpeg",
+        "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/11/30/dc4f541d-2bc1-4f6e-ad87-5e38d232face.jpeg",
+        "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/11/30/7fa34a47-b9e5-4120-9dd6-3f3375a54170.jpeg"
+      ],
+      "skus": [
+        {
+          "id": "410",
+          "supplyPriceCny": 12,
+          "costPriceCny": 12,
+          "weightG": 130,
+          "dimensions": {
+            "lengthCm": 24,
+            "widthCm": 23,
+            "heightCm": 1
+          },
+          "specs": [
+            {
+              "name": "尺码",
+              "value": "S"
+            }
+          ]
+        },
+        {
+          "id": "411",
+          "supplyPriceCny": 13,
+          "costPriceCny": 13,
+          "weightG": 170,
+          "dimensions": {
+            "lengthCm": 24,
+            "widthCm": 23,
+            "heightCm": 1
+          },
+          "specs": [
+            {
+              "name": "尺码",
+              "value": "M"
+            }
+          ]
+        },
+        {
+          "id": "412",
+          "supplyPriceCny": 14.3,
+          "costPriceCny": 14.3,
+          "weightG": 230,
+          "dimensions": {
+            "lengthCm": 24,
+            "widthCm": 23,
+            "heightCm": 1
+          },
+          "specs": [
+            {
+              "name": "尺码",
+              "value": "L"
+            }
+          ]
+        },
+        {
+          "id": "413",
+          "supplyPriceCny": 15.3,
+          "costPriceCny": 15.3,
+          "weightG": 280,
+          "dimensions": {
+            "lengthCm": 24,
+            "widthCm": 23,
+            "heightCm": 1
+          },
+          "specs": [
+            {
+              "name": "尺码",
+              "value": "XL"
+            }
+          ]
+        }
+      ],
+      "sourceUrl": "https://taojinchuhai.cn/merchant/selection/goods/129",
+      "active": true,
+      "missingRuns": 0,
+      "assessment": {
+        "score": 74,
+        "status": "普通测款",
+        "confidence": 100,
+        "breakdown": {
+          "completeness": 15,
+          "logistics": 12,
+          "fulfillment": 15,
+          "testCost": 9,
+          "differentiation": 8,
+          "compliance": 15
+        },
+        "chargeableMaxG": 280,
+        "reasons": [
+          "24 小时发货",
+          "价格、重量、尺寸、类目和 SKU 数据完整"
+        ],
+        "risks": [
+          "最大计费重量约 280g，需重点核算物流",
+          "最低供货价 ¥12，测试预算相对较高",
+          "源站资料不足以证明明显的差异化能力"
+        ],
+        "marketEvidence": null,
+        "marketPriceUsd": null,
+        "demandSignal": null,
+        "competitionSignal": null,
+        "estimatedMargin": null
+      },
+      "firstSeenAt": "2026-11-30T08:27:29.325Z",
+      "lastChangedAt": "2026-11-30T08:27:29.325Z"
+    },
     {
       "id": "127",
       "title": "1PC  多功能  健身收纳包",
@@ -17168,7 +17321,7 @@
     },
     {
       "id": "4",
-      "title": "1PC  涤纶  休闲健身束口袋",
+      "title": "1PC  涤纶  抽绳背包",
       "category": {
         "id": "97",
         "name": "束口袋",
@@ -17302,7 +17455,7 @@
         "estimatedMargin": null
       },
       "firstSeenAt": "2026-08-30T14:37:28.106Z",
-      "lastChangedAt": "2026-11-18T07:31:41.420Z"
+      "lastChangedAt": "2026-11-30T08:27:29.325Z"
     },
     {
       "id": "3",

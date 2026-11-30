@@ -10,7 +10,7 @@
       "categoryPath": null,
       "sort": 0,
       "favoriteCount": 0,
-      "goodsCount": 111,
+      "goodsCount": 112,
       "children": []
     },
     {
@@ -1445,7 +1445,7 @@
       "categoryPath": "95",
       "sort": 4,
       "favoriteCount": 0,
-      "goodsCount": 28,
+      "goodsCount": 29,
       "children": [
         {
           "nodeType": "CATEGORY",
@@ -1455,7 +1455,7 @@
           "categoryPath": "95,96",
           "sort": 0,
           "favoriteCount": 0,
-          "goodsCount": 14,
+          "goodsCount": 15,
           "children": [
             {
               "nodeType": "CATEGORY",
@@ -1564,7 +1564,7 @@
               "categoryPath": "95,96,274",
               "sort": 8,
               "favoriteCount": 0,
-              "goodsCount": 1,
+              "goodsCount": 2,
               "children": []
             }
           ]
@@ -2993,8 +2993,8 @@
       ]
     }
   ],
-  "timestamp": "2026-11-29 15:31:15",
-  "traceId": "193d50e0c2c3476b89eafd87d49e207f",
+  "timestamp": "2026-11-30 16:27:30",
+  "traceId": "2805256302ad476f9581f96ede785552",
   "failed": false,
   "success": true
 }

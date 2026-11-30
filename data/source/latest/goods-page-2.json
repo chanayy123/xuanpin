@@ -4,8 +4,32 @@
   "data": {
     "pageNo": 2,
     "pageSize": 100,
-    "total": 111,
+    "total": 112,
     "records": [
+      {
+        "goodsId": 16,
+        "goodsTitle": "1PC   涤纶  走廊毯",
+        "status": 1,
+        "coverImageUrl": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/10/27/b253e48a-4d72-4a27-a73a-db8182857263.png",
+        "carouselImageUrl": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/10/26/f2bb21b9-d1dc-476a-b670-130c008d8b92.jpg",
+        "priceMin": 24,
+        "priceMax": 52.6,
+        "weightMin": 660,
+        "weightMax": 1100,
+        "deliveryTime": 0,
+        "deliveryTimeText": "24小时发货",
+        "selfDeliveryWarehouse": 1,
+        "selfDeliveryWarehouseText": "义乌仓自送",
+        "platformIds": [
+          1
+        ],
+        "platformNames": [
+          "Temu"
+        ],
+        "multiPlatform": false,
+        "favorite": false,
+        "shareUrl": "/merchant/selection/goods/16"
+      },
       {
         "goodsId": 14,
         "goodsTitle": "1PC/10PCS   涤纶  楼梯垫",
@@ -176,7 +200,7 @@
       },
       {
         "goodsId": 4,
-        "goodsTitle": "1PC  涤纶  休闲健身束口袋",
+        "goodsTitle": "1PC  涤纶  抽绳背包",
         "status": 1,
         "coverImageUrl": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/08/10/e1051f70-ba3e-4ed4-ab2a-80435ceecad0.png",
         "carouselImageUrl": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/08/10/b2a2d771-f31b-4405-b282-a54ba800062a.jpg",
@@ -273,8 +297,8 @@
     ],
     "empty": false
   },
-  "timestamp": "2026-11-29 15:31:16",
-  "traceId": "7113d2511d1d4f2bac16e8d75459723f",
+  "timestamp": "2026-11-30 16:27:30",
+  "traceId": "6060054f4b0048ae972ee5b878d1166b",
   "failed": false,
   "success": true
 }
