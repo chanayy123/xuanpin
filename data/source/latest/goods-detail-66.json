@@ -329,35 +329,10 @@
     "platformAttributes": [],
     "skus": [
       {
-        "factoryDispatchVersion": null,
         "id": 247,
-        "factorySkuMappingId": 291,
-        "factoryId": 8,
-        "factorySkuId": 189,
         "barcodeType": null,
         "barcode": null,
         "supplyPrice": 7,
-        "costPrice": null,
-        "factoryMappings": [
-          {
-            "dispatchPriority": null,
-            "id": 291,
-            "factoryId": 8,
-            "factorySkuId": 189,
-            "costPrice": null,
-            "currency": "CNY",
-            "pushWeight": 100,
-            "allocationLimit": null,
-            "normalAllocationLimit": null,
-            "regionCode": null,
-            "factorySkuCode": null,
-            "factorySkuPrice": null,
-            "factorySkuNormalPrice": null,
-            "isDefault": 1,
-            "enabled": 1,
-            "sort": 0
-          }
-        ],
         "currency": "CNY",
         "skuCategoryType": 1,
         "skuCategoryQuantity": 1,
@@ -389,35 +364,10 @@
         "packingList": []
       },
       {
-        "factoryDispatchVersion": null,
         "id": 248,
-        "factorySkuMappingId": 292,
-        "factoryId": 8,
-        "factorySkuId": 190,
         "barcodeType": null,
         "barcode": null,
         "supplyPrice": 8,
-        "costPrice": null,
-        "factoryMappings": [
-          {
-            "dispatchPriority": null,
-            "id": 292,
-            "factoryId": 8,
-            "factorySkuId": 190,
-            "costPrice": null,
-            "currency": "CNY",
-            "pushWeight": 100,
-            "allocationLimit": null,
-            "normalAllocationLimit": null,
-            "regionCode": null,
-            "factorySkuCode": null,
-            "factorySkuPrice": null,
-            "factorySkuNormalPrice": null,
-            "isDefault": 1,
-            "enabled": 1,
-            "sort": 0
-          }
-        ],
         "currency": "CNY",
         "skuCategoryType": 1,
         "skuCategoryQuantity": 1,
@@ -454,8 +404,8 @@
     "favorite": false,
     "shareUrl": "/merchant/selection/goods/66"
   },
-  "timestamp": "2026-11-30 16:27:36",
-  "traceId": "7e456fb5f8b54a80a85138f0d0b4505f",
+  "timestamp": "2026-12-02 00:08:40",
+  "traceId": "457e5109df2044b38cb0a33bfe3d8278",
   "failed": false,
   "success": true
 }

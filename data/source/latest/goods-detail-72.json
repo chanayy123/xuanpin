@@ -287,35 +287,10 @@
     "platformAttributes": [],
     "skus": [
       {
-        "factoryDispatchVersion": null,
         "id": 255,
-        "factorySkuMappingId": 546,
-        "factoryId": 14,
-        "factorySkuId": 400,
         "barcodeType": null,
         "barcode": null,
         "supplyPrice": 8.5,
-        "costPrice": null,
-        "factoryMappings": [
-          {
-            "dispatchPriority": null,
-            "id": 546,
-            "factoryId": 14,
-            "factorySkuId": 400,
-            "costPrice": null,
-            "currency": "CNY",
-            "pushWeight": 100,
-            "allocationLimit": null,
-            "normalAllocationLimit": null,
-            "regionCode": null,
-            "factorySkuCode": null,
-            "factorySkuPrice": null,
-            "factorySkuNormalPrice": null,
-            "isDefault": 1,
-            "enabled": 1,
-            "sort": 0
-          }
-        ],
         "currency": "CNY",
         "skuCategoryType": 2,
         "skuCategoryQuantity": 2,
@@ -347,35 +322,10 @@
         "packingList": []
       },
       {
-        "factoryDispatchVersion": null,
         "id": 256,
-        "factorySkuMappingId": 547,
-        "factoryId": 14,
-        "factorySkuId": 399,
         "barcodeType": null,
         "barcode": null,
         "supplyPrice": 9,
-        "costPrice": null,
-        "factoryMappings": [
-          {
-            "dispatchPriority": null,
-            "id": 547,
-            "factoryId": 14,
-            "factorySkuId": 399,
-            "costPrice": null,
-            "currency": "CNY",
-            "pushWeight": 100,
-            "allocationLimit": null,
-            "normalAllocationLimit": null,
-            "regionCode": null,
-            "factorySkuCode": null,
-            "factorySkuPrice": null,
-            "factorySkuNormalPrice": null,
-            "isDefault": 1,
-            "enabled": 1,
-            "sort": 0
-          }
-        ],
         "currency": "CNY",
         "skuCategoryType": 2,
         "skuCategoryQuantity": 2,
@@ -412,8 +362,8 @@
     "favorite": false,
     "shareUrl": "/merchant/selection/goods/72"
   },
-  "timestamp": "2026-11-30 16:27:35",
-  "traceId": "a3ca01dda1624739a13e28ac467e0587",
+  "timestamp": "2026-12-02 00:08:39",
+  "traceId": "5e763a17d11b43b6a69633862ffcd1a8",
   "failed": false,
   "success": true
 }

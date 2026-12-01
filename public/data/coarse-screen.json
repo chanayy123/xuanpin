@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T08:27:41.845Z",
-  "catalogGeneratedAt": "2026-11-30T08:27:29.325Z",
-  "sourceTotal": 112,
-  "activeCount": 112,
+  "generatedAt": "2026-12-01T16:08:44.286Z",
+  "catalogGeneratedAt": "2026-12-01T16:08:34.370Z",
+  "sourceTotal": 113,
+  "activeCount": 113,
   "settings": {
     "defaultQuoteMarkupCny": 4,
     "marketDeepDiveLimit": 20,
@@ -3314,6 +3314,46 @@
         "24小时发货"
       ],
       "risks": [],
+      "stage1Decision": "reserve"
+    },
+    {
+      "id": "128",
+      "title": "4PCS  涤纶 方形餐巾",
+      "category": "餐巾",
+      "sourceUrl": "https://taojinchuhai.cn/merchant/selection/goods/128",
+      "active": true,
+      "factoryFloorPriceCny": 12,
+      "proposedQuoteCny": 16,
+      "quoteRule": "factoryFloorPriceCny + 4 CNY",
+      "actualSubmittedQuoteCny": null,
+      "temuApprovedPriceCny": null,
+      "maxChargeableWeightG": 120,
+      "skuCount": 1,
+      "delivery": "24小时发货",
+      "craft": "热转印",
+      "material": "涤纶",
+      "workflowFit": "一般",
+      "components": {
+        "dataQuality": 15,
+        "workflowFit": 12,
+        "logistics": 20,
+        "costBarrier": 14,
+        "fulfillment": 10,
+        "skuSimplicity": 10
+      },
+      "riskDeduction": 0,
+      "supplyScreenScore": 81,
+      "confidence": 100,
+      "hardExclude": false,
+      "existingControl": false,
+      "reasons": [
+        "计费重量约 120g，轻量",
+        "24小时发货",
+        "SKU 1 个，运营复杂度低"
+      ],
+      "risks": [
+        "与现有布艺印花工作流的复用度较低"
+      ],
       "stage1Decision": "reserve"
     },
     {

@@ -48,7 +48,7 @@
     ],
     "platformCategories": [
       {
-        "id": 1496,
+        "id": 1957,
         "platformId": 1,
         "platformCode": null,
         "platformName": null,
@@ -62,7 +62,7 @@
     ],
     "freightNotes": [
       {
-        "id": 1496,
+        "id": 1956,
         "platformId": 1,
         "platformName": "Temu",
         "type": 0,
@@ -75,49 +75,49 @@
     ],
     "carousels": [
       {
-        "id": 10696,
+        "id": 13898,
         "imageObjectKey": "public/prod/product/202607/03/2772/dd193961-955e-49b4-9517-6a9c5a48db1f.png",
         "imageUrl": "https://cdn.taojinchuhai.cn/public/prod/product/202607/03/2772/dd193961-955e-49b4-9517-6a9c5a48db1f.png",
         "sort": 0
       },
       {
-        "id": 10697,
+        "id": 13899,
         "imageObjectKey": "public/prod/product/202607/03/2772/69dddf74-ab4e-4fe8-9ff7-733b04935f92.jpeg",
         "imageUrl": "https://cdn.taojinchuhai.cn/public/prod/product/202607/03/2772/69dddf74-ab4e-4fe8-9ff7-733b04935f92.jpeg",
         "sort": 1
       },
       {
-        "id": 10698,
+        "id": 13900,
         "imageObjectKey": "public/prod/product/202607/03/2772/260da4f6-dfa2-4f0a-85b2-62976bbf8dd4.jpeg",
         "imageUrl": "https://cdn.taojinchuhai.cn/public/prod/product/202607/03/2772/260da4f6-dfa2-4f0a-85b2-62976bbf8dd4.jpeg",
         "sort": 2
       },
       {
-        "id": 10699,
+        "id": 13901,
         "imageObjectKey": "public/prod/product/202607/03/2772/2328507a-826b-4da9-b18b-436ea7a99d44.jpeg",
         "imageUrl": "https://cdn.taojinchuhai.cn/public/prod/product/202607/03/2772/2328507a-826b-4da9-b18b-436ea7a99d44.jpeg",
         "sort": 3
       },
       {
-        "id": 10700,
+        "id": 13902,
         "imageObjectKey": "public/prod/product/202607/03/2772/ad475fca-0ae2-4e88-9ffc-39d9202577a3.jpeg",
         "imageUrl": "https://cdn.taojinchuhai.cn/public/prod/product/202607/03/2772/ad475fca-0ae2-4e88-9ffc-39d9202577a3.jpeg",
         "sort": 4
       },
       {
-        "id": 10701,
+        "id": 13903,
         "imageObjectKey": "public/prod/product/202607/03/2772/3556aa8b-d848-4849-b341-de1d6777f368.jpeg",
         "imageUrl": "https://cdn.taojinchuhai.cn/public/prod/product/202607/03/2772/3556aa8b-d848-4849-b341-de1d6777f368.jpeg",
         "sort": 5
       },
       {
-        "id": 10702,
+        "id": 13904,
         "imageObjectKey": "public/prod/product/202607/03/2772/13401e25-0436-4bcb-acec-70f2f68b724f.jpeg",
         "imageUrl": "https://cdn.taojinchuhai.cn/public/prod/product/202607/03/2772/13401e25-0436-4bcb-acec-70f2f68b724f.jpeg",
         "sort": 6
       },
       {
-        "id": 10703,
+        "id": 13905,
         "imageObjectKey": "public/prod/product/202607/03/2772/783cf135-d754-4883-8e82-513a39d23620.png",
         "imageUrl": "https://cdn.taojinchuhai.cn/public/prod/product/202607/03/2772/783cf135-d754-4883-8e82-513a39d23620.png",
         "sort": 7
@@ -126,7 +126,7 @@
     "goodsDesc": "<table class=\"goods-desc-table\" style=\"width: 1518.67px; text-align: center;\"><tbody><tr><td><b style=\"background-color: rgb(239, 246, 255);\"><br></b></td><td><b style=\"background-color: rgb(239, 246, 255);\"><br></b></td><td><b>商品包装信息清单</b></td><td><b style=\"background-color: rgb(239, 246, 255);\"><br></b></td><td><br></td></tr><tr><td>材料分类</td><td>材料名称</td><td>它是否含有一次性塑料</td><td>包装类型</td><td>包装材料重量</td></tr><tr><td>塑料</td><td>PET-透明</td><td>否</td><td>软包装</td><td>10 g</td></tr></tbody></table>",
     "uploadMaterials": [
       {
-        "id": 3006,
+        "id": 4227,
         "type": 0,
         "typeText": "商品包装实拍图",
         "mediaType": 0,
@@ -138,10 +138,10 @@
         "width": null,
         "height": null,
         "previewUrl": "https://cdn.taojinchuhai.cn/v2/product/shelf-data/2026/07/20/ee158ffd-c4a5-43c6-8d39-770bc4182124.jpg",
-        "downloadUrl": "/api/goods/upload-material/3006/download"
+        "downloadUrl": "/api/goods/upload-material/4227/download"
       },
       {
-        "id": 3007,
+        "id": 4228,
         "type": 6,
         "typeText": "其它",
         "mediaType": 0,
@@ -153,10 +153,10 @@
         "width": null,
         "height": null,
         "previewUrl": "https://cdn.taojinchuhai.cn/v2/product/shelf-data/2026/07/20/8ec02571-2d11-4feb-b93d-1ae0cab3eebd.jpg",
-        "downloadUrl": "/api/goods/upload-material/3007/download"
+        "downloadUrl": "/api/goods/upload-material/4228/download"
       },
       {
-        "id": 3008,
+        "id": 4229,
         "type": 6,
         "typeText": "其它",
         "mediaType": 0,
@@ -168,18 +168,18 @@
         "width": null,
         "height": null,
         "previewUrl": "https://cdn.taojinchuhai.cn/v2/product/shelf-data/2026/08/18/7b7cc767-d582-4e6b-a667-e6d4d18da83e.jpg",
-        "downloadUrl": "/api/goods/upload-material/3008/download"
+        "downloadUrl": "/api/goods/upload-material/4229/download"
       }
     ],
     "attributes": [
       {
-        "id": 12010,
+        "id": 16080,
         "platformId": 1,
         "categoryId": 10498,
         "attributeName": "形状",
         "attributeId": 112,
-        "attributeCode": "1885834",
-        "templatePid": 1885834,
+        "attributeCode": "2105248",
+        "templatePid": 2105248,
         "controlType": 1,
         "inputType": 0,
         "isRequired": 1,
@@ -197,13 +197,13 @@
         ]
       },
       {
-        "id": 12011,
+        "id": 16081,
         "platformId": 1,
         "categoryId": 10498,
         "attributeName": "编织类型",
         "attributeId": 127,
-        "attributeCode": "1885835",
-        "templatePid": 1885835,
+        "attributeCode": "2105249",
+        "templatePid": 2105249,
         "controlType": 1,
         "inputType": 0,
         "isRequired": 1,
@@ -221,13 +221,13 @@
         ]
       },
       {
-        "id": 12012,
+        "id": 16082,
         "platformId": 1,
         "categoryId": 10498,
         "attributeName": "材料",
         "attributeId": 89,
-        "attributeCode": "1885838",
-        "templatePid": 1885838,
+        "attributeCode": "2105252",
+        "templatePid": 2105252,
         "controlType": 1,
         "inputType": 0,
         "isRequired": 1,
@@ -245,13 +245,13 @@
         ]
       },
       {
-        "id": 12013,
+        "id": 16083,
         "platformId": 1,
         "categoryId": 10498,
         "attributeName": "材质类型",
         "attributeId": 2077,
-        "attributeCode": "1885839",
-        "templatePid": 1885839,
+        "attributeCode": "2105253",
+        "templatePid": 2105253,
         "controlType": 1,
         "inputType": 0,
         "isRequired": 1,
@@ -269,23 +269,23 @@
         ]
       },
       {
-        "id": 12014,
+        "id": 16084,
         "platformId": 1,
         "categoryId": 10498,
         "attributeName": "封面材质",
         "attributeId": 2,
-        "attributeCode": "1885840",
-        "templatePid": 1885840,
+        "attributeCode": "2105254",
+        "templatePid": 2105254,
         "controlType": 16,
         "inputType": 0,
         "isRequired": 1,
         "sort": 6,
         "values": [
           {
-            "attributeValue": "聚酯纤维/涤纶:100%",
-            "attributeValueId": 548347,
-            "valueCode": "548347",
-            "propValue": "聚酯纤维/涤纶",
+            "attributeValue": "聚酯纤维(涤纶）:100%",
+            "attributeValueId": 98,
+            "valueCode": "98",
+            "propValue": "聚酯纤维(涤纶）",
             "valueUnit": "%",
             "numberInputValue": "100",
             "sort": 0
@@ -293,17 +293,17 @@
         ]
       },
       {
-        "id": 12015,
+        "id": 16085,
         "platformId": 1,
         "categoryId": 10498,
         "attributeName": "织造方式",
         "attributeId": 1224,
-        "attributeCode": "1885844",
-        "templatePid": 1885844,
+        "attributeCode": "2105258",
+        "templatePid": 2105258,
         "controlType": 1,
         "inputType": 0,
         "isRequired": 1,
-        "sort": 8,
+        "sort": 10,
         "values": [
           {
             "attributeValue": "梭织",
@@ -317,17 +317,17 @@
         ]
       },
       {
-        "id": 12016,
+        "id": 16086,
         "platformId": 1,
         "categoryId": 10498,
         "attributeName": "平方克重（g/㎡）",
         "attributeId": 1776,
-        "attributeCode": "1885849",
-        "templatePid": 1885849,
+        "attributeCode": "2105263",
+        "templatePid": 2105263,
         "controlType": 1,
         "inputType": 2,
         "isRequired": 1,
-        "sort": 12,
+        "sort": 15,
         "values": [
           {
             "attributeValue": "130-140g",
@@ -341,17 +341,17 @@
         ]
       },
       {
-        "id": 12017,
+        "id": 16087,
         "platformId": 1,
         "categoryId": 10498,
         "attributeName": "制作工艺",
         "attributeId": 1225,
-        "attributeCode": "1885851",
-        "templatePid": 1885851,
+        "attributeCode": "2105265",
+        "templatePid": 2105265,
         "controlType": 1,
         "inputType": 0,
         "isRequired": 1,
-        "sort": 13,
+        "sort": 17,
         "values": [
           {
             "attributeValue": "印花",
@@ -365,17 +365,17 @@
         ]
       },
       {
-        "id": 12018,
+        "id": 16088,
         "platformId": 1,
         "categoryId": 10498,
         "attributeName": "点缀功能",
         "attributeId": 124,
-        "attributeCode": "1885852",
-        "templatePid": 1885852,
+        "attributeCode": "2105266",
+        "templatePid": 2105266,
         "controlType": 1,
         "inputType": 0,
         "isRequired": 0,
-        "sort": 14,
+        "sort": 18,
         "values": [
           {
             "attributeValue": "无",
@@ -389,23 +389,23 @@
         ]
       },
       {
-        "id": 12019,
+        "id": 16089,
         "platformId": 1,
         "categoryId": 10498,
-        "attributeName": "面料类型",
-        "attributeId": 619,
-        "attributeCode": "1895347",
-        "templatePid": 1895347,
+        "attributeName": "内衬材质",
+        "attributeId": 2482,
+        "attributeCode": "2105268",
+        "templatePid": 2105268,
         "controlType": 1,
         "inputType": 0,
         "isRequired": 1,
-        "sort": 16,
+        "sort": 20,
         "values": [
           {
-            "attributeValue": "其它",
-            "attributeValueId": 75410,
-            "valueCode": "75410",
-            "propValue": "其它",
+            "attributeValue": "无内衬",
+            "attributeValueId": 436517,
+            "valueCode": "436517",
+            "propValue": "无内衬",
             "valueUnit": null,
             "numberInputValue": null,
             "sort": 0
@@ -413,7 +413,7 @@
         ]
       },
       {
-        "id": 12020,
+        "id": 16090,
         "platformId": 1,
         "categoryId": 10498,
         "attributeName": "外包装类型",
@@ -437,7 +437,7 @@
         ]
       },
       {
-        "id": 12021,
+        "id": 16091,
         "platformId": 1,
         "categoryId": 10498,
         "attributeName": "外包装形状",
@@ -464,35 +464,10 @@
     "platformAttributes": [],
     "skus": [
       {
-        "factoryDispatchVersion": null,
         "id": 182,
-        "factorySkuMappingId": 205,
-        "factoryId": 5,
-        "factorySkuId": 133,
         "barcodeType": null,
         "barcode": null,
         "supplyPrice": 8.5,
-        "costPrice": null,
-        "factoryMappings": [
-          {
-            "dispatchPriority": null,
-            "id": 205,
-            "factoryId": 5,
-            "factorySkuId": 133,
-            "costPrice": null,
-            "currency": "CNY",
-            "pushWeight": 100,
-            "allocationLimit": null,
-            "normalAllocationLimit": null,
-            "regionCode": null,
-            "factorySkuCode": null,
-            "factorySkuPrice": null,
-            "factorySkuNormalPrice": null,
-            "isDefault": 1,
-            "enabled": 1,
-            "sort": 0
-          }
-        ],
         "currency": "CNY",
         "skuCategoryType": 1,
         "skuCategoryQuantity": 1,
@@ -511,7 +486,7 @@
         "sort": 0,
         "specValues": [
           {
-            "id": 4216,
+            "id": 6297,
             "goodsSkuSpecId": 50,
             "goodsSkuSpecValueId": 121,
             "specName": "尺码",
@@ -524,35 +499,10 @@
         "packingList": []
       },
       {
-        "factoryDispatchVersion": null,
         "id": 183,
-        "factorySkuMappingId": 206,
-        "factoryId": 5,
-        "factorySkuId": 134,
         "barcodeType": null,
         "barcode": null,
         "supplyPrice": 11.5,
-        "costPrice": null,
-        "factoryMappings": [
-          {
-            "dispatchPriority": null,
-            "id": 206,
-            "factoryId": 5,
-            "factorySkuId": 134,
-            "costPrice": null,
-            "currency": "CNY",
-            "pushWeight": 100,
-            "allocationLimit": null,
-            "normalAllocationLimit": null,
-            "regionCode": null,
-            "factorySkuCode": null,
-            "factorySkuPrice": null,
-            "factorySkuNormalPrice": null,
-            "isDefault": 1,
-            "enabled": 1,
-            "sort": 0
-          }
-        ],
         "currency": "CNY",
         "skuCategoryType": 1,
         "skuCategoryQuantity": 1,
@@ -571,7 +521,7 @@
         "sort": 1,
         "specValues": [
           {
-            "id": 4217,
+            "id": 6298,
             "goodsSkuSpecId": 50,
             "goodsSkuSpecValueId": 122,
             "specName": "尺码",
@@ -584,35 +534,10 @@
         "packingList": []
       },
       {
-        "factoryDispatchVersion": null,
         "id": 184,
-        "factorySkuMappingId": 207,
-        "factoryId": 5,
-        "factorySkuId": 135,
         "barcodeType": null,
         "barcode": null,
         "supplyPrice": 14,
-        "costPrice": null,
-        "factoryMappings": [
-          {
-            "dispatchPriority": null,
-            "id": 207,
-            "factoryId": 5,
-            "factorySkuId": 135,
-            "costPrice": null,
-            "currency": "CNY",
-            "pushWeight": 100,
-            "allocationLimit": null,
-            "normalAllocationLimit": null,
-            "regionCode": null,
-            "factorySkuCode": null,
-            "factorySkuPrice": null,
-            "factorySkuNormalPrice": null,
-            "isDefault": 1,
-            "enabled": 1,
-            "sort": 0
-          }
-        ],
         "currency": "CNY",
         "skuCategoryType": 1,
         "skuCategoryQuantity": 1,
@@ -631,7 +556,7 @@
         "sort": 2,
         "specValues": [
           {
-            "id": 4218,
+            "id": 6299,
             "goodsSkuSpecId": 50,
             "goodsSkuSpecValueId": 123,
             "specName": "尺码",
@@ -644,35 +569,10 @@
         "packingList": []
       },
       {
-        "factoryDispatchVersion": null,
         "id": 185,
-        "factorySkuMappingId": 208,
-        "factoryId": 5,
-        "factorySkuId": 136,
         "barcodeType": null,
         "barcode": null,
         "supplyPrice": 16,
-        "costPrice": null,
-        "factoryMappings": [
-          {
-            "dispatchPriority": null,
-            "id": 208,
-            "factoryId": 5,
-            "factorySkuId": 136,
-            "costPrice": null,
-            "currency": "CNY",
-            "pushWeight": 100,
-            "allocationLimit": null,
-            "normalAllocationLimit": null,
-            "regionCode": null,
-            "factorySkuCode": null,
-            "factorySkuPrice": null,
-            "factorySkuNormalPrice": null,
-            "isDefault": 1,
-            "enabled": 1,
-            "sort": 0
-          }
-        ],
         "currency": "CNY",
         "skuCategoryType": 1,
         "skuCategoryQuantity": 1,
@@ -691,7 +591,7 @@
         "sort": 3,
         "specValues": [
           {
-            "id": 4219,
+            "id": 6300,
             "goodsSkuSpecId": 50,
             "goodsSkuSpecValueId": 124,
             "specName": "尺码",
@@ -704,35 +604,10 @@
         "packingList": []
       },
       {
-        "factoryDispatchVersion": null,
         "id": 186,
-        "factorySkuMappingId": 209,
-        "factoryId": 5,
-        "factorySkuId": 137,
         "barcodeType": null,
         "barcode": null,
         "supplyPrice": 18,
-        "costPrice": null,
-        "factoryMappings": [
-          {
-            "dispatchPriority": null,
-            "id": 209,
-            "factoryId": 5,
-            "factorySkuId": 137,
-            "costPrice": null,
-            "currency": "CNY",
-            "pushWeight": 100,
-            "allocationLimit": null,
-            "normalAllocationLimit": null,
-            "regionCode": null,
-            "factorySkuCode": null,
-            "factorySkuPrice": null,
-            "factorySkuNormalPrice": null,
-            "isDefault": 1,
-            "enabled": 1,
-            "sort": 0
-          }
-        ],
         "currency": "CNY",
         "skuCategoryType": 1,
         "skuCategoryQuantity": 1,
@@ -751,7 +626,7 @@
         "sort": 4,
         "specValues": [
           {
-            "id": 4220,
+            "id": 6301,
             "goodsSkuSpecId": 50,
             "goodsSkuSpecValueId": 125,
             "specName": "尺码",
@@ -764,35 +639,10 @@
         "packingList": []
       },
       {
-        "factoryDispatchVersion": null,
         "id": 187,
-        "factorySkuMappingId": 210,
-        "factoryId": 5,
-        "factorySkuId": 138,
         "barcodeType": null,
         "barcode": null,
         "supplyPrice": 20,
-        "costPrice": null,
-        "factoryMappings": [
-          {
-            "dispatchPriority": null,
-            "id": 210,
-            "factoryId": 5,
-            "factorySkuId": 138,
-            "costPrice": null,
-            "currency": "CNY",
-            "pushWeight": 100,
-            "allocationLimit": null,
-            "normalAllocationLimit": null,
-            "regionCode": null,
-            "factorySkuCode": null,
-            "factorySkuPrice": null,
-            "factorySkuNormalPrice": null,
-            "isDefault": 1,
-            "enabled": 1,
-            "sort": 0
-          }
-        ],
         "currency": "CNY",
         "skuCategoryType": 1,
         "skuCategoryQuantity": 1,
@@ -811,7 +661,7 @@
         "sort": 5,
         "specValues": [
           {
-            "id": 4221,
+            "id": 6302,
             "goodsSkuSpecId": 50,
             "goodsSkuSpecValueId": 126,
             "specName": "尺码",
@@ -829,8 +679,8 @@
     "favorite": false,
     "shareUrl": "/merchant/selection/goods/49"
   },
-  "timestamp": "2026-11-30 16:27:37",
-  "traceId": "3b53787f2b4443459e8f9fa1d0794340",
+  "timestamp": "2026-12-02 00:08:41",
+  "traceId": "8d51b91470004a9fa8fd6471d4cc66a1",
   "failed": false,
   "success": true
 }

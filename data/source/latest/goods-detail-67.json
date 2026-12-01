@@ -275,35 +275,10 @@
     "platformAttributes": [],
     "skus": [
       {
-        "factoryDispatchVersion": null,
         "id": 249,
-        "factorySkuMappingId": 294,
-        "factoryId": 8,
-        "factorySkuId": 191,
         "barcodeType": null,
         "barcode": null,
         "supplyPrice": 12,
-        "costPrice": 12,
-        "factoryMappings": [
-          {
-            "dispatchPriority": null,
-            "id": 294,
-            "factoryId": 8,
-            "factorySkuId": 191,
-            "costPrice": 12,
-            "currency": "CNY",
-            "pushWeight": 100,
-            "allocationLimit": null,
-            "normalAllocationLimit": null,
-            "regionCode": null,
-            "factorySkuCode": null,
-            "factorySkuPrice": null,
-            "factorySkuNormalPrice": null,
-            "isDefault": 1,
-            "enabled": 1,
-            "sort": 0
-          }
-        ],
         "currency": "CNY",
         "skuCategoryType": 1,
         "skuCategoryQuantity": 1,
@@ -340,8 +315,8 @@
     "favorite": false,
     "shareUrl": "/merchant/selection/goods/67"
   },
-  "timestamp": "2026-11-30 16:27:36",
-  "traceId": "a50ddc1ade474010ae2318aed6be5eb4",
+  "timestamp": "2026-12-02 00:08:40",
+  "traceId": "b0ddbbc3120046f5a3853b70c53f7861",
   "failed": false,
   "success": true
 }

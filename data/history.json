@@ -9029,6 +9029,94 @@
           }
         }
       ]
+    },
+    {
+      "observedAt": "2026-12-01T16:08:44.193Z",
+      "changes": [
+        {
+          "type": "added",
+          "id": "128",
+          "title": "4PCS  涤纶 方形餐巾",
+          "after": {
+            "active": true,
+            "priceMinCny": 12,
+            "priceMaxCny": 12,
+            "weightMinG": 79,
+            "weightMaxG": 79,
+            "score": 86,
+            "status": "可优先测款"
+          }
+        },
+        {
+          "type": "changed",
+          "id": "54",
+          "title": "1PC  单面  桃皮绒挂毯",
+          "before": {
+            "active": true,
+            "priceMinCny": 6.2,
+            "priceMaxCny": 17.7,
+            "weightMinG": 90,
+            "weightMaxG": 320,
+            "score": 77,
+            "status": "可优先测款"
+          },
+          "after": {
+            "active": true,
+            "priceMinCny": 6.2,
+            "priceMaxCny": 17.7,
+            "weightMinG": 90,
+            "weightMaxG": 320,
+            "score": 77,
+            "status": "可优先测款"
+          }
+        },
+        {
+          "type": "changed",
+          "id": "46",
+          "title": "百搭   涤纶   单蝴蝶发夹",
+          "before": {
+            "active": true,
+            "priceMinCny": 4.9,
+            "priceMaxCny": 4.9,
+            "weightMinG": 25,
+            "weightMaxG": 25,
+            "score": 92,
+            "status": "可优先测款"
+          },
+          "after": {
+            "active": true,
+            "priceMinCny": 4.9,
+            "priceMaxCny": 4.9,
+            "weightMinG": 25,
+            "weightMaxG": 25,
+            "score": 92,
+            "status": "可优先测款"
+          }
+        },
+        {
+          "type": "changed",
+          "id": "6",
+          "title": "女士 涤纶 浴裙套装 （浴裙+干发帽）",
+          "before": {
+            "active": true,
+            "priceMinCny": 24,
+            "priceMaxCny": 24,
+            "weightMinG": 550,
+            "weightMaxG": 550,
+            "score": 70,
+            "status": "普通测款"
+          },
+          "after": {
+            "active": true,
+            "priceMinCny": 24,
+            "priceMaxCny": 24,
+            "weightMinG": 550,
+            "weightMaxG": 550,
+            "score": 70,
+            "status": "普通测款"
+          }
+        }
+      ]
     }
   ]
 }

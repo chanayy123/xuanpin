@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "source": "https://taojinchuhai.cn/merchant/selection",
-  "sourceTotal": 112,
-  "activeCount": 112,
-  "generatedAt": "2026-11-30T08:27:29.325Z",
-  "catalogHash": "52dce88833966275cf8157059e33462ada7dffcfc8cb07f7c771fd31ec4eb4a9",
+  "sourceTotal": 113,
+  "activeCount": 113,
+  "generatedAt": "2026-12-01T16:08:34.370Z",
+  "catalogHash": "2689867adfd0d1f6a00ce4456fd6232f0e932d8358a51f1ac670782fb0b42c8c",
   "categories": [
     {
       "nodeType": "ALL",
@@ -14,7 +14,7 @@
       "categoryPath": null,
       "sort": 0,
       "favoriteCount": 0,
-      "goodsCount": 112,
+      "goodsCount": 113,
       "children": []
     },
     {
@@ -497,7 +497,7 @@
       "categoryPath": "72",
       "sort": 1,
       "favoriteCount": 0,
-      "goodsCount": 33,
+      "goodsCount": 34,
       "children": [
         {
           "nodeType": "CATEGORY",
@@ -674,7 +674,7 @@
           "categoryPath": "72,77",
           "sort": 2,
           "favoriteCount": 0,
-          "goodsCount": 5,
+          "goodsCount": 6,
           "children": [
             {
               "nodeType": "CATEGORY",
@@ -695,7 +695,7 @@
               "categoryPath": "72,77,321",
               "sort": 0,
               "favoriteCount": 0,
-              "goodsCount": 0,
+              "goodsCount": 1,
               "children": []
             },
             {
@@ -3150,6 +3150,114 @@
       },
       "firstSeenAt": "2026-11-30T08:27:29.325Z",
       "lastChangedAt": "2026-11-30T08:27:29.325Z"
+    },
+    {
+      "id": "128",
+      "title": "4PCS  涤纶 方形餐巾",
+      "category": {
+        "id": "321",
+        "name": "餐巾",
+        "breadcrumbs": [
+          {
+            "id": "72",
+            "name": "家纺布艺"
+          },
+          {
+            "id": "77",
+            "name": "桌布餐垫"
+          },
+          {
+            "id": "321",
+            "name": "餐巾"
+          }
+        ]
+      },
+      "platforms": [
+        "Temu"
+      ],
+      "price": {
+        "minCny": 12,
+        "maxCny": 12,
+        "currency": "CNY"
+      },
+      "weight": {
+        "minG": 79,
+        "maxG": 79
+      },
+      "delivery": {
+        "code": 0,
+        "text": "24小时发货"
+      },
+      "warehouse": "义乌仓自送",
+      "material": "涤纶",
+      "craft": "热转印",
+      "customizable": false,
+      "origin": "浙江省",
+      "images": [
+        "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/11/28/0b500317-cd53-4941-a706-a27ab3581c59.png",
+        "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/11/27/84f5de85-fdad-4c9c-917f-80d4bd9b5f8d.jpg",
+        "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/11/27/98acd836-53ef-4c8a-b5c1-0470bd0e9867.jpg",
+        "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/11/27/0b17fd8f-6685-47d9-a111-6174ade25559.png",
+        "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/11/27/c16cd65c-9573-4035-886b-ac830e924b9c.jpg",
+        "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/11/27/09ca261c-a680-4b41-a067-b9c4aa5c190e.jpg",
+        "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/11/27/17355864-4947-49ba-bc2b-9307fca0ab8b.jpg"
+      ],
+      "skus": [
+        {
+          "id": "414",
+          "supplyPriceCny": 12,
+          "costPriceCny": 12,
+          "weightG": 79,
+          "dimensions": {
+            "lengthCm": 25,
+            "widthCm": 24,
+            "heightCm": 1
+          },
+          "specs": [
+            {
+              "name": "数量",
+              "value": "4PCS"
+            },
+            {
+              "name": "尺码",
+              "value": "45cmX45cm"
+            }
+          ]
+        }
+      ],
+      "sourceUrl": "https://taojinchuhai.cn/merchant/selection/goods/128",
+      "active": true,
+      "missingRuns": 0,
+      "assessment": {
+        "score": 86,
+        "status": "可优先测款",
+        "confidence": 100,
+        "breakdown": {
+          "completeness": 15,
+          "logistics": 16,
+          "fulfillment": 15,
+          "testCost": 9,
+          "differentiation": 16,
+          "compliance": 15
+        },
+        "chargeableMaxG": 120,
+        "reasons": [
+          "计费重量约 120g，适合轻量测款",
+          "24 小时发货",
+          "材质/工艺适合图案或规格差异化（热转印）",
+          "价格、重量、尺寸、类目和 SKU 数据完整"
+        ],
+        "risks": [
+          "最低供货价 ¥12，测试预算相对较高"
+        ],
+        "marketEvidence": null,
+        "marketPriceUsd": null,
+        "demandSignal": null,
+        "competitionSignal": null,
+        "estimatedMargin": null
+      },
+      "firstSeenAt": "2026-12-01T16:08:34.370Z",
+      "lastChangedAt": "2026-12-01T16:08:34.370Z"
     },
     {
       "id": "127",
@@ -11803,7 +11911,7 @@
         {
           "id": "200",
           "supplyPriceCny": 6.2,
-          "costPriceCny": 5.8,
+          "costPriceCny": 6.2,
           "weightG": 90,
           "dimensions": {
             "lengthCm": 21,
@@ -11820,7 +11928,7 @@
         {
           "id": "201",
           "supplyPriceCny": 10.2,
-          "costPriceCny": 9.6,
+          "costPriceCny": 10.2,
           "weightG": 170,
           "dimensions": {
             "lengthCm": 21,
@@ -11837,7 +11945,7 @@
         {
           "id": "202",
           "supplyPriceCny": 12.2,
-          "costPriceCny": 11.5,
+          "costPriceCny": 12.2,
           "weightG": 215,
           "dimensions": {
             "lengthCm": 21,
@@ -11854,7 +11962,7 @@
         {
           "id": "203",
           "supplyPriceCny": 17.7,
-          "costPriceCny": 16.5,
+          "costPriceCny": 17.7,
           "weightG": 320,
           "dimensions": {
             "lengthCm": 20,
@@ -11901,7 +12009,7 @@
         "estimatedMargin": null
       },
       "firstSeenAt": "2026-08-30T14:37:28.106Z",
-      "lastChangedAt": "2026-11-18T07:31:41.420Z"
+      "lastChangedAt": "2026-12-01T16:08:34.370Z"
     },
     {
       "id": "53",
@@ -12943,7 +13051,7 @@
         {
           "id": "174",
           "supplyPriceCny": 4.9,
-          "costPriceCny": 4.3,
+          "costPriceCny": 4.9,
           "weightG": 25,
           "dimensions": {
             "lengthCm": 13,
@@ -12989,7 +13097,7 @@
         "estimatedMargin": null
       },
       "firstSeenAt": "2026-08-30T14:37:28.106Z",
-      "lastChangedAt": "2026-11-18T07:31:41.420Z"
+      "lastChangedAt": "2026-12-01T16:08:34.370Z"
     },
     {
       "id": "45",
@@ -17168,7 +17276,7 @@
         {
           "id": "7",
           "supplyPriceCny": 24,
-          "costPriceCny": 22.15,
+          "costPriceCny": 24,
           "weightG": 550,
           "dimensions": {
             "lengthCm": 35,
@@ -17215,7 +17323,7 @@
         "estimatedMargin": null
       },
       "firstSeenAt": "2026-08-30T14:37:28.106Z",
-      "lastChangedAt": "2026-11-18T07:31:41.420Z"
+      "lastChangedAt": "2026-12-01T16:08:34.370Z"
     },
     {
       "id": "5",

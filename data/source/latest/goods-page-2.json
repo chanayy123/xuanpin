@@ -4,8 +4,32 @@
   "data": {
     "pageNo": 2,
     "pageSize": 100,
-    "total": 112,
+    "total": 113,
     "records": [
+      {
+        "goodsId": 17,
+        "goodsTitle": "常用 涤纶 矩形眼镜布",
+        "status": 1,
+        "coverImageUrl": "https://cdn.taojinchuhai.cn/public/prod/product/202606/07/2772/c0fddd1e-e6c4-4bbb-984f-8151fe99da22.jpg",
+        "carouselImageUrl": "https://cdn.taojinchuhai.cn/public/prod/product/202606/07/2772/c0fddd1e-e6c4-4bbb-984f-8151fe99da22.jpg",
+        "priceMin": 2.1,
+        "priceMax": 16.2,
+        "weightMin": 15,
+        "weightMax": 100,
+        "deliveryTime": 0,
+        "deliveryTimeText": "24小时发货",
+        "selfDeliveryWarehouse": 1,
+        "selfDeliveryWarehouseText": "义乌仓自送",
+        "platformIds": [
+          1
+        ],
+        "platformNames": [
+          "Temu"
+        ],
+        "multiPlatform": false,
+        "favorite": false,
+        "shareUrl": "/merchant/selection/goods/17"
+      },
       {
         "goodsId": 16,
         "goodsTitle": "1PC   涤纶  走廊毯",
@@ -297,8 +321,8 @@
     ],
     "empty": false
   },
-  "timestamp": "2026-11-30 16:27:30",
-  "traceId": "6060054f4b0048ae972ee5b878d1166b",
+  "timestamp": "2026-12-02 00:08:35",
+  "traceId": "ee39922a7b774f28ab9cbab2cb020742",
   "failed": false,
   "success": true
 }

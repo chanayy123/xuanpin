@@ -1,816 +1,823 @@
 {
   "schemaVersion": 1,
   "source": "https://taojinchuhai.cn/api",
-  "observedAt": "2026-11-30T08:27:41.759Z",
-  "sourceTotal": 112,
-  "fetchedRecords": 112,
+  "observedAt": "2026-12-01T16:08:44.193Z",
+  "sourceTotal": 113,
+  "fetchedRecords": 113,
   "detailFailures": 0,
   "sanitization": "Sensitive field names redacted recursively; no session or request headers collected.",
   "files": [
     {
       "filename": "category-tree.json",
       "url": "https://taojinchuhai.cn/api/merchant/selection/category/tree",
-      "observedAt": "2026-11-30T08:27:30.490Z",
-      "sha256": "27eb3b1354915d4f211220771430ac92498f52102fbd2639b3a6fafdadea7693",
+      "observedAt": "2026-12-01T16:08:35.615Z",
+      "sha256": "6267cd5a20229d9d0d8bb228c136a188eec25dd5584d4ba7487e91686180a291",
       "bytes": 87025
     },
     {
       "filename": "goods-detail-1.json",
       "url": "https://taojinchuhai.cn/api/goods/1/detail",
-      "observedAt": "2026-11-30T08:27:41.418Z",
-      "sha256": "614f0424e9b3db4c6c8efc10f6d89bb71c2a2c6f1962cc103daa140eadde2167",
-      "bytes": 14990
+      "observedAt": "2026-12-01T16:08:44.141Z",
+      "sha256": "4babcf4d8613f158445f1758c3e82ea3335791c3a6241b5066a7aeb9142ff972",
+      "bytes": 13715
     },
     {
       "filename": "goods-detail-100.json",
       "url": "https://taojinchuhai.cn/api/goods/100/detail",
-      "observedAt": "2026-11-30T08:27:33.616Z",
-      "sha256": "1feb42f8327b48c09f030a36d46f9452c3e7fe18814bc3f48999dae06341f255",
-      "bytes": 12234
+      "observedAt": "2026-12-01T16:08:38.216Z",
+      "sha256": "ab07f06873f60dc3e5965083590016322c8ed87e8e784595667c45d8d9d6d1fa",
+      "bytes": 11493
     },
     {
       "filename": "goods-detail-101.json",
       "url": "https://taojinchuhai.cn/api/goods/101/detail",
-      "observedAt": "2026-11-30T08:27:33.552Z",
-      "sha256": "53d585a77712df6b3d694a2aaceb6225679a3dbd2a3a8d298244e7ae01ac2fc8",
-      "bytes": 10422
+      "observedAt": "2026-12-01T16:08:38.150Z",
+      "sha256": "f5b90ad29c6eb89299d8d78b66018d528ac753ac49920921028a49f83c9f1cfd",
+      "bytes": 9681
     },
     {
       "filename": "goods-detail-102.json",
       "url": "https://taojinchuhai.cn/api/goods/102/detail",
-      "observedAt": "2026-11-30T08:27:33.369Z",
-      "sha256": "24b9ab2d61e7dddb09f503837c3f910a643c26c514cc97e3b23073c146965b6c",
-      "bytes": 13819
+      "observedAt": "2026-12-01T16:08:38.029Z",
+      "sha256": "bce5a0a5437094e508877fe03c548d0c783c1a93cb7163deb011e4d20f3955e4",
+      "bytes": 12337
     },
     {
       "filename": "goods-detail-103.json",
       "url": "https://taojinchuhai.cn/api/goods/103/detail",
-      "observedAt": "2026-11-30T08:27:33.362Z",
-      "sha256": "1908af3323de10eb1485f2a6ed821b912f55eb2af820b2353803c4989489ad9c",
-      "bytes": 11868
+      "observedAt": "2026-12-01T16:08:38.011Z",
+      "sha256": "84aabbde0cd370b1e4d858a6b85aebccab44542739f467fd5b6093eff60049b9",
+      "bytes": 11127
     },
     {
       "filename": "goods-detail-106.json",
       "url": "https://taojinchuhai.cn/api/goods/106/detail",
-      "observedAt": "2026-11-30T08:27:33.302Z",
-      "sha256": "832241070183903ba366be650df2d6b285d84718ce721ce5841626050531ad8d",
-      "bytes": 14640
+      "observedAt": "2026-12-01T16:08:37.953Z",
+      "sha256": "4a0b83ca308f1d9f9e01f9e6854958c142b511728b1d5a20a082eb0c4301ec29",
+      "bytes": 13899
     },
     {
       "filename": "goods-detail-107.json",
       "url": "https://taojinchuhai.cn/api/goods/107/detail",
-      "observedAt": "2026-11-30T08:27:33.108Z",
-      "sha256": "62a35ff7eb18dad0da08a7cdef9a11f8000c0a3873e26d4d69da6938e56b6da1",
-      "bytes": 17318
+      "observedAt": "2026-12-01T16:08:37.833Z",
+      "sha256": "40525ebc2d0236deda45cc51e47a5a1688b4cd1f22ceedc08d006341ab7bb24e",
+      "bytes": 13469
     },
     {
       "filename": "goods-detail-108.json",
       "url": "https://taojinchuhai.cn/api/goods/108/detail",
-      "observedAt": "2026-11-30T08:27:33.115Z",
-      "sha256": "ade4f526e4df32e60fb3629fda77b38f02fe0b6b1fc1948d9afa423fdf713586",
-      "bytes": 15017
+      "observedAt": "2026-12-01T16:08:37.806Z",
+      "sha256": "9560247d13122277a451109621312b189a679cba97b1d79e02bed638be806248",
+      "bytes": 14276
     },
     {
       "filename": "goods-detail-110.json",
       "url": "https://taojinchuhai.cn/api/goods/110/detail",
-      "observedAt": "2026-11-30T08:27:33.050Z",
-      "sha256": "00e947122d04d4b55720fdbbcab6fc05632fa520fb688e3140230bae558b41bb",
-      "bytes": 13136
+      "observedAt": "2026-12-01T16:08:37.756Z",
+      "sha256": "71abf0a1bd86aa9ec6bae9be2336d078c1642e45433cfe0d9554da2268d8da99",
+      "bytes": 12395
     },
     {
       "filename": "goods-detail-112.json",
       "url": "https://taojinchuhai.cn/api/goods/112/detail",
-      "observedAt": "2026-11-30T08:27:32.852Z",
-      "sha256": "a7e9a651490fc98ecd753cf7ecbab5b02f808e64b5d7403e0206bcd63520e367",
-      "bytes": 11076
+      "observedAt": "2026-12-01T16:08:37.635Z",
+      "sha256": "07d7e70f744e166611a0f3ea2402b2f73fc2ee8710d5cc7341db828bd544cf09",
+      "bytes": 10335
     },
     {
       "filename": "goods-detail-113.json",
       "url": "https://taojinchuhai.cn/api/goods/113/detail",
-      "observedAt": "2026-11-30T08:27:32.849Z",
-      "sha256": "f34d08c148671ea7e86613f1f6f33c53169ac51f5d0585f346486307710b3c7e",
-      "bytes": 10502
+      "observedAt": "2026-12-01T16:08:37.603Z",
+      "sha256": "ff19aaa9bd2b0cad3f20425be16590f5b6ebe1410193da4c74c7c4d9bdce91ce",
+      "bytes": 9761
     },
     {
       "filename": "goods-detail-114.json",
       "url": "https://taojinchuhai.cn/api/goods/114/detail",
-      "observedAt": "2026-11-30T08:27:32.800Z",
-      "sha256": "c188613b009906103813e41e6f18e45b43148175bbecb94ff3409b99c8e4dfb9",
-      "bytes": 10455
+      "observedAt": "2026-12-01T16:08:37.558Z",
+      "sha256": "2e527ccbe750376246a93e8c32205a1b1859f695663a92076cdfc6175000d9ee",
+      "bytes": 9714
     },
     {
       "filename": "goods-detail-115.json",
       "url": "https://taojinchuhai.cn/api/goods/115/detail",
-      "observedAt": "2026-11-30T08:27:32.592Z",
-      "sha256": "454664892fab4bf1300f1650c00c4f41207a99f38c642b8c4b95cfd26f6e6b37",
-      "bytes": 14850
+      "observedAt": "2026-12-01T16:08:37.438Z",
+      "sha256": "2afaccdcc2760f5f64d1d4a45bd2de609eece12ab55e1446730ffb8ff5b35ff7",
+      "bytes": 13368
     },
     {
       "filename": "goods-detail-116.json",
       "url": "https://taojinchuhai.cn/api/goods/116/detail",
-      "observedAt": "2026-11-30T08:27:32.580Z",
-      "sha256": "d7f73311c362746d0fe3245a7e97a87e45a03b0ca340047256440cb1c9765278",
-      "bytes": 15822
+      "observedAt": "2026-12-01T16:08:37.399Z",
+      "sha256": "2bf74bfb4c4f637c3ea9ce21d0b0d30de58391c341ebcb8e5ef42429b5727c8c",
+      "bytes": 15081
     },
     {
       "filename": "goods-detail-117.json",
       "url": "https://taojinchuhai.cn/api/goods/117/detail",
-      "observedAt": "2026-11-30T08:27:32.543Z",
-      "sha256": "d3f5600f2e467cd397bac8ff0884a0b4e9d33cfbaee4ec7eed4f5707494b4bf5",
-      "bytes": 11505
+      "observedAt": "2026-12-01T16:08:37.362Z",
+      "sha256": "23490a92fda5888127634ef513cc2d6dce847262da7cc5b5f21b944192541204",
+      "bytes": 10764
     },
     {
       "filename": "goods-detail-118.json",
       "url": "https://taojinchuhai.cn/api/goods/118/detail",
-      "observedAt": "2026-11-30T08:27:32.337Z",
-      "sha256": "9c14b0dfe2c7645474fb36b9c5312f5f5867db30f3c4135e780162fbdf1e9a78",
-      "bytes": 18013
+      "observedAt": "2026-12-01T16:08:37.241Z",
+      "sha256": "016c4a5d6cca0220fa13897a40692ae2405ec98c59002f6074d2dedec5126ecf",
+      "bytes": 15796
     },
     {
       "filename": "goods-detail-119.json",
       "url": "https://taojinchuhai.cn/api/goods/119/detail",
-      "observedAt": "2026-11-30T08:27:32.325Z",
-      "sha256": "c9a54a06f6e2936c40ef55344cc50d5e4bf68da6bd2f175b1af789ddea2df44f",
-      "bytes": 11282
+      "observedAt": "2026-12-01T16:08:37.195Z",
+      "sha256": "8963d788a3aec3d18b6332385aef9f026fa1d284f2e5804b6665195d24b182ab",
+      "bytes": 10543
     },
     {
       "filename": "goods-detail-12.json",
       "url": "https://taojinchuhai.cn/api/goods/12/detail",
-      "observedAt": "2026-11-30T08:27:40.662Z",
-      "sha256": "b3966ebf75c838435b2f02ca504f2a654938f9ca56dd9af15d8107b20003eca4",
-      "bytes": 23032
+      "observedAt": "2026-12-01T16:08:43.572Z",
+      "sha256": "e8e35170f781be5c7d199e047ec1c743b06229797ac2c3421dda3182a951045c",
+      "bytes": 20821
     },
     {
       "filename": "goods-detail-120.json",
       "url": "https://taojinchuhai.cn/api/goods/120/detail",
-      "observedAt": "2026-11-30T08:27:32.296Z",
-      "sha256": "3a09120dc000d677066fda009d217e9c4e0992e663edd79366791e7c5dd0693d",
-      "bytes": 12570
+      "observedAt": "2026-12-01T16:08:37.165Z",
+      "sha256": "aa2714e65f11a7499d85f421a4a6465b7b6f0f54e558fd8365fff68e02412fef",
+      "bytes": 11088
     },
     {
       "filename": "goods-detail-121.json",
       "url": "https://taojinchuhai.cn/api/goods/121/detail",
-      "observedAt": "2026-11-30T08:27:32.040Z",
-      "sha256": "c33be1b0fbec9e0c30011334fbbebe4f170ae5216712290fe2a02f5d61477269",
-      "bytes": 13449
+      "observedAt": "2026-12-01T16:08:37.045Z",
+      "sha256": "a2bcc1ea8d596edf6cd0e733ec4680f51d10854bd833891f3f4f6537ddd87fa8",
+      "bytes": 12708
     },
     {
       "filename": "goods-detail-122.json",
       "url": "https://taojinchuhai.cn/api/goods/122/detail",
-      "observedAt": "2026-11-30T08:27:31.791Z",
-      "sha256": "d39f8a0358d245e30712f68bf34b33a13f5b38233e427069cc7608318b73522f",
-      "bytes": 10768
+      "observedAt": "2026-12-01T16:08:36.849Z",
+      "sha256": "41da452a10c468f8c255b70c2400f94a51afc65d90feaa176dcd72de2e334e8a",
+      "bytes": 10027
     },
     {
       "filename": "goods-detail-124.json",
       "url": "https://taojinchuhai.cn/api/goods/124/detail",
-      "observedAt": "2026-11-30T08:27:31.543Z",
-      "sha256": "6ea4e899da00ce811b9b141fcf7cc1b9e61731310b70ea24a83aafbf357d24ec",
-      "bytes": 13828
+      "observedAt": "2026-12-01T16:08:36.653Z",
+      "sha256": "daa13ecd9df6be596f8a1e4c6bb45f0407e47ccd5d189bdbeecb39c91d06ab62",
+      "bytes": 12346
     },
     {
       "filename": "goods-detail-125.json",
       "url": "https://taojinchuhai.cn/api/goods/125/detail",
-      "observedAt": "2026-11-30T08:27:32.072Z",
-      "sha256": "ef72fca6ef62b1495da48d626eaa25dd719f500942a2ad26dae71e9260dd68af",
-      "bytes": 15143
+      "observedAt": "2026-12-01T16:08:36.449Z",
+      "sha256": "fef3cadb38558816238c44f68687a32c35869f0ebc23c3ffa616817951ac17cd",
+      "bytes": 12920
     },
     {
       "filename": "goods-detail-127.json",
       "url": "https://taojinchuhai.cn/api/goods/127/detail",
-      "observedAt": "2026-11-30T08:27:32.078Z",
-      "sha256": "a4352a897ad22faca60a4a243a5ab8d2e4748bbbd72991e9d1d45d05d743f5d3",
-      "bytes": 11406
+      "observedAt": "2026-12-01T16:08:36.990Z",
+      "sha256": "0e0ea915a8f7251e1b02c83d4a32ac492d0cddad6e0b74c8c65e69c06646f709",
+      "bytes": 10665
+    },
+    {
+      "filename": "goods-detail-128.json",
+      "url": "https://taojinchuhai.cn/api/goods/128/detail",
+      "observedAt": "2026-12-01T16:08:36.967Z",
+      "sha256": "3ce67d53f72800c564b8a187a7c39158ed6ba8dbe88ec064a7dd1bc9648e9e0f",
+      "bytes": 14227
     },
     {
       "filename": "goods-detail-129.json",
       "url": "https://taojinchuhai.cn/api/goods/129/detail",
-      "observedAt": "2026-11-30T08:27:31.293Z",
-      "sha256": "01f563658b1f94a8385f80d74f130d318ef6879c7847be566a9ac25bb35bb4d1",
-      "bytes": 17291
+      "observedAt": "2026-12-01T16:08:36.251Z",
+      "sha256": "bd0102665a20f9bb1bf59030dc024cb5f8decc7d9ad3372b947eb9d1f3ec0cdf",
+      "bytes": 14335
     },
     {
       "filename": "goods-detail-13.json",
       "url": "https://taojinchuhai.cn/api/goods/13/detail",
-      "observedAt": "2026-11-30T08:27:40.632Z",
-      "sha256": "c4c7c253c58d3d3c64718d611b736e81c06e35065780b3a8da9014d9fd7e85a0",
-      "bytes": 17636
+      "observedAt": "2026-12-01T16:08:43.553Z",
+      "sha256": "dd3e962a64654e9eaf608577d0a5ead78ecb25748fbfd5b1c0dae29667d7fdd8",
+      "bytes": 15431
     },
     {
       "filename": "goods-detail-14.json",
       "url": "https://taojinchuhai.cn/api/goods/14/detail",
-      "observedAt": "2026-11-30T08:27:40.435Z",
-      "sha256": "8a7b7c28eb94773a4f2fa1e73ccb83fe424d27de70415708bfd928c872701210",
-      "bytes": 18746
+      "observedAt": "2026-12-01T16:08:43.514Z",
+      "sha256": "21aefa213743cbb4f4f41973149a254fc6db028e900857ad8e559494a5f06078",
+      "bytes": 17276
     },
     {
       "filename": "goods-detail-16.json",
       "url": "https://taojinchuhai.cn/api/goods/16/detail",
-      "observedAt": "2026-11-30T08:27:40.405Z",
-      "sha256": "cab0456d69a88760d9facf460127497e73a06429ca0ec056b666945f7c8d5186",
-      "bytes": 20365
+      "observedAt": "2026-12-01T16:08:43.364Z",
+      "sha256": "3134c3e0fb001b7f5dd8270d58f13b741425305ce5ba2ec51aecc2c300f4c3cd",
+      "bytes": 18154
     },
     {
       "filename": "goods-detail-17.json",
       "url": "https://taojinchuhai.cn/api/goods/17/detail",
-      "observedAt": "2026-11-30T08:27:40.378Z",
-      "sha256": "173cade0bf455916eb59d4a4b386b594e3bbdd26973eef046acf0fdd631b44fe",
-      "bytes": 16126
+      "observedAt": "2026-12-01T16:08:43.356Z",
+      "sha256": "6c223075b6246fe4877afe0484a40a4c9ce6177a1f90ee6b853f467426ec4ca4",
+      "bytes": 13186
     },
     {
       "filename": "goods-detail-18.json",
       "url": "https://taojinchuhai.cn/api/goods/18/detail",
-      "observedAt": "2026-11-30T08:27:40.162Z",
-      "sha256": "dbb69003e4dd286419629b4833088cdf66778335695faaa94d682d9c2f1ce648",
-      "bytes": 12633
+      "observedAt": "2026-12-01T16:08:43.315Z",
+      "sha256": "c4150c0cb52939a2a3e4aa6ac491b92865a658d6591993dc291c7216421f96e6",
+      "bytes": 11163
     },
     {
       "filename": "goods-detail-19.json",
       "url": "https://taojinchuhai.cn/api/goods/19/detail",
-      "observedAt": "2026-11-30T08:27:40.133Z",
-      "sha256": "6d857283c0bddc384eab15912fc531b4cb9da32387d89ad4e490d8e748feac13",
-      "bytes": 17659
+      "observedAt": "2026-12-01T16:08:43.159Z",
+      "sha256": "71c98ac3972d464c17e617b200f48671d59f9ac3812bdf2ba03e9b73791d2cbc",
+      "bytes": 16377
     },
     {
       "filename": "goods-detail-2.json",
       "url": "https://taojinchuhai.cn/api/goods/2/detail",
-      "observedAt": "2026-11-30T08:27:41.705Z",
-      "sha256": "68662bb77e1fd553e106c5e06229d4050062a01337cd4a4d30d77835cbbf1644",
-      "bytes": 13780
+      "observedAt": "2026-12-01T16:08:44.107Z",
+      "sha256": "14de02a24819d0f6029c2cee2b04d4b990304ce5b9720ccd07292f171ff4d31f",
+      "bytes": 13049
     },
     {
       "filename": "goods-detail-21.json",
       "url": "https://taojinchuhai.cn/api/goods/21/detail",
-      "observedAt": "2026-11-30T08:27:40.119Z",
-      "sha256": "35cab3d34203248a8e0d6317b6aa48755791440bd1236b795dbfa82aed48160d",
-      "bytes": 24021
+      "observedAt": "2026-12-01T16:08:43.158Z",
+      "sha256": "b9fe1ed35420be4f4bb3c7ff2169e145be4ef571f2e01eb6b600e26f4c00a7f1",
+      "bytes": 19054
     },
     {
       "filename": "goods-detail-22.json",
       "url": "https://taojinchuhai.cn/api/goods/22/detail",
-      "observedAt": "2026-11-30T08:27:39.888Z",
-      "sha256": "897e812f660e156e62bd893922ab22cf3295c98f6e5cc306f6937a866d8518a4",
-      "bytes": 13906
+      "observedAt": "2026-12-01T16:08:43.111Z",
+      "sha256": "0707927ef2fb72879cef9c71e1fcb2cd03b9c8e9f54a28d196d89ec8689e071c",
+      "bytes": 11683
     },
     {
       "filename": "goods-detail-23.json",
       "url": "https://taojinchuhai.cn/api/goods/23/detail",
-      "observedAt": "2026-11-30T08:27:39.867Z",
-      "sha256": "19391ddc882f82209d7d2f16a899c84cd19a39cc499e98dde593003efffe84bd",
-      "bytes": 15971
+      "observedAt": "2026-12-01T16:08:42.961Z",
+      "sha256": "33e1e5a3c354af29e11b5808cd8450bbfc0a2da93a429963cb610c15022024da",
+      "bytes": 13748
     },
     {
       "filename": "goods-detail-24.json",
       "url": "https://taojinchuhai.cn/api/goods/24/detail",
-      "observedAt": "2026-11-30T08:27:39.870Z",
-      "sha256": "368a783ef168118f645453e3837217d45ed3cba3051231c4bef408434c09503f",
-      "bytes": 55528
+      "observedAt": "2026-12-01T16:08:42.951Z",
+      "sha256": "1346a21acb175457f008741be65b5f72fb67f5d1950dd2285c0fd99fb171fe95",
+      "bytes": 37058
     },
     {
       "filename": "goods-detail-25.json",
       "url": "https://taojinchuhai.cn/api/goods/25/detail",
-      "observedAt": "2026-11-30T08:27:39.625Z",
-      "sha256": "42d4b8d3d2f70414a30cfd4137c0d20ac07453ccd49b0cbad97cb64d5a6d83c8",
-      "bytes": 20879
+      "observedAt": "2026-12-01T16:08:42.913Z",
+      "sha256": "4a62d4be48c00605a69a0b07709f2e1e3b8898946761d4746241c4cec8463c1a",
+      "bytes": 18674
     },
     {
       "filename": "goods-detail-27.json",
       "url": "https://taojinchuhai.cn/api/goods/27/detail",
-      "observedAt": "2026-11-30T08:27:39.608Z",
-      "sha256": "10af0a5539ffc38837dee04e4249bf93c6de00f3e749d3059374c08e0e704a04",
-      "bytes": 21037
+      "observedAt": "2026-12-01T16:08:42.765Z",
+      "sha256": "385e26ddac8170489c7aeb256dedb8a90ddfd1700d76cbd1dcbd8323a6655b61",
+      "bytes": 18814
     },
     {
       "filename": "goods-detail-28.json",
       "url": "https://taojinchuhai.cn/api/goods/28/detail",
-      "observedAt": "2026-11-30T08:27:39.604Z",
-      "sha256": "be44bfd3f3c7a405d094042d8963c4b889f1c37d648b375781511d0bc7d44030",
-      "bytes": 23143
+      "observedAt": "2026-12-01T16:08:42.742Z",
+      "sha256": "9d164fe67e35b3bb564f4029c6d25fe67ef104157a95910017907d8c1c2ed13e",
+      "bytes": 19089
     },
     {
       "filename": "goods-detail-29.json",
       "url": "https://taojinchuhai.cn/api/goods/29/detail",
-      "observedAt": "2026-11-30T08:27:39.368Z",
-      "sha256": "14451a530f5339a1583efc6172fdbe1f830e8bf0fd31900ad18370bdc2c6f993",
-      "bytes": 20385
+      "observedAt": "2026-12-01T16:08:42.714Z",
+      "sha256": "de1d90f6f325568a9885cfdefd48b20602ffe5332bfe98ada8e076b2246d2725",
+      "bytes": 18174
     },
     {
       "filename": "goods-detail-3.json",
       "url": "https://taojinchuhai.cn/api/goods/3/detail",
-      "observedAt": "2026-11-30T08:27:41.179Z",
-      "sha256": "bb31ea610838ef94d586b7cff081fc4770d0e5a044c23c31c0f9f777c257887d",
-      "bytes": 16619
+      "observedAt": "2026-12-01T16:08:43.982Z",
+      "sha256": "7ec1a2957c550c678e41d4dc3bfd3acf5e1410452a84e0c6d63eaa31dc063a78",
+      "bytes": 15141
     },
     {
       "filename": "goods-detail-31.json",
       "url": "https://taojinchuhai.cn/api/goods/31/detail",
-      "observedAt": "2026-11-30T08:27:39.335Z",
-      "sha256": "b2e28dbfb17147d8ab26ff2f1e33dbb037ec6a755f998d281f3bd4badc3a4d52",
-      "bytes": 21836
+      "observedAt": "2026-12-01T16:08:42.568Z",
+      "sha256": "a2fb01335ef764dc7956798b0798319055cdafd971cd3d8e2a739cb28a8dbc54",
+      "bytes": 18888
     },
     {
       "filename": "goods-detail-33.json",
       "url": "https://taojinchuhai.cn/api/goods/33/detail",
-      "observedAt": "2026-11-30T08:27:39.338Z",
-      "sha256": "bb660e7f4ba3106c8bf205d9994807c9bf76a6b00cd2ea1f7ab8f495eff7b553",
-      "bytes": 18285
+      "observedAt": "2026-12-01T16:08:42.535Z",
+      "sha256": "02a6b533b99edda108914bbaf60cd8b742c624272210c741291743a99c4cdbca",
+      "bytes": 16074
     },
     {
       "filename": "goods-detail-34.json",
       "url": "https://taojinchuhai.cn/api/goods/34/detail",
-      "observedAt": "2026-11-30T08:27:39.088Z",
-      "sha256": "3ac6459605300f2360c36f9ed07041e2ef6adc372f0dd018ad7c7656389e1810",
-      "bytes": 16529
+      "observedAt": "2026-12-01T16:08:42.515Z",
+      "sha256": "d5799903287c64d77c6b537ec114a8f80f05ff097052999844dd5f31c8ca98e9",
+      "bytes": 14316
     },
     {
       "filename": "goods-detail-35.json",
       "url": "https://taojinchuhai.cn/api/goods/35/detail",
-      "observedAt": "2026-11-30T08:27:39.077Z",
-      "sha256": "085a705c13f746447f4350150ad723bffbb2bc1aa98f2bb6a82b0357b263e9f7",
-      "bytes": 11338
+      "observedAt": "2026-12-01T16:08:42.371Z",
+      "sha256": "460a71310d3056465db109ae7c13778c04bb5dc9efc9ccabe103742656e2f5fb",
+      "bytes": 10599
     },
     {
       "filename": "goods-detail-36.json",
       "url": "https://taojinchuhai.cn/api/goods/36/detail",
-      "observedAt": "2026-11-30T08:27:39.077Z",
-      "sha256": "ca8db299a19507d082ddae0de7f62d94397d5d8a533d223b646a4e655a098f84",
-      "bytes": 11504
+      "observedAt": "2026-12-01T16:08:42.314Z",
+      "sha256": "1610e9deb7599ef5b55ef5c7dff808fcb9ba8402e4b5e1bec9384cd2a586bf97",
+      "bytes": 10765
     },
     {
       "filename": "goods-detail-37.json",
       "url": "https://taojinchuhai.cn/api/goods/37/detail",
-      "observedAt": "2026-11-30T08:27:38.822Z",
-      "sha256": "9e5a124a7fed9d27cc53d55d9378af52764d97ed3f132391ac796f7d694fd1c6",
-      "bytes": 20430
+      "observedAt": "2026-12-01T16:08:42.329Z",
+      "sha256": "ee555d81ee6481f1017281530e46fd1192a61351a270148dbd75ef3164070220",
+      "bytes": 18207
     },
     {
       "filename": "goods-detail-38.json",
       "url": "https://taojinchuhai.cn/api/goods/38/detail",
-      "observedAt": "2026-11-30T08:27:38.816Z",
-      "sha256": "db14aee9f6197b9e166ac3348d0d14acb42a68ee8283747cc3777eb194b24699",
-      "bytes": 23043
+      "observedAt": "2026-12-01T16:08:42.176Z",
+      "sha256": "b5b41ee8b1a3dd3e5761d444c2c12409a12b8101bb3aa48c1c1476cf31d906d9",
+      "bytes": 22304
     },
     {
       "filename": "goods-detail-39.json",
       "url": "https://taojinchuhai.cn/api/goods/39/detail",
-      "observedAt": "2026-11-30T08:27:38.806Z",
-      "sha256": "62db5966e90f5243530a890a1441727a6d3df55a50182547f931be83741d78ca",
-      "bytes": 15610
+      "observedAt": "2026-12-01T16:08:42.117Z",
+      "sha256": "e6a4e20190a2d08dc34b412d1e3107d375f3be1035a2cc840c6a51e1cbed8167",
+      "bytes": 14871
     },
     {
       "filename": "goods-detail-4.json",
       "url": "https://taojinchuhai.cn/api/goods/4/detail",
-      "observedAt": "2026-11-30T08:27:41.150Z",
-      "sha256": "489265ca62644796d41726ba3ba2186f1c70324533c435789e306181d2604cb7",
-      "bytes": 18176
+      "observedAt": "2026-12-01T16:08:43.946Z",
+      "sha256": "8a04a0570d9be29c5162eb3209cce273d2c9eb44b2a89c122b0800b7a784a761",
+      "bytes": 15961
     },
     {
       "filename": "goods-detail-40.json",
       "url": "https://taojinchuhai.cn/api/goods/40/detail",
-      "observedAt": "2026-11-30T08:27:38.561Z",
-      "sha256": "b31ef12d532fd3f44f68dd6002041742ae193e26f32aa95e36c60c76e507dc0e",
-      "bytes": 17706
+      "observedAt": "2026-12-01T16:08:42.115Z",
+      "sha256": "73be4708d3d9ae00dac8e5c2ae65c66d91cd45d345ecdafcb6a210e178b17384",
+      "bytes": 16967
     },
     {
       "filename": "goods-detail-41.json",
       "url": "https://taojinchuhai.cn/api/goods/41/detail",
-      "observedAt": "2026-11-30T08:27:38.554Z",
-      "sha256": "f27bbaa90dac4e27a82ab4a77f6d93530eb0d67732519f220bb70d446d13f4be",
-      "bytes": 21146
+      "observedAt": "2026-12-01T16:08:41.977Z",
+      "sha256": "2c9a63b09304231f1d8d350973d7fe996e95ad164bbe6a3b0cd4a134f0e58ed3",
+      "bytes": 18190
     },
     {
       "filename": "goods-detail-42.json",
       "url": "https://taojinchuhai.cn/api/goods/42/detail",
-      "observedAt": "2026-11-30T08:27:38.539Z",
-      "sha256": "e98a73968bf5587c4a6c19224a9d92b13280362ce60344c156d725df4f5e3879",
-      "bytes": 15666
+      "observedAt": "2026-12-01T16:08:41.919Z",
+      "sha256": "7c7ca156def024d941e19b049389592ed5001a2d88ea31f0c85034353283adab",
+      "bytes": 14188
     },
     {
       "filename": "goods-detail-44.json",
       "url": "https://taojinchuhai.cn/api/goods/44/detail",
-      "observedAt": "2026-11-30T08:27:38.305Z",
-      "sha256": "ebc49240b8c3d4e0e64ec2a8881a5e2ca61e03020cb752549fa1c73d14cd5c5f",
-      "bytes": 15973
+      "observedAt": "2026-12-01T16:08:41.909Z",
+      "sha256": "0dcf2f10b6bd1d02047d93dbc2d4e9c106ae0cd38646f9d8b92e06d30bde208d",
+      "bytes": 15234
     },
     {
       "filename": "goods-detail-45.json",
       "url": "https://taojinchuhai.cn/api/goods/45/detail",
-      "observedAt": "2026-11-30T08:27:38.279Z",
-      "sha256": "e871ca1414a1e62c8ec3bf8d1f671b8f4feb379dfc3dbf0f0dbd23d6198df5f2",
-      "bytes": 11215
+      "observedAt": "2026-12-01T16:08:41.780Z",
+      "sha256": "3e25098b844fbe9ccc15cbc64d230f93de4b8366af31da14abc4f224d686985c",
+      "bytes": 10476
     },
     {
       "filename": "goods-detail-46.json",
       "url": "https://taojinchuhai.cn/api/goods/46/detail",
-      "observedAt": "2026-11-30T08:27:38.270Z",
-      "sha256": "5aefb533748e3d703c69bb246dba7e2c17ec7bb11503c5f31e9ad1030fb4be86",
-      "bytes": 13919
+      "observedAt": "2026-12-01T16:08:41.722Z",
+      "sha256": "a0279abee30677263ac20cf4cac844019f6e0aa5e67c79c2400b4ae8f47267c4",
+      "bytes": 13182
     },
     {
       "filename": "goods-detail-47.json",
       "url": "https://taojinchuhai.cn/api/goods/47/detail",
-      "observedAt": "2026-11-30T08:27:38.050Z",
-      "sha256": "80c3d938994c27e63801254c0d773195a32750998b59a61a5874cebdfa67bcbe",
-      "bytes": 22371
+      "observedAt": "2026-12-01T16:08:41.704Z",
+      "sha256": "46e37f4ef995b70e0235829c9f60d10767f3e49c810a1ef9757e7d6a7728383a",
+      "bytes": 20154
     },
     {
       "filename": "goods-detail-48.json",
       "url": "https://taojinchuhai.cn/api/goods/48/detail",
-      "observedAt": "2026-11-30T08:27:38.012Z",
-      "sha256": "e73466aeee2e5c0ae3267f4ff1093c26ac53350a4a526f6f599ba1ab41d94494",
-      "bytes": 16774
+      "observedAt": "2026-12-01T16:08:41.583Z",
+      "sha256": "c5eda935532d3eebe16bcc091d29cdb5c5910675837d6896c4a8e234cfc6462e",
+      "bytes": 13818
     },
     {
       "filename": "goods-detail-49.json",
       "url": "https://taojinchuhai.cn/api/goods/49/detail",
-      "observedAt": "2026-11-30T08:27:37.998Z",
-      "sha256": "5f3602035c7686fe75c713fafa8889bee3a35d5b51e24d78b0102efd22fd6605",
-      "bytes": 24689
+      "observedAt": "2026-12-01T16:08:41.523Z",
+      "sha256": "e6d2966c2f91e554bb6d72da6d79c52ca7ef69a7e1ab193422dead3ccbde65eb",
+      "bytes": 20263
     },
     {
       "filename": "goods-detail-5.json",
       "url": "https://taojinchuhai.cn/api/goods/5/detail",
-      "observedAt": "2026-11-30T08:27:40.967Z",
-      "sha256": "8dbe7764e7c4cadd27d70f85fd7c19b89cfb3a2fe6b7292e4bc4fdf48c8e0f1e",
-      "bytes": 11167
+      "observedAt": "2026-12-01T16:08:43.909Z",
+      "sha256": "1cf168b820474e3df4e045275955d049e704b70a44a5c8b6ba219d249c363ed8",
+      "bytes": 9887
     },
     {
       "filename": "goods-detail-50.json",
       "url": "https://taojinchuhai.cn/api/goods/50/detail",
-      "observedAt": "2026-11-30T08:27:37.784Z",
-      "sha256": "1ecdd5a00178a00cfaabcc12c1eaa62490690021395dfc52344d0dfccff87edd",
-      "bytes": 14968
+      "observedAt": "2026-12-01T16:08:41.497Z",
+      "sha256": "3265df9b59efa52a6a32d99a204605ac319c317306804cb0050864cd11117608",
+      "bytes": 14229
     },
     {
       "filename": "goods-detail-51.json",
       "url": "https://taojinchuhai.cn/api/goods/51/detail",
-      "observedAt": "2026-11-30T08:27:37.750Z",
-      "sha256": "b86f21aa2baa8938b52330d767c75129a07c1b717ffda855d88a98f763407f04",
-      "bytes": 20136
+      "observedAt": "2026-12-01T16:08:41.387Z",
+      "sha256": "661388feb19d2415c7dce8eb0553f1721c63a993b6e493c770010b6d5671a465",
+      "bytes": 17919
     },
     {
       "filename": "goods-detail-52.json",
       "url": "https://taojinchuhai.cn/api/goods/52/detail",
-      "observedAt": "2026-11-30T08:27:37.736Z",
-      "sha256": "f4e31127cbd0f211eab02a455f24c0ae810e259531999bd420504136dc722791",
-      "bytes": 16480
+      "observedAt": "2026-12-01T16:08:41.325Z",
+      "sha256": "02d6eb32a83009c2fae1a978c35195ba71fba07e588b80ea0aeec29b16e80100",
+      "bytes": 14263
     },
     {
       "filename": "goods-detail-53.json",
       "url": "https://taojinchuhai.cn/api/goods/53/detail",
-      "observedAt": "2026-11-30T08:27:37.524Z",
-      "sha256": "1ee66fcda082358978cf8bbc684dbe3876e114bd18ead3f616741e9278eec31e",
-      "bytes": 16129
+      "observedAt": "2026-12-01T16:08:41.292Z",
+      "sha256": "0e3188483f14fcb2b143e23036640f52a8970fe416c171b18a131d58d7c70d3e",
+      "bytes": 15392
     },
     {
       "filename": "goods-detail-54.json",
       "url": "https://taojinchuhai.cn/api/goods/54/detail",
-      "observedAt": "2026-11-30T08:27:37.495Z",
-      "sha256": "02731642e06f6eb09841d20db1b572a7ebefe33230ebb16e6cbd33a91d5b7cf0",
-      "bytes": 22230
+      "observedAt": "2026-12-01T16:08:41.191Z",
+      "sha256": "073f10ef45ae0f258c0548bcdc2ba6e9f5c5ebaa482bdb5e6b48ee840d0f670e",
+      "bytes": 19278
     },
     {
       "filename": "goods-detail-55.json",
       "url": "https://taojinchuhai.cn/api/goods/55/detail",
-      "observedAt": "2026-11-30T08:27:37.483Z",
-      "sha256": "9a7e78152ff95c54469a32e28ce07d5e827d3a339921bf906f08ebc97a8bbaee",
-      "bytes": 21306
+      "observedAt": "2026-12-01T16:08:41.128Z",
+      "sha256": "c67206bedac1b0c92ca0d07b22c57f2ffb01bacb6575cad3462a8b5f4c9704fc",
+      "bytes": 19089
     },
     {
       "filename": "goods-detail-56.json",
       "url": "https://taojinchuhai.cn/api/goods/56/detail",
-      "observedAt": "2026-11-30T08:27:37.272Z",
-      "sha256": "556babdd05fbb4b6256c41cd761cde26778e041a8aee27c30f7fb67e13b156b1",
-      "bytes": 10038
+      "observedAt": "2026-12-01T16:08:41.087Z",
+      "sha256": "7a38e5e976ef28d37117cff8781ff40b56bdd98050fbc8cf15e4f37f4c6352c2",
+      "bytes": 9299
     },
     {
       "filename": "goods-detail-57.json",
       "url": "https://taojinchuhai.cn/api/goods/57/detail",
-      "observedAt": "2026-11-30T08:27:37.239Z",
-      "sha256": "04509243d97dc939d66e4c518ae454c830a0f592dba40d71e1d985a1049d1b2a",
-      "bytes": 22337
+      "observedAt": "2026-12-01T16:08:40.996Z",
+      "sha256": "4d4712b9c2ac3075bfe50e498e21d5aee4c33bdbb613fceb5aea15067e05a2d0",
+      "bytes": 13583
     },
     {
       "filename": "goods-detail-58.json",
       "url": "https://taojinchuhai.cn/api/goods/58/detail",
-      "observedAt": "2026-11-30T08:27:37.224Z",
-      "sha256": "24328075937e86ffff0332f85d1df76059c8610d54859bb5a5cf959ccc58e2bc",
-      "bytes": 17708
+      "observedAt": "2026-12-01T16:08:40.928Z",
+      "sha256": "ca3e3a40bd40b36bbe3a8e67e766f4cc45bc0e5ae5057a177533e9854706d941",
+      "bytes": 15491
     },
     {
       "filename": "goods-detail-59.json",
       "url": "https://taojinchuhai.cn/api/goods/59/detail",
-      "observedAt": "2026-11-30T08:27:37.010Z",
-      "sha256": "8d1bd32c575307218328d6196cd997b9f56efb9e63893cfbc343200a5c79e8a7",
-      "bytes": 15876
+      "observedAt": "2026-12-01T16:08:40.883Z",
+      "sha256": "6b2f9489b413b82a056fa70c85e0ed1db3f5d13cf0c189802c1f356f4a63e4bf",
+      "bytes": 15137
     },
     {
       "filename": "goods-detail-6.json",
       "url": "https://taojinchuhai.cn/api/goods/6/detail",
-      "observedAt": "2026-11-30T08:27:40.920Z",
-      "sha256": "491f0cb79040b3aadf866378b9dc84b0b06d44a4a6187f134451dc09c1c57545",
-      "bytes": 15679
+      "observedAt": "2026-12-01T16:08:43.778Z",
+      "sha256": "a50109013bb4cb395726aa8d38ce1fce4a966e7dc93aa7d4ea1632437650f3df",
+      "bytes": 14938
     },
     {
       "filename": "goods-detail-60.json",
       "url": "https://taojinchuhai.cn/api/goods/60/detail",
-      "observedAt": "2026-11-30T08:27:36.983Z",
-      "sha256": "6431db45c9f7096f3e2a7fb239134b51cb700a8370eadb582122915df53bce85",
-      "bytes": 12412
+      "observedAt": "2026-12-01T16:08:40.797Z",
+      "sha256": "9b3e02f8842d6fbbb1f6d4a252bf9e673072583c575030022bd67a3e7eb90a75",
+      "bytes": 11673
     },
     {
       "filename": "goods-detail-61.json",
       "url": "https://taojinchuhai.cn/api/goods/61/detail",
-      "observedAt": "2026-11-30T08:27:36.965Z",
-      "sha256": "9757540aa85a39a8c3d228bd5754c2bed7444adbb2b48885038a288e9c6da182",
-      "bytes": 30701
+      "observedAt": "2026-12-01T16:08:40.730Z",
+      "sha256": "c51bda253de17860ef5eb4297413a9aa9f05436cdbddce413f87d0919357340f",
+      "bytes": 21905
     },
     {
       "filename": "goods-detail-63.json",
       "url": "https://taojinchuhai.cn/api/goods/63/detail",
-      "observedAt": "2026-11-30T08:27:36.750Z",
-      "sha256": "ddb45f0368834a26303c287fe96b0507dd2aea71135831ad746a16bdf8b80f0d",
-      "bytes": 10822
+      "observedAt": "2026-12-01T16:08:40.678Z",
+      "sha256": "257eb3d0524b06cedb5ec432b69bf409ce2b1bf1578802edb95d01450a8b816f",
+      "bytes": 10083
     },
     {
       "filename": "goods-detail-64.json",
       "url": "https://taojinchuhai.cn/api/goods/64/detail",
-      "observedAt": "2026-11-30T08:27:36.728Z",
-      "sha256": "c636a05ebd4c76ececec0c72d0b17392549f3163653365fabd228bae6d5e45dc",
-      "bytes": 15386
+      "observedAt": "2026-12-01T16:08:40.601Z",
+      "sha256": "640e8022f3f32b506f9b55cff492391f8d19ea199bab7a5c8fb9c758201a74a6",
+      "bytes": 13904
     },
     {
       "filename": "goods-detail-65.json",
       "url": "https://taojinchuhai.cn/api/goods/65/detail",
-      "observedAt": "2026-11-30T08:27:36.713Z",
-      "sha256": "5abef585ac831d048dc12df621171f9f46699b8462516fecff038725b0ce149f",
-      "bytes": 11800
+      "observedAt": "2026-12-01T16:08:40.532Z",
+      "sha256": "5b6900724403e59ebc79c3500b2ca70a04563094187f17eb3f4b9ced3eeb3996",
+      "bytes": 11059
     },
     {
       "filename": "goods-detail-66.json",
       "url": "https://taojinchuhai.cn/api/goods/66/detail",
-      "observedAt": "2026-11-30T08:27:36.467Z",
-      "sha256": "64fac4e3a0ac2bb40384a915c063168238c4f788dc45eacb33e03f2f36a2a223",
-      "bytes": 14284
+      "observedAt": "2026-12-01T16:08:40.473Z",
+      "sha256": "2b0b99264c7067c1b70babc890db433e3a5de9005a9c56f5b71b0fb7c511a7af",
+      "bytes": 12806
     },
     {
       "filename": "goods-detail-67.json",
       "url": "https://taojinchuhai.cn/api/goods/67/detail",
-      "observedAt": "2026-11-30T08:27:36.480Z",
-      "sha256": "fa9374e34ed3b7a75e4a626268b3f13d848f2ca1fc7a888dfedb7abb91cf7b4b",
-      "bytes": 11160
+      "observedAt": "2026-12-01T16:08:40.405Z",
+      "sha256": "e5872d42c43c3ec471d7f343757377082288b4eb16d60cdfec04886382e8fb25",
+      "bytes": 10425
     },
     {
       "filename": "goods-detail-68.json",
       "url": "https://taojinchuhai.cn/api/goods/68/detail",
-      "observedAt": "2026-11-30T08:27:36.440Z",
-      "sha256": "6bb77e5702ea67e69edc5f83ce72c3896d214eb2766238854f35123f3d578443",
-      "bytes": 12152
+      "observedAt": "2026-12-01T16:08:40.334Z",
+      "sha256": "c24c4ea9aa891e1ae2cbe011a42b18b7c593ecdbd50689c77a8a7a4e61a98da6",
+      "bytes": 11413
     },
     {
       "filename": "goods-detail-69.json",
       "url": "https://taojinchuhai.cn/api/goods/69/detail",
-      "observedAt": "2026-11-30T08:27:36.207Z",
-      "sha256": "7815de57e1ac00f0d7da1eabae3de8a6250f615f1ee88d863bf398e8c628e793",
-      "bytes": 10563
+      "observedAt": "2026-12-01T16:08:40.268Z",
+      "sha256": "38ad84c1536b9c0c4c6f6ec3f7d5fc356ed2d9f01dba91ad3084e5cb01f40d9b",
+      "bytes": 9830
     },
     {
       "filename": "goods-detail-70.json",
       "url": "https://taojinchuhai.cn/api/goods/70/detail",
-      "observedAt": "2026-11-30T08:27:36.206Z",
-      "sha256": "e92a1e48632deb5bf90f9a7d623b2cd19cbaeeeaacdece2555f4d4a79db8bcf4",
-      "bytes": 10584
+      "observedAt": "2026-12-01T16:08:40.209Z",
+      "sha256": "78809b7bd78cca6876d2eda9a75695b247c6361903d670b5f664bb30063c664a",
+      "bytes": 9845
     },
     {
       "filename": "goods-detail-71.json",
       "url": "https://taojinchuhai.cn/api/goods/71/detail",
-      "observedAt": "2026-11-30T08:27:36.176Z",
-      "sha256": "3bda92f758fbbab7d672038b76cbeb4af520cea07426ae322f8aedce4b25cbf6",
-      "bytes": 13121
+      "observedAt": "2026-12-01T16:08:40.136Z",
+      "sha256": "ca2cbfd8df8d1a06c652ed42735a2b5b9c7aa880b151bfe22a273040ae0a3c7f",
+      "bytes": 11639
     },
     {
       "filename": "goods-detail-72.json",
       "url": "https://taojinchuhai.cn/api/goods/72/detail",
-      "observedAt": "2026-11-30T08:27:35.950Z",
-      "sha256": "cc59d854b41206c0d818973117d3f40ee05678d53775732dc947df2cfa5b8b06",
-      "bytes": 13413
+      "observedAt": "2026-12-01T16:08:40.064Z",
+      "sha256": "2fef1aeda582c06c12a4ee00040aeb737cf644f498d20b3d707c784838e240a9",
+      "bytes": 11931
     },
     {
       "filename": "goods-detail-73.json",
       "url": "https://taojinchuhai.cn/api/goods/73/detail",
-      "observedAt": "2026-11-30T08:27:35.947Z",
-      "sha256": "501fcdc9c83c6d30651f19bf1105eb2de75cb37c3c52ee2d01d6cf933dd6011f",
-      "bytes": 15548
+      "observedAt": "2026-12-01T16:08:40.013Z",
+      "sha256": "65d19dc5344b7514e1a06775549a588f6fc9aad35a23d8996b3741925f22662b",
+      "bytes": 13325
     },
     {
       "filename": "goods-detail-74.json",
       "url": "https://taojinchuhai.cn/api/goods/74/detail",
-      "observedAt": "2026-11-30T08:27:35.914Z",
-      "sha256": "2ee0cea3944ccc83f9bcebf51dbee3997592255b711847529892d722ca60a649",
-      "bytes": 15597
+      "observedAt": "2026-12-01T16:08:39.939Z",
+      "sha256": "77114bfa3b2fa35f3f862cf1a696b04e6b7069d21a90e5ca1f86b9bec9f5d6ac",
+      "bytes": 13374
     },
     {
       "filename": "goods-detail-75.json",
       "url": "https://taojinchuhai.cn/api/goods/75/detail",
-      "observedAt": "2026-11-30T08:27:35.687Z",
-      "sha256": "e639132956c7db8bca34940cac30de0f5d2704bbecf7d58fe23be477efa78ddf",
-      "bytes": 13326
+      "observedAt": "2026-12-01T16:08:39.860Z",
+      "sha256": "ffeb2143c492cb5eb01aa31145ac0a085ea7089e79950dfada998108958ee09c",
+      "bytes": 12585
     },
     {
       "filename": "goods-detail-76.json",
       "url": "https://taojinchuhai.cn/api/goods/76/detail",
-      "observedAt": "2026-11-30T08:27:35.681Z",
-      "sha256": "c79e3adfc34ad556e9bbbc66eb81498c2cb618f29d7d920d8a1ba9271beb1e30",
-      "bytes": 11235
+      "observedAt": "2026-12-01T16:08:39.816Z",
+      "sha256": "84ee229b1f612b3ffa9413ac140ed32778985bdf8e8f565be5afff6bd638ef22",
+      "bytes": 10496
     },
     {
       "filename": "goods-detail-77.json",
       "url": "https://taojinchuhai.cn/api/goods/77/detail",
-      "observedAt": "2026-11-30T08:27:35.646Z",
-      "sha256": "837285368e649da9b0e204b8d8a70245475f1dac176c88c0d5cf5aec1507c86a",
-      "bytes": 21394
+      "observedAt": "2026-12-01T16:08:39.741Z",
+      "sha256": "784ffb85dcfe0a5354bf873d4f8cb673f03216ee33485370ce4387f5ea5f151c",
+      "bytes": 18430
     },
     {
       "filename": "goods-detail-78.json",
       "url": "https://taojinchuhai.cn/api/goods/78/detail",
-      "observedAt": "2026-11-30T08:27:35.432Z",
-      "sha256": "f6a9ce36b9068f915a93d6ccc429a4cf97e2fbd8ad615b03f4a7886260086503",
-      "bytes": 14648
+      "observedAt": "2026-12-01T16:08:39.655Z",
+      "sha256": "b690c32923bd17ff171b0d330db994acf18a998af50af34efcdf110d572a57f5",
+      "bytes": 12431
     },
     {
       "filename": "goods-detail-79.json",
       "url": "https://taojinchuhai.cn/api/goods/79/detail",
-      "observedAt": "2026-11-30T08:27:35.419Z",
-      "sha256": "2a5eec7b73d404e09bf25937d5d158c301302d023ad7d7b7f7edd606fd513139",
-      "bytes": 12997
+      "observedAt": "2026-12-01T16:08:39.618Z",
+      "sha256": "3d3437a63dea4f1e42e31f1c3a38b13175aa44214b1bcdfb003d6b602afded83",
+      "bytes": 12256
     },
     {
       "filename": "goods-detail-8.json",
       "url": "https://taojinchuhai.cn/api/goods/8/detail",
-      "observedAt": "2026-11-30T08:27:40.891Z",
-      "sha256": "f59f50000dba2e95d34e35d252e07b9aaa99e3a3a4aa89832c5701798da0071f",
-      "bytes": 17435
+      "observedAt": "2026-12-01T16:08:43.749Z",
+      "sha256": "e76a68e6ab192b5def1a2db94fa49c2ee0e832ea7abfb219e88e0cb7942fee98",
+      "bytes": 14471
     },
     {
       "filename": "goods-detail-80.json",
       "url": "https://taojinchuhai.cn/api/goods/80/detail",
-      "observedAt": "2026-11-30T08:27:35.387Z",
-      "sha256": "59eb6f51fdc7d5d6463304e0ee502d7bb287f6532677797bf660a5f3438415f6",
-      "bytes": 18668
+      "observedAt": "2026-12-01T16:08:39.537Z",
+      "sha256": "5ca2216544ed5fea6a54f0d7f50a73d787e95cb71ba5df2f30d057d80bc60475",
+      "bytes": 15704
     },
     {
       "filename": "goods-detail-81.json",
       "url": "https://taojinchuhai.cn/api/goods/81/detail",
-      "observedAt": "2026-11-30T08:27:35.165Z",
-      "sha256": "9369470e900fd6e4da3149f4c048bc50d633c90258fcd270b2cce311514c78be",
-      "bytes": 16075
+      "observedAt": "2026-12-01T16:08:39.451Z",
+      "sha256": "2038def1072ccf38e93fda822c13cf227a5319e1de01bc0e491190dfad58a3e8",
+      "bytes": 15334
     },
     {
       "filename": "goods-detail-82.json",
       "url": "https://taojinchuhai.cn/api/goods/82/detail",
-      "observedAt": "2026-11-30T08:27:35.166Z",
-      "sha256": "78fc5e01b75da2733dfc266f6860361ba1767b9a41e23a01fb8938e0e518c6e6",
-      "bytes": 16640
+      "observedAt": "2026-12-01T16:08:39.411Z",
+      "sha256": "b43bd6e7b937236246c61e8f45454fb543b1b7fb9d5fcf77adcb41800fea2356",
+      "bytes": 15899
     },
     {
       "filename": "goods-detail-83.json",
       "url": "https://taojinchuhai.cn/api/goods/83/detail",
-      "observedAt": "2026-11-30T08:27:35.130Z",
-      "sha256": "729c6ef0d815bc320b6269f6211b4c601c03f1454392ba5c75f42ae045347b82",
-      "bytes": 16687
+      "observedAt": "2026-12-01T16:08:39.339Z",
+      "sha256": "5fae94454d4a2e9998b4180e0eb56fe5bc807e52fd97d73c239a542959ceba9c",
+      "bytes": 14464
     },
     {
       "filename": "goods-detail-84.json",
       "url": "https://taojinchuhai.cn/api/goods/84/detail",
-      "observedAt": "2026-11-30T08:27:34.905Z",
-      "sha256": "6920b479944e58387aec24220c6c219c21ecef8dd6c59b58075f6adf3bed03bd",
-      "bytes": 20343
+      "observedAt": "2026-12-01T16:08:39.247Z",
+      "sha256": "09fb5da200a20022d26a6635b82a81f821df09cfd9a96e741167539b756aac19",
+      "bytes": 16638
     },
     {
       "filename": "goods-detail-85.json",
       "url": "https://taojinchuhai.cn/api/goods/85/detail",
-      "observedAt": "2026-11-30T08:27:34.902Z",
-      "sha256": "8e96a436c665daacc468474f0038c8eff84b6c96883b5edbb52a84ec8c32d30e",
-      "bytes": 13351
+      "observedAt": "2026-12-01T16:08:39.213Z",
+      "sha256": "ef4f23e7d128fde97f7ac21689cfcdda472bc050411fb74b771d76452661aa9f",
+      "bytes": 11869
     },
     {
       "filename": "goods-detail-86.json",
       "url": "https://taojinchuhai.cn/api/goods/86/detail",
-      "observedAt": "2026-11-30T08:27:34.860Z",
-      "sha256": "6a1b9124f5dbc37ac1847ba3ed53bc65c6e44387ec885261fdfdab0f21212535",
-      "bytes": 18708
+      "observedAt": "2026-12-01T16:08:39.142Z",
+      "sha256": "42c3f37d674cec5b43553b123605eb0af19876bfbc377a77f4a011a840c38030",
+      "bytes": 14262
     },
     {
       "filename": "goods-detail-87.json",
       "url": "https://taojinchuhai.cn/api/goods/87/detail",
-      "observedAt": "2026-11-30T08:27:34.651Z",
-      "sha256": "328f84adc9d3a13d76b645b7b9db31510eb76cc40d7c298ba7d81753fd1b4949",
-      "bytes": 19984
+      "observedAt": "2026-12-01T16:08:39.042Z",
+      "sha256": "07f2d4f0d7a903b7a8f481a3f61b29c093bae1328efb079f01d7b4cbbe8c9761",
+      "bytes": 17761
     },
     {
       "filename": "goods-detail-88.json",
       "url": "https://taojinchuhai.cn/api/goods/88/detail",
-      "observedAt": "2026-11-30T08:27:34.648Z",
-      "sha256": "a10e5e3af1174b2833df39d267083a14004736692c3ce19d9aad77ede339b77a",
-      "bytes": 16445
+      "observedAt": "2026-12-01T16:08:39.017Z",
+      "sha256": "6d994e97ce4be3c735bc67f47a762ab10988b053c13ea26516466a2e54d35adc",
+      "bytes": 14222
     },
     {
       "filename": "goods-detail-89.json",
       "url": "https://taojinchuhai.cn/api/goods/89/detail",
-      "observedAt": "2026-11-30T08:27:34.593Z",
-      "sha256": "61fda47277da005a30ecf4dbbba189416840de33d7b484910d9df4f172f8c903",
-      "bytes": 23530
+      "observedAt": "2026-12-01T16:08:38.945Z",
+      "sha256": "d99c093236c5216966518822c380842ea9ace76f121f5577b37a6dba62143616",
+      "bytes": 20574
     },
     {
       "filename": "goods-detail-9.json",
       "url": "https://taojinchuhai.cn/api/goods/9/detail",
-      "observedAt": "2026-11-30T08:27:40.704Z",
-      "sha256": "a53ca48ac94389e0d4c6ddfcdb1caf17c671ea0163675fff04423eba6e72031a",
-      "bytes": 17304
+      "observedAt": "2026-12-01T16:08:43.713Z",
+      "sha256": "c3f025c783582bae394a5167f7288cf383c6dd3c753a0468598d049305822e1e",
+      "bytes": 15834
     },
     {
       "filename": "goods-detail-90.json",
       "url": "https://taojinchuhai.cn/api/goods/90/detail",
-      "observedAt": "2026-11-30T08:27:34.391Z",
-      "sha256": "55464db9ab269c4dd810741ee42bb3e91f51b788d00c3cf5facd5158ae34b3b0",
-      "bytes": 21985
+      "observedAt": "2026-12-01T16:08:38.837Z",
+      "sha256": "c44c7b4bd1a064dda402cd0cda1245c0231d41a8f0f96efe5bee436c9c9a2a10",
+      "bytes": 19029
     },
     {
       "filename": "goods-detail-91.json",
       "url": "https://taojinchuhai.cn/api/goods/91/detail",
-      "observedAt": "2026-11-30T08:27:34.389Z",
-      "sha256": "7c0fde2eca606eb97cbb2304287b25694408a871458948241c2502b6c1a6d71e",
-      "bytes": 26233
+      "observedAt": "2026-12-01T16:08:38.820Z",
+      "sha256": "e6814a1b74f23593a5e4e6cc80e1fbcbaf523bcdce41831d5b2f0ca8f86a277a",
+      "bytes": 21787
     },
     {
       "filename": "goods-detail-92.json",
       "url": "https://taojinchuhai.cn/api/goods/92/detail",
-      "observedAt": "2026-11-30T08:27:34.336Z",
-      "sha256": "8c4a3065af2b2fdbbc72449bc2e7f789ed58974b88af37f345ae82b8d15b58f3",
-      "bytes": 11965
+      "observedAt": "2026-12-01T16:08:38.746Z",
+      "sha256": "fc1cc72ec6cdfeafaf82036564e6e462402c757e626ce30839fff1844b60fa37",
+      "bytes": 11224
     },
     {
       "filename": "goods-detail-93.json",
       "url": "https://taojinchuhai.cn/api/goods/93/detail",
-      "observedAt": "2026-11-30T08:27:34.135Z",
-      "sha256": "212a1fc88bd3b999f4e172e3e292b607e0e5e458d18a5b867f081c2626da8821",
-      "bytes": 16354
+      "observedAt": "2026-12-01T16:08:38.624Z",
+      "sha256": "4d60ec19be6a5f0221107eec7f7bdf459b914d0a5dc072be2de93b25f5722712",
+      "bytes": 14872
     },
     {
       "filename": "goods-detail-94.json",
       "url": "https://taojinchuhai.cn/api/goods/94/detail",
-      "observedAt": "2026-11-30T08:27:34.131Z",
-      "sha256": "cbea3c464a9ab664535ba38992153473c309a0cec406ff7f7559a79665506aa1",
-      "bytes": 20766
+      "observedAt": "2026-12-01T16:08:38.632Z",
+      "sha256": "4c799ba37f8a8057c510560f2ae7f2b539693117d6feafcd3d8828e00f8eeceb",
+      "bytes": 18543
     },
     {
       "filename": "goods-detail-95.json",
       "url": "https://taojinchuhai.cn/api/goods/95/detail",
-      "observedAt": "2026-11-30T08:27:34.070Z",
-      "sha256": "d7e3168417b01befd1482e645f94806485e4e89905f1c275498086a0d7303bd3",
-      "bytes": 36754
+      "observedAt": "2026-12-01T16:08:38.547Z",
+      "sha256": "35ad114a94b05dd8a5702a915d135f6e4abe7a50e21cdc79fc942394ac002a7c",
+      "bytes": 23894
     },
     {
       "filename": "goods-detail-96.json",
       "url": "https://taojinchuhai.cn/api/goods/96/detail",
-      "observedAt": "2026-11-30T08:27:33.880Z",
-      "sha256": "7e436b13ecf58bc06ac193f4deaaea9ee17a61e966464c64d09152e9fcffab64",
-      "bytes": 12147
+      "observedAt": "2026-12-01T16:08:38.424Z",
+      "sha256": "c6af328280a189d33463d99db9183787b78afff1f4298f04a891fd3e2eb7a201",
+      "bytes": 11408
     },
     {
       "filename": "goods-detail-97.json",
       "url": "https://taojinchuhai.cn/api/goods/97/detail",
-      "observedAt": "2026-11-30T08:27:33.871Z",
-      "sha256": "ffdd50758d71a61f08b66809bba77ba5f88e2481cdb7a610d7a683ecd136852f",
-      "bytes": 16026
+      "observedAt": "2026-12-01T16:08:38.422Z",
+      "sha256": "0e4f7843ad2872d3df8f47527b3a52c2ab3ca9faa1afbc39fd1ab21b84f925e1",
+      "bytes": 15285
     },
     {
       "filename": "goods-detail-98.json",
       "url": "https://taojinchuhai.cn/api/goods/98/detail",
-      "observedAt": "2026-11-30T08:27:33.804Z",
-      "sha256": "3ee47a4b8bac91ee29bc98327dd730485539985517424e680a1aa11d3aae18b1",
-      "bytes": 14435
+      "observedAt": "2026-12-01T16:08:38.349Z",
+      "sha256": "1e3f6c493f6c3045f83d4b52ac94f0e9744fde4025635033ac4c3855d20d18fb",
+      "bytes": 13694
     },
     {
       "filename": "goods-detail-99.json",
       "url": "https://taojinchuhai.cn/api/goods/99/detail",
-      "observedAt": "2026-11-30T08:27:33.621Z",
-      "sha256": "a78ee4abcadb9799f0a748c3bce3ceda1df5fdef2e87874827b83bb15a4e4e32",
-      "bytes": 16417
+      "observedAt": "2026-12-01T16:08:38.226Z",
+      "sha256": "046ea112841fe249e7282bf643940d785871bf8a3407fbe345ca8266d07a60df",
+      "bytes": 14194
     },
     {
       "filename": "goods-page-1.json",
       "url": "https://taojinchuhai.cn/api/merchant/selection/goods/page?sortField=COMPREHENSIVE&sortOrder=DESC&pageNo=1&pageSize=100",
-      "observedAt": "2026-11-30T08:27:30.788Z",
-      "sha256": "4cd901f8927e300827387b39639a728dee5d845c6bcbbbc98f434f07eac11021",
-      "bytes": 86572
+      "observedAt": "2026-12-01T16:08:35.855Z",
+      "sha256": "5506d990f0cd875333ad60060cf124427134311116e95f8dbc14cb33e7fec038",
+      "bytes": 86564
     },
     {
       "filename": "goods-page-2.json",
       "url": "https://taojinchuhai.cn/api/merchant/selection/goods/page?sortField=COMPREHENSIVE&sortOrder=DESC&pageNo=2&pageSize=100",
-      "observedAt": "2026-11-30T08:27:31.042Z",
-      "sha256": "fa064e4786bf9ad050e2c8bcec23131e98c9017d0137d5ccd31226fb00b23924",
-      "bytes": 10605
+      "observedAt": "2026-12-01T16:08:36.052Z",
+      "sha256": "4158a3e7658e68da6684f9c1503914644d0c7b181800259c098ccb0aaade835e",
+      "bytes": 11468
     }
   ]
 }

@@ -4,7 +4,7 @@
   "data": {
     "pageNo": 1,
     "pageSize": 100,
-    "total": 112,
+    "total": 113,
     "records": [
       {
         "goodsId": 129,
@@ -29,6 +29,30 @@
         "multiPlatform": false,
         "favorite": false,
         "shareUrl": "/merchant/selection/goods/129"
+      },
+      {
+        "goodsId": 128,
+        "goodsTitle": "4PCS  涤纶 方形餐巾",
+        "status": 1,
+        "coverImageUrl": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/11/28/0b500317-cd53-4941-a706-a27ab3581c59.png",
+        "carouselImageUrl": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/11/27/84f5de85-fdad-4c9c-917f-80d4bd9b5f8d.jpg",
+        "priceMin": 12,
+        "priceMax": 12,
+        "weightMin": 79,
+        "weightMax": 79,
+        "deliveryTime": 0,
+        "deliveryTimeText": "24小时发货",
+        "selfDeliveryWarehouse": 1,
+        "selfDeliveryWarehouseText": "义乌仓自送",
+        "platformIds": [
+          1
+        ],
+        "platformNames": [
+          "Temu"
+        ],
+        "multiPlatform": false,
+        "favorite": false,
+        "shareUrl": "/merchant/selection/goods/128"
       },
       {
         "goodsId": 127,
@@ -2381,36 +2405,12 @@
         "multiPlatform": false,
         "favorite": false,
         "shareUrl": "/merchant/selection/goods/18"
-      },
-      {
-        "goodsId": 17,
-        "goodsTitle": "常用 涤纶 矩形眼镜布",
-        "status": 1,
-        "coverImageUrl": "https://cdn.taojinchuhai.cn/public/prod/product/202606/07/2772/c0fddd1e-e6c4-4bbb-984f-8151fe99da22.jpg",
-        "carouselImageUrl": "https://cdn.taojinchuhai.cn/public/prod/product/202606/07/2772/c0fddd1e-e6c4-4bbb-984f-8151fe99da22.jpg",
-        "priceMin": 2.1,
-        "priceMax": 16.2,
-        "weightMin": 15,
-        "weightMax": 100,
-        "deliveryTime": 0,
-        "deliveryTimeText": "24小时发货",
-        "selfDeliveryWarehouse": 1,
-        "selfDeliveryWarehouseText": "义乌仓自送",
-        "platformIds": [
-          1
-        ],
-        "platformNames": [
-          "Temu"
-        ],
-        "multiPlatform": false,
-        "favorite": false,
-        "shareUrl": "/merchant/selection/goods/17"
       }
     ],
     "empty": false
   },
-  "timestamp": "2026-11-30 16:27:30",
-  "traceId": "a583e713422c47709f5011b660c3a1be",
+  "timestamp": "2026-12-02 00:08:35",
+  "traceId": "1b6059d80b02480690d70fd71a9818fd",
   "failed": false,
   "success": true
 }
