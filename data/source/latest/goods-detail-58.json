@@ -48,7 +48,7 @@
     ],
     "platformCategories": [
       {
-        "id": 1583,
+        "id": 1968,
         "platformId": 1,
         "platformCode": null,
         "platformName": null,
@@ -60,46 +60,58 @@
         "categoryPathIds": "9711/9712/10479/10497"
       }
     ],
-    "freightNotes": [],
+    "freightNotes": [
+      {
+        "id": 1967,
+        "platformId": 1,
+        "platformName": "Temu",
+        "type": 0,
+        "typeName": "Temu全托管",
+        "displayName": "Temu全托管",
+        "logoObjectKey": "public/prod/site/platform/logo/202605/27/1/e0bc9df9-df54-4646-adac-92b63376c8f2.png",
+        "logoUrl": "https://cdn.taojinchuhai.cn/public/prod/site/platform/logo/202605/27/1/e0bc9df9-df54-4646-adac-92b63376c8f2.png",
+        "note": "义乌仓自送"
+      }
+    ],
     "carousels": [
       {
-        "id": 11296,
+        "id": 13969,
         "imageObjectKey": "v2/product/goods-image/2026/07/22/e7711d40-721a-4c22-b601-a9a57064673e.png",
         "imageUrl": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/07/22/e7711d40-721a-4c22-b601-a9a57064673e.png",
         "sort": 0
       },
       {
-        "id": 11297,
+        "id": 13970,
         "imageObjectKey": "v2/product/goods-image/2026/07/22/8c02796e-a82e-4ee7-83d1-b48bc8cf9833.jpeg",
         "imageUrl": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/07/22/8c02796e-a82e-4ee7-83d1-b48bc8cf9833.jpeg",
         "sort": 1
       },
       {
-        "id": 11298,
+        "id": 13971,
         "imageObjectKey": "v2/product/goods-image/2026/07/22/a50090d0-0925-4ea2-9043-cbf0fb0dbd70.jpeg",
         "imageUrl": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/07/22/a50090d0-0925-4ea2-9043-cbf0fb0dbd70.jpeg",
         "sort": 2
       },
       {
-        "id": 11299,
+        "id": 13972,
         "imageObjectKey": "v2/product/goods-image/2026/07/22/77e0099f-8876-4177-a719-5901e0dc0d66.jpeg",
         "imageUrl": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/07/22/77e0099f-8876-4177-a719-5901e0dc0d66.jpeg",
         "sort": 3
       },
       {
-        "id": 11300,
+        "id": 13973,
         "imageObjectKey": "v2/product/goods-image/2026/07/22/d22d39a9-4d39-4083-911c-12ff88fc464e.jpeg",
         "imageUrl": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/07/22/d22d39a9-4d39-4083-911c-12ff88fc464e.jpeg",
         "sort": 4
       },
       {
-        "id": 11301,
+        "id": 13974,
         "imageObjectKey": "v2/product/goods-image/2026/07/22/f4d2deaf-4800-440b-bb54-2718612e321e.jpeg",
         "imageUrl": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/07/22/f4d2deaf-4800-440b-bb54-2718612e321e.jpeg",
         "sort": 5
       },
       {
-        "id": 11302,
+        "id": 13975,
         "imageObjectKey": "v2/product/goods-image/2026/07/22/208b6f75-af3e-41b2-9fba-6bf1a0fdd38e.jpeg",
         "imageUrl": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/07/22/208b6f75-af3e-41b2-9fba-6bf1a0fdd38e.jpeg",
         "sort": 6
@@ -108,7 +120,7 @@
     "goodsDesc": "<table class=\"goods-desc-table\" style=\"width: 1518.67px; text-align: center;\"><tbody><tr><td><b style=\"background-color: rgb(239, 246, 255);\"><br></b></td><td><b style=\"background-color: rgb(239, 246, 255);\"><br></b></td><td><b>商品包装信息清单</b></td><td><b style=\"background-color: rgb(239, 246, 255);\"><br></b></td><td><br></td></tr><tr><td>材料分类</td><td>材料名称</td><td>它是否含有一次性塑料</td><td>包装类型</td><td>包装材料重量</td></tr><tr><td>塑料</td><td>聚乙烯</td><td>否</td><td>软包装</td><td>5g</td></tr></tbody></table>",
     "uploadMaterials": [
       {
-        "id": 3214,
+        "id": 4258,
         "type": 0,
         "typeText": "商品包装实拍图",
         "mediaType": 0,
@@ -120,10 +132,10 @@
         "width": null,
         "height": null,
         "previewUrl": "https://cdn.taojinchuhai.cn/v2/product/shelf-data/2026/07/22/af44ed59-daae-4d5a-b2d1-d147317cfc16.png",
-        "downloadUrl": "/api/goods/upload-material/3214/download"
+        "downloadUrl": "/api/goods/upload-material/4258/download"
       },
       {
-        "id": 3215,
+        "id": 4259,
         "type": 6,
         "typeText": "其它",
         "mediaType": 0,
@@ -135,10 +147,10 @@
         "width": null,
         "height": null,
         "previewUrl": "https://cdn.taojinchuhai.cn/v2/product/shelf-data/2026/07/22/680d3ea5-f085-4202-88b6-827e39fcf09c.jpg",
-        "downloadUrl": "/api/goods/upload-material/3215/download"
+        "downloadUrl": "/api/goods/upload-material/4259/download"
       },
       {
-        "id": 3216,
+        "id": 4260,
         "type": 6,
         "typeText": "其它",
         "mediaType": 0,
@@ -150,12 +162,12 @@
         "width": null,
         "height": null,
         "previewUrl": "https://cdn.taojinchuhai.cn/v2/product/shelf-data/2026/09/11/d595e139-c06a-4306-8f82-ab5c17047887.jpg",
-        "downloadUrl": "/api/goods/upload-material/3216/download"
+        "downloadUrl": "/api/goods/upload-material/4260/download"
       }
     ],
     "attributes": [
       {
-        "id": 12673,
+        "id": 16174,
         "platformId": 1,
         "categoryId": 10497,
         "attributeName": "材料",
@@ -179,7 +191,7 @@
         ]
       },
       {
-        "id": 12674,
+        "id": 16175,
         "platformId": 1,
         "categoryId": 10497,
         "attributeName": "材质类型",
@@ -203,7 +215,7 @@
         ]
       },
       {
-        "id": 12675,
+        "id": 16176,
         "platformId": 1,
         "categoryId": 10497,
         "attributeName": "封面材质",
@@ -227,7 +239,7 @@
         ]
       },
       {
-        "id": 12676,
+        "id": 16177,
         "platformId": 1,
         "categoryId": 10497,
         "attributeName": "织造方式",
@@ -251,7 +263,7 @@
         ]
       },
       {
-        "id": 12677,
+        "id": 16178,
         "platformId": 1,
         "categoryId": 10497,
         "attributeName": "平方克重（g/㎡）",
@@ -275,7 +287,7 @@
         ]
       },
       {
-        "id": 12678,
+        "id": 16179,
         "platformId": 1,
         "categoryId": 10497,
         "attributeName": "制作工艺",
@@ -299,7 +311,7 @@
         ]
       },
       {
-        "id": 12679,
+        "id": 16180,
         "platformId": 1,
         "categoryId": 10497,
         "attributeName": "是否压边",
@@ -323,7 +335,7 @@
         ]
       },
       {
-        "id": 12680,
+        "id": 16181,
         "platformId": 1,
         "categoryId": 10497,
         "attributeName": "面料类型",
@@ -347,7 +359,7 @@
         ]
       },
       {
-        "id": 12681,
+        "id": 16182,
         "platformId": 1,
         "categoryId": 10497,
         "attributeName": "外包装类型",
@@ -371,7 +383,7 @@
         ]
       },
       {
-        "id": 12682,
+        "id": 16183,
         "platformId": 1,
         "categoryId": 10497,
         "attributeName": "外包装形状",
@@ -420,7 +432,7 @@
         "sort": 0,
         "specValues": [
           {
-            "id": 4417,
+            "id": 6340,
             "goodsSkuSpecId": 60,
             "goodsSkuSpecValueId": 150,
             "specName": "尺码",
@@ -455,7 +467,7 @@
         "sort": 1,
         "specValues": [
           {
-            "id": 4418,
+            "id": 6341,
             "goodsSkuSpecId": 60,
             "goodsSkuSpecValueId": 151,
             "specName": "尺码",
@@ -490,7 +502,7 @@
         "sort": 2,
         "specValues": [
           {
-            "id": 4419,
+            "id": 6342,
             "goodsSkuSpecId": 60,
             "goodsSkuSpecValueId": 152,
             "specName": "尺码",
@@ -508,8 +520,8 @@
     "favorite": false,
     "shareUrl": "/merchant/selection/goods/58"
   },
-  "timestamp": "2026-12-02 00:08:40",
-  "traceId": "aefa0f8ef10b4b9c913107667875bcf8",
+  "timestamp": "2026-12-03 05:36:31",
+  "traceId": "0eadd40db9ae4f3eba00bf746a7d45ad",
   "failed": false,
   "success": true
 }

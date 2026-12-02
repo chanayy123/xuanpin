@@ -1554,8 +1554,8 @@
         "weightMax": 115,
         "deliveryTime": 0,
         "deliveryTimeText": "24小时发货",
-        "selfDeliveryWarehouse": null,
-        "selfDeliveryWarehouseText": null,
+        "selfDeliveryWarehouse": 1,
+        "selfDeliveryWarehouseText": "义乌仓自送",
         "platformIds": [
           1
         ],
@@ -2409,8 +2409,8 @@
     ],
     "empty": false
   },
-  "timestamp": "2026-12-02 00:08:35",
-  "traceId": "1b6059d80b02480690d70fd71a9818fd",
+  "timestamp": "2026-12-03 05:36:25",
+  "traceId": "333777559cc248aa869d887fd947ab18",
   "failed": false,
   "success": true
 }

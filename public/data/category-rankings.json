@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T16:08:44.354Z",
-  "catalogGeneratedAt": "2026-12-01T16:08:34.370Z",
-  "catalogObservedAt": "2026-12-01T16:08:44.193Z",
-  "catalogHash": "2689867adfd0d1f6a00ce4456fd6232f0e932d8358a51f1ac670782fb0b42c8c",
+  "generatedAt": "2026-12-02T21:36:36.056Z",
+  "catalogGeneratedAt": "2026-12-02T21:36:24.360Z",
+  "catalogObservedAt": "2026-12-02T21:36:35.897Z",
+  "catalogHash": "d41bbf6b1ee3c880283fe96c65d3d01d70d0dd7c4d8d1c15a18f4591600086ca",
   "scope": {
     "title": "现有供应目录的品类初测优先级",
     "market": "目标市场：Temu 美国站；排名未计入未经核实的市场销量",
@@ -838,7 +838,7 @@
     "rankChanges": {
       "movedUp": 0,
       "movedDown": 0,
-      "newCategories": 1,
+      "newCategories": 0,
       "unchanged": 36,
       "leftCandidates": 0
     },
@@ -850,9 +850,9 @@
   },
   "comparison": {
     "available": true,
-    "previousGeneratedAt": "2026-11-30T08:27:41.913Z",
-    "previousCatalogObservedAt": "2026-11-30T08:27:41.759Z",
-    "previousCatalogHash": "52dce88833966275cf8157059e33462ada7dffcfc8cb07f7c771fd31ec4eb4a9",
+    "previousGeneratedAt": "2026-12-01T16:08:44.354Z",
+    "previousCatalogObservedAt": "2026-12-01T16:08:44.193Z",
+    "previousCatalogHash": "2689867adfd0d1f6a00ce4456fd6232f0e932d8358a51f1ac670782fb0b42c8c",
     "basis": "与严格早于今天（上海时区）的上一有效采集日基线比较；仅模型版本、策略权重和运营判断相同时可比。首日或切换口径不倒算变化。"
   },
   "methodology": {
@@ -35557,7 +35557,7 @@
       "rankChange": null,
       "previousScore": null,
       "scoreChange": null,
-      "movement": "new"
+      "movement": "not_ranked"
     }
   ]
 }
