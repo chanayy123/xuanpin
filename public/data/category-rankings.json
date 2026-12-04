@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T21:36:36.056Z",
+  "generatedAt": "2026-12-04T01:09:11.513Z",
   "catalogGeneratedAt": "2026-12-02T21:36:24.360Z",
-  "catalogObservedAt": "2026-12-02T21:36:35.897Z",
+  "catalogObservedAt": "2026-12-04T01:09:11.404Z",
   "catalogHash": "d41bbf6b1ee3c880283fe96c65d3d01d70d0dd7c4d8d1c15a18f4591600086ca",
   "scope": {
     "title": "现有供应目录的品类初测优先级",
@@ -850,9 +850,9 @@
   },
   "comparison": {
     "available": true,
-    "previousGeneratedAt": "2026-12-01T16:08:44.354Z",
-    "previousCatalogObservedAt": "2026-12-01T16:08:44.193Z",
-    "previousCatalogHash": "2689867adfd0d1f6a00ce4456fd6232f0e932d8358a51f1ac670782fb0b42c8c",
+    "previousGeneratedAt": "2026-12-02T21:36:36.056Z",
+    "previousCatalogObservedAt": "2026-12-02T21:36:35.897Z",
+    "previousCatalogHash": "d41bbf6b1ee3c880283fe96c65d3d01d70d0dd7c4d8d1c15a18f4591600086ca",
     "basis": "与严格早于今天（上海时区）的上一有效采集日基线比较；仅模型版本、策略权重和运营判断相同时可比。首日或切换口径不倒算变化。"
   },
   "methodology": {

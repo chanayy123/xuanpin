@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "status": "success",
-  "startedAt": "2026-12-02T21:36:24.320Z",
-  "completedAt": "2026-12-02T21:36:36.463Z",
-  "lastSuccessAt": "2026-12-02T21:36:36.463Z",
+  "startedAt": "2026-12-04T01:08:59.187Z",
+  "completedAt": "2026-12-04T01:09:11.770Z",
+  "lastSuccessAt": "2026-12-04T01:09:11.770Z",
   "failureStage": null,
   "error": null,
   "servingLastKnownGood": false,
   "catalogHash": "d41bbf6b1ee3c880283fe96c65d3d01d70d0dd7c4d8d1c15a18f4591600086ca",
-  "catalogObservedAt": "2026-12-02T21:36:35.897Z",
+  "catalogObservedAt": "2026-12-04T01:09:11.404Z",
   "schedule": {
     "provider": "github-actions",
     "timezone": "Asia/Shanghai",
@@ -21,8 +21,8 @@
     "applicationUrl": "https://github.com/chanayy123/xuanpin/actions/workflows/sync-catalog.yml?query=branch%3Afeature%2Fcatalog-sync-dashboard"
   },
   "run": {
-    "id": "46976078425",
-    "url": "https://github.com/chanayy123/xuanpin/actions/runs/46976078425",
+    "id": "47240758654",
+    "url": "https://github.com/chanayy123/xuanpin/actions/runs/47240758654",
     "event": "workflow_dispatch"
   },
   "sources": {

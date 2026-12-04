@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "status": "success",
-  "startedAt": "2026-12-02T21:36:24.360Z",
-  "completedAt": "2026-12-02T21:36:35.897Z",
-  "lastSuccessAt": "2026-12-02T21:36:35.897Z",
+  "startedAt": "2026-12-04T01:08:59.216Z",
+  "completedAt": "2026-12-04T01:09:11.404Z",
+  "lastSuccessAt": "2026-12-04T01:09:11.404Z",
   "sourceTotal": 113,
   "fetchedRecords": 113,
   "detailSuccess": 113,
   "detailFailures": 0,
-  "catalogChanged": true,
-  "changeCount": 1,
+  "catalogChanged": false,
+  "changeCount": 0,
   "catalogHash": "d41bbf6b1ee3c880283fe96c65d3d01d70d0dd7c4d8d1c15a18f4591600086ca",
   "warnings": []
 }
