@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T01:09:11.513Z",
-  "catalogGeneratedAt": "2026-12-02T21:36:24.360Z",
-  "catalogObservedAt": "2026-12-04T01:09:11.404Z",
-  "catalogHash": "d41bbf6b1ee3c880283fe96c65d3d01d70d0dd7c4d8d1c15a18f4591600086ca",
+  "generatedAt": "2026-12-05T07:50:48.703Z",
+  "catalogGeneratedAt": "2026-12-05T07:50:37.837Z",
+  "catalogObservedAt": "2026-12-05T07:50:48.547Z",
+  "catalogHash": "ea541767563574fd2f8906b97767862f40cc51d35be0e133deb718fc7cb66817",
   "scope": {
     "title": "现有供应目录的品类初测优先级",
     "market": "目标市场：Temu 美国站；排名未计入未经核实的市场销量",
     "source": "https://taojinchuhai.cn/merchant/selection",
-    "sourceProductCount": 113,
+    "sourceProductCount": 111,
     "activeProductCount": 113,
-    "currentObservedProductCount": 113,
-    "awaitingPresenceReviewCount": 0,
+    "currentObservedProductCount": 111,
+    "awaitingPresenceReviewCount": 2,
     "categoryCount": 52,
     "coveredProductCount": 113,
     "inactiveExcludedCount": 0,
@@ -823,24 +823,24 @@
     ]
   },
   "summary": {
-    "candidate": 36,
+    "candidate": 34,
     "control": 1,
     "review": 4,
-    "needs_data": 11,
-    "candidateCount": 36,
+    "needs_data": 13,
+    "candidateCount": 34,
     "controlCount": 1,
     "reviewCount": 4,
-    "needsDataCount": 11,
+    "needsDataCount": 13,
     "productCount": 113,
     "categoryCount": 52,
     "marketVerifiedCategoryCount": 0,
     "salesAnalysisReady": false,
     "rankChanges": {
-      "movedUp": 0,
+      "movedUp": 8,
       "movedDown": 0,
       "newCategories": 0,
-      "unchanged": 36,
-      "leftCandidates": 0
+      "unchanged": 26,
+      "leftCandidates": 2
     },
     "topCategoryIds": [
       "cosmetic-bags",
@@ -850,8 +850,8 @@
   },
   "comparison": {
     "available": true,
-    "previousGeneratedAt": "2026-12-02T21:36:36.056Z",
-    "previousCatalogObservedAt": "2026-12-02T21:36:35.897Z",
+    "previousGeneratedAt": "2026-12-04T01:09:11.513Z",
+    "previousCatalogObservedAt": "2026-12-04T01:09:11.404Z",
     "previousCatalogHash": "d41bbf6b1ee3c880283fe96c65d3d01d70d0dd7c4d8d1c15a18f4591600086ca",
     "basis": "与严格早于今天（上海时区）的上一有效采集日基线比较；仅模型版本、策略权重和运营判断相同时可比。首日或切换口径不倒算变化。"
   },
@@ -20276,906 +20276,9 @@
       "movement": "unchanged"
     },
     {
-      "id": "phone-cases",
-      "name": "手机壳",
-      "rank": 27,
-      "score": 70.7,
-      "status": "candidate",
-      "productCount": 1,
-      "sourceCategories": [
-        {
-          "id": "111",
-          "name": "透明软壳"
-        }
-      ],
-      "productIds": [
-        "61"
-      ],
-      "isControl": false,
-      "confidence": {
-        "supplyCoveragePct": 100,
-        "marketCoveragePct": 0,
-        "label": "供应资料覆盖率；市场证据未验证",
-        "sampleSize": 1
-      },
-      "dimensions": {
-        "workflowFit": {
-          "score": 50,
-          "weight": 30,
-          "knownCount": 1,
-          "totalCount": 1,
-          "scoredProductCount": 1,
-          "basis": "运营先验 + 目录字段；逐商品得分的中位数"
-        },
-        "costEfficiency": {
-          "score": 100,
-          "weight": 25,
-          "knownCount": 1,
-          "totalCount": 1,
-          "scoredProductCount": 1,
-          "basis": "逐商品选定SKU/发货字段的得分中位数"
-        },
-        "logistics": {
-          "score": 100,
-          "weight": 20,
-          "knownCount": 1,
-          "totalCount": 1,
-          "scoredProductCount": 1,
-          "basis": "逐商品选定SKU/发货字段的得分中位数"
-        },
-        "operations": {
-          "score": 36,
-          "weight": 20,
-          "knownCount": 1,
-          "totalCount": 1,
-          "scoredProductCount": 1,
-          "basis": "运营先验 + 目录字段；逐商品得分的中位数"
-        },
-        "fulfillment": {
-          "score": 70,
-          "weight": 5,
-          "knownCount": 1,
-          "totalCount": 1,
-          "scoredProductCount": 1,
-          "basis": "逐商品选定SKU/发货字段的得分中位数"
-        }
-      },
-      "reasons": [
-        "UV图案可复用，机型矩阵与开孔适配增加运营成本。",
-        "各商品入门SKU供货价中位数 ¥3（不含运费/包装/售后）",
-        "各商品同SKU物流参考重中位数 90g"
-      ],
-      "risks": [
-        "多机型开孔、黄变和印花附着力未知",
-        "当前只有1款供应商品；不能代表整个市场或供应商多样性",
-        "需求、竞争、真实核价与利润证据未齐，不作为销量或盈利预测"
-      ],
-      "nextSteps": [
-        "只选一个有证据的机型，拿真机打样适配",
-        "确认报价是否包含印刷、包装与履约，按真实SKU记录完整成本",
-        "完成小样质量检查后，用小额订单记录曝光、订单、退货和贡献毛利"
-      ],
-      "recommendedProducts": [
-        {
-          "id": "61",
-          "title": "1PC   TPU定制  半包软壳（多型号可选）",
-          "sourceUrl": "https://taojinchuhai.cn/merchant/selection/goods/61",
-          "image": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/07/22/10fb5d20-5079-46ea-80c9-de3df999ad00.png",
-          "sourceCategory": {
-            "id": "111",
-            "name": "透明软壳"
-          },
-          "selectedSku": {
-            "id": "231",
-            "supplyPriceCny": 3,
-            "weightG": 25.55,
-            "dimensions": {
-              "lengthCm": 30,
-              "widthCm": 15,
-              "heightCm": 1
-            },
-            "volumetricWeightG": 90,
-            "referenceWeightG": 90,
-            "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-            "specs": [
-              {
-                "name": "颜色",
-                "value": "黑色"
-              },
-              {
-                "name": "型号",
-                "value": "苹果15"
-              }
-            ],
-            "specLabel": "颜色：黑色；型号：苹果15",
-            "packUnits": null
-          },
-          "skus": [
-            {
-              "id": "231",
-              "supplyPriceCny": 3,
-              "weightG": 25.55,
-              "dimensions": {
-                "lengthCm": 30,
-                "widthCm": 15,
-                "heightCm": 1
-              },
-              "volumetricWeightG": 90,
-              "referenceWeightG": 90,
-              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-              "specs": [
-                {
-                  "name": "颜色",
-                  "value": "黑色"
-                },
-                {
-                  "name": "型号",
-                  "value": "苹果15"
-                }
-              ],
-              "specLabel": "颜色：黑色；型号：苹果15",
-              "packUnits": null
-            },
-            {
-              "id": "232",
-              "supplyPriceCny": 3,
-              "weightG": 29.75,
-              "dimensions": {
-                "lengthCm": 30,
-                "widthCm": 15,
-                "heightCm": 1
-              },
-              "volumetricWeightG": 90,
-              "referenceWeightG": 90,
-              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-              "specs": [
-                {
-                  "name": "颜色",
-                  "value": "黑色"
-                },
-                {
-                  "name": "型号",
-                  "value": "苹果15 Plus"
-                }
-              ],
-              "specLabel": "颜色：黑色；型号：苹果15 Plus",
-              "packUnits": null
-            },
-            {
-              "id": "233",
-              "supplyPriceCny": 3,
-              "weightG": 24.11,
-              "dimensions": {
-                "lengthCm": 30,
-                "widthCm": 15,
-                "heightCm": 1
-              },
-              "volumetricWeightG": 90,
-              "referenceWeightG": 90,
-              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-              "specs": [
-                {
-                  "name": "颜色",
-                  "value": "黑色"
-                },
-                {
-                  "name": "型号",
-                  "value": "苹果15 Pro"
-                }
-              ],
-              "specLabel": "颜色：黑色；型号：苹果15 Pro",
-              "packUnits": null
-            },
-            {
-              "id": "234",
-              "supplyPriceCny": 3,
-              "weightG": 28.03,
-              "dimensions": {
-                "lengthCm": 30,
-                "widthCm": 15,
-                "heightCm": 1
-              },
-              "volumetricWeightG": 90,
-              "referenceWeightG": 90,
-              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-              "specs": [
-                {
-                  "name": "颜色",
-                  "value": "黑色"
-                },
-                {
-                  "name": "型号",
-                  "value": "苹果15 Pro  Max"
-                }
-              ],
-              "specLabel": "颜色：黑色；型号：苹果15 Pro  Max",
-              "packUnits": null
-            },
-            {
-              "id": "235",
-              "supplyPriceCny": 3,
-              "weightG": 26.46,
-              "dimensions": {
-                "lengthCm": 30,
-                "widthCm": 15,
-                "heightCm": 1
-              },
-              "volumetricWeightG": 90,
-              "referenceWeightG": 90,
-              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-              "specs": [
-                {
-                  "name": "颜色",
-                  "value": "黑色"
-                },
-                {
-                  "name": "型号",
-                  "value": "苹果16"
-                }
-              ],
-              "specLabel": "颜色：黑色；型号：苹果16",
-              "packUnits": null
-            },
-            {
-              "id": "236",
-              "supplyPriceCny": 3,
-              "weightG": 26.46,
-              "dimensions": {
-                "lengthCm": 30,
-                "widthCm": 15,
-                "heightCm": 1
-              },
-              "volumetricWeightG": 90,
-              "referenceWeightG": 90,
-              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-              "specs": [
-                {
-                  "name": "颜色",
-                  "value": "黑色"
-                },
-                {
-                  "name": "型号",
-                  "value": "苹果16 Plus"
-                }
-              ],
-              "specLabel": "颜色：黑色；型号：苹果16 Plus",
-              "packUnits": null
-            },
-            {
-              "id": "237",
-              "supplyPriceCny": 3,
-              "weightG": 30.31,
-              "dimensions": {
-                "lengthCm": 30,
-                "widthCm": 15,
-                "heightCm": 1
-              },
-              "volumetricWeightG": 90,
-              "referenceWeightG": 90,
-              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-              "specs": [
-                {
-                  "name": "颜色",
-                  "value": "黑色"
-                },
-                {
-                  "name": "型号",
-                  "value": "苹果16 Pro"
-                }
-              ],
-              "specLabel": "颜色：黑色；型号：苹果16 Pro",
-              "packUnits": null
-            },
-            {
-              "id": "238",
-              "supplyPriceCny": 3,
-              "weightG": 25.98,
-              "dimensions": {
-                "lengthCm": 30,
-                "widthCm": 15,
-                "heightCm": 1
-              },
-              "volumetricWeightG": 90,
-              "referenceWeightG": 90,
-              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-              "specs": [
-                {
-                  "name": "颜色",
-                  "value": "黑色"
-                },
-                {
-                  "name": "型号",
-                  "value": "苹果16 Pro  Max"
-                }
-              ],
-              "specLabel": "颜色：黑色；型号：苹果16 Pro  Max",
-              "packUnits": null
-            },
-            {
-              "id": "239",
-              "supplyPriceCny": 3,
-              "weightG": 27.67,
-              "dimensions": {
-                "lengthCm": 30,
-                "widthCm": 15,
-                "heightCm": 1
-              },
-              "volumetricWeightG": 90,
-              "referenceWeightG": 90,
-              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-              "specs": [
-                {
-                  "name": "颜色",
-                  "value": "黑色"
-                },
-                {
-                  "name": "型号",
-                  "value": "苹果17"
-                }
-              ],
-              "specLabel": "颜色：黑色；型号：苹果17",
-              "packUnits": null
-            },
-            {
-              "id": "240",
-              "supplyPriceCny": 3,
-              "weightG": 28.89,
-              "dimensions": {
-                "lengthCm": 30,
-                "widthCm": 15,
-                "heightCm": 1
-              },
-              "volumetricWeightG": 90,
-              "referenceWeightG": 90,
-              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-              "specs": [
-                {
-                  "name": "颜色",
-                  "value": "黑色"
-                },
-                {
-                  "name": "型号",
-                  "value": "苹果17 AIR"
-                }
-              ],
-              "specLabel": "颜色：黑色；型号：苹果17 AIR",
-              "packUnits": null
-            },
-            {
-              "id": "241",
-              "supplyPriceCny": 3,
-              "weightG": 26.17,
-              "dimensions": {
-                "lengthCm": 30,
-                "widthCm": 15,
-                "heightCm": 1
-              },
-              "volumetricWeightG": 90,
-              "referenceWeightG": 90,
-              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-              "specs": [
-                {
-                  "name": "颜色",
-                  "value": "黑色"
-                },
-                {
-                  "name": "型号",
-                  "value": "苹果17 Pro"
-                }
-              ],
-              "specLabel": "颜色：黑色；型号：苹果17 Pro",
-              "packUnits": null
-            },
-            {
-              "id": "242",
-              "supplyPriceCny": 3,
-              "weightG": 30.01,
-              "dimensions": {
-                "lengthCm": 30,
-                "widthCm": 15,
-                "heightCm": 1
-              },
-              "volumetricWeightG": 90,
-              "referenceWeightG": 90,
-              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-              "specs": [
-                {
-                  "name": "颜色",
-                  "value": "黑色"
-                },
-                {
-                  "name": "型号",
-                  "value": "苹果17 Pro  Max"
-                }
-              ],
-              "specLabel": "颜色：黑色；型号：苹果17 Pro  Max",
-              "packUnits": null
-            }
-          ],
-          "selectedSkuPolicy": "最便宜的完整SKU；价格、实重、尺寸始终对应同一SKU。无完整SKU则只展示已有字段。",
-          "priceRangeCny": {
-            "min": 3,
-            "median": 3,
-            "max": 3,
-            "count": 12
-          },
-          "weightRangeG": {
-            "min": 90,
-            "median": 90,
-            "max": 90,
-            "count": 12
-          },
-          "skuCount": 12,
-          "delivery": "48小时发货",
-          "craft": "UV打印",
-          "material": "TPU",
-          "score": 70.7,
-          "components": {
-            "workflowFit": 50,
-            "costEfficiency": 100,
-            "logistics": 100,
-            "operations": 36,
-            "fulfillment": 70
-          },
-          "supplyCoveragePct": 100,
-          "coverageSignals": {
-            "skuPrice": true,
-            "skuWeight": true,
-            "skuDimensions": true,
-            "craft": true,
-            "source": true,
-            "delivery": true
-          },
-          "observedCurrent": true,
-          "status": "candidate",
-          "reasons": [
-            "同SKU供货价 ¥3",
-            "同SKU物流参考重 90g",
-            "源站承诺48小时发货"
-          ],
-          "risks": [
-            "SKU套数未明确识别，报价按该SKU整包记录，不折算单件"
-          ]
-        }
-      ],
-      "products": [
-        {
-          "id": "61",
-          "title": "1PC   TPU定制  半包软壳（多型号可选）",
-          "sourceUrl": "https://taojinchuhai.cn/merchant/selection/goods/61",
-          "image": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/07/22/10fb5d20-5079-46ea-80c9-de3df999ad00.png",
-          "sourceCategory": {
-            "id": "111",
-            "name": "透明软壳"
-          },
-          "selectedSku": {
-            "id": "231",
-            "supplyPriceCny": 3,
-            "weightG": 25.55,
-            "dimensions": {
-              "lengthCm": 30,
-              "widthCm": 15,
-              "heightCm": 1
-            },
-            "volumetricWeightG": 90,
-            "referenceWeightG": 90,
-            "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-            "specs": [
-              {
-                "name": "颜色",
-                "value": "黑色"
-              },
-              {
-                "name": "型号",
-                "value": "苹果15"
-              }
-            ],
-            "specLabel": "颜色：黑色；型号：苹果15",
-            "packUnits": null
-          },
-          "skus": [
-            {
-              "id": "231",
-              "supplyPriceCny": 3,
-              "weightG": 25.55,
-              "dimensions": {
-                "lengthCm": 30,
-                "widthCm": 15,
-                "heightCm": 1
-              },
-              "volumetricWeightG": 90,
-              "referenceWeightG": 90,
-              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-              "specs": [
-                {
-                  "name": "颜色",
-                  "value": "黑色"
-                },
-                {
-                  "name": "型号",
-                  "value": "苹果15"
-                }
-              ],
-              "specLabel": "颜色：黑色；型号：苹果15",
-              "packUnits": null
-            },
-            {
-              "id": "232",
-              "supplyPriceCny": 3,
-              "weightG": 29.75,
-              "dimensions": {
-                "lengthCm": 30,
-                "widthCm": 15,
-                "heightCm": 1
-              },
-              "volumetricWeightG": 90,
-              "referenceWeightG": 90,
-              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-              "specs": [
-                {
-                  "name": "颜色",
-                  "value": "黑色"
-                },
-                {
-                  "name": "型号",
-                  "value": "苹果15 Plus"
-                }
-              ],
-              "specLabel": "颜色：黑色；型号：苹果15 Plus",
-              "packUnits": null
-            },
-            {
-              "id": "233",
-              "supplyPriceCny": 3,
-              "weightG": 24.11,
-              "dimensions": {
-                "lengthCm": 30,
-                "widthCm": 15,
-                "heightCm": 1
-              },
-              "volumetricWeightG": 90,
-              "referenceWeightG": 90,
-              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-              "specs": [
-                {
-                  "name": "颜色",
-                  "value": "黑色"
-                },
-                {
-                  "name": "型号",
-                  "value": "苹果15 Pro"
-                }
-              ],
-              "specLabel": "颜色：黑色；型号：苹果15 Pro",
-              "packUnits": null
-            },
-            {
-              "id": "234",
-              "supplyPriceCny": 3,
-              "weightG": 28.03,
-              "dimensions": {
-                "lengthCm": 30,
-                "widthCm": 15,
-                "heightCm": 1
-              },
-              "volumetricWeightG": 90,
-              "referenceWeightG": 90,
-              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-              "specs": [
-                {
-                  "name": "颜色",
-                  "value": "黑色"
-                },
-                {
-                  "name": "型号",
-                  "value": "苹果15 Pro  Max"
-                }
-              ],
-              "specLabel": "颜色：黑色；型号：苹果15 Pro  Max",
-              "packUnits": null
-            },
-            {
-              "id": "235",
-              "supplyPriceCny": 3,
-              "weightG": 26.46,
-              "dimensions": {
-                "lengthCm": 30,
-                "widthCm": 15,
-                "heightCm": 1
-              },
-              "volumetricWeightG": 90,
-              "referenceWeightG": 90,
-              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-              "specs": [
-                {
-                  "name": "颜色",
-                  "value": "黑色"
-                },
-                {
-                  "name": "型号",
-                  "value": "苹果16"
-                }
-              ],
-              "specLabel": "颜色：黑色；型号：苹果16",
-              "packUnits": null
-            },
-            {
-              "id": "236",
-              "supplyPriceCny": 3,
-              "weightG": 26.46,
-              "dimensions": {
-                "lengthCm": 30,
-                "widthCm": 15,
-                "heightCm": 1
-              },
-              "volumetricWeightG": 90,
-              "referenceWeightG": 90,
-              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-              "specs": [
-                {
-                  "name": "颜色",
-                  "value": "黑色"
-                },
-                {
-                  "name": "型号",
-                  "value": "苹果16 Plus"
-                }
-              ],
-              "specLabel": "颜色：黑色；型号：苹果16 Plus",
-              "packUnits": null
-            },
-            {
-              "id": "237",
-              "supplyPriceCny": 3,
-              "weightG": 30.31,
-              "dimensions": {
-                "lengthCm": 30,
-                "widthCm": 15,
-                "heightCm": 1
-              },
-              "volumetricWeightG": 90,
-              "referenceWeightG": 90,
-              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-              "specs": [
-                {
-                  "name": "颜色",
-                  "value": "黑色"
-                },
-                {
-                  "name": "型号",
-                  "value": "苹果16 Pro"
-                }
-              ],
-              "specLabel": "颜色：黑色；型号：苹果16 Pro",
-              "packUnits": null
-            },
-            {
-              "id": "238",
-              "supplyPriceCny": 3,
-              "weightG": 25.98,
-              "dimensions": {
-                "lengthCm": 30,
-                "widthCm": 15,
-                "heightCm": 1
-              },
-              "volumetricWeightG": 90,
-              "referenceWeightG": 90,
-              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-              "specs": [
-                {
-                  "name": "颜色",
-                  "value": "黑色"
-                },
-                {
-                  "name": "型号",
-                  "value": "苹果16 Pro  Max"
-                }
-              ],
-              "specLabel": "颜色：黑色；型号：苹果16 Pro  Max",
-              "packUnits": null
-            },
-            {
-              "id": "239",
-              "supplyPriceCny": 3,
-              "weightG": 27.67,
-              "dimensions": {
-                "lengthCm": 30,
-                "widthCm": 15,
-                "heightCm": 1
-              },
-              "volumetricWeightG": 90,
-              "referenceWeightG": 90,
-              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-              "specs": [
-                {
-                  "name": "颜色",
-                  "value": "黑色"
-                },
-                {
-                  "name": "型号",
-                  "value": "苹果17"
-                }
-              ],
-              "specLabel": "颜色：黑色；型号：苹果17",
-              "packUnits": null
-            },
-            {
-              "id": "240",
-              "supplyPriceCny": 3,
-              "weightG": 28.89,
-              "dimensions": {
-                "lengthCm": 30,
-                "widthCm": 15,
-                "heightCm": 1
-              },
-              "volumetricWeightG": 90,
-              "referenceWeightG": 90,
-              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-              "specs": [
-                {
-                  "name": "颜色",
-                  "value": "黑色"
-                },
-                {
-                  "name": "型号",
-                  "value": "苹果17 AIR"
-                }
-              ],
-              "specLabel": "颜色：黑色；型号：苹果17 AIR",
-              "packUnits": null
-            },
-            {
-              "id": "241",
-              "supplyPriceCny": 3,
-              "weightG": 26.17,
-              "dimensions": {
-                "lengthCm": 30,
-                "widthCm": 15,
-                "heightCm": 1
-              },
-              "volumetricWeightG": 90,
-              "referenceWeightG": 90,
-              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-              "specs": [
-                {
-                  "name": "颜色",
-                  "value": "黑色"
-                },
-                {
-                  "name": "型号",
-                  "value": "苹果17 Pro"
-                }
-              ],
-              "specLabel": "颜色：黑色；型号：苹果17 Pro",
-              "packUnits": null
-            },
-            {
-              "id": "242",
-              "supplyPriceCny": 3,
-              "weightG": 30.01,
-              "dimensions": {
-                "lengthCm": 30,
-                "widthCm": 15,
-                "heightCm": 1
-              },
-              "volumetricWeightG": 90,
-              "referenceWeightG": 90,
-              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-              "specs": [
-                {
-                  "name": "颜色",
-                  "value": "黑色"
-                },
-                {
-                  "name": "型号",
-                  "value": "苹果17 Pro  Max"
-                }
-              ],
-              "specLabel": "颜色：黑色；型号：苹果17 Pro  Max",
-              "packUnits": null
-            }
-          ],
-          "selectedSkuPolicy": "最便宜的完整SKU；价格、实重、尺寸始终对应同一SKU。无完整SKU则只展示已有字段。",
-          "priceRangeCny": {
-            "min": 3,
-            "median": 3,
-            "max": 3,
-            "count": 12
-          },
-          "weightRangeG": {
-            "min": 90,
-            "median": 90,
-            "max": 90,
-            "count": 12
-          },
-          "skuCount": 12,
-          "delivery": "48小时发货",
-          "craft": "UV打印",
-          "material": "TPU",
-          "score": 70.7,
-          "components": {
-            "workflowFit": 50,
-            "costEfficiency": 100,
-            "logistics": 100,
-            "operations": 36,
-            "fulfillment": 70
-          },
-          "supplyCoveragePct": 100,
-          "coverageSignals": {
-            "skuPrice": true,
-            "skuWeight": true,
-            "skuDimensions": true,
-            "craft": true,
-            "source": true,
-            "delivery": true
-          },
-          "observedCurrent": true,
-          "status": "candidate",
-          "reasons": [
-            "同SKU供货价 ¥3",
-            "同SKU物流参考重 90g",
-            "源站承诺48小时发货"
-          ],
-          "risks": [
-            "SKU套数未明确识别，报价按该SKU整包记录，不折算单件"
-          ]
-        }
-      ],
-      "stats": {
-        "supplyPriceCny": {
-          "min": 3,
-          "median": 3,
-          "max": 3,
-          "count": 12
-        },
-        "referenceWeightG": {
-          "min": 90,
-          "median": 90,
-          "max": 90,
-          "count": 12
-        },
-        "entrySupplyPriceCny": {
-          "min": 3,
-          "median": 3,
-          "max": 3,
-          "count": 1
-        },
-        "entryReferenceWeightG": {
-          "min": 90,
-          "median": 90,
-          "max": 90,
-          "count": 1
-        },
-        "skuCount": 12,
-        "validQuoteSkuCount": 12
-      },
-      "marketEvidence": {
-        "demand": null,
-        "competition": null,
-        "margin": null,
-        "status": "unverified"
-      },
-      "caveats": [
-        "排名比较入门SKU供给适配；全SKU范围用于查看跨度，不是销量加权平均。",
-        "来源为同一供应目录；款数不是供应商数。",
-        "运营判断分值是可调整先验，没有历史收益校准。"
-      ],
-      "playbook": {
-        "provenance": "operator_hypothesis",
-        "workflowFit": 50,
-        "operationalEase": 35,
-        "fallback": false
-      },
-      "previousRank": 27,
-      "rankChange": 0,
-      "previousScore": 70.7,
-      "scoreChange": 0,
-      "movement": "unchanged"
-    },
-    {
       "id": "acrylic-decor",
       "name": "亚克力摆件",
-      "rank": 28,
+      "rank": 27,
       "score": 68.9,
       "status": "candidate",
       "productCount": 1,
@@ -21499,15 +20602,15 @@
         "fallback": false
       },
       "previousRank": 28,
-      "rankChange": 0,
+      "rankChange": 1,
       "previousScore": 68.9,
       "scoreChange": 0,
-      "movement": "unchanged"
+      "movement": "up"
     },
     {
       "id": "caps",
       "name": "棒球帽与网帽",
-      "rank": 29,
+      "rank": 28,
       "score": 68,
       "status": "candidate",
       "productCount": 2,
@@ -22283,15 +21386,15 @@
         "fallback": false
       },
       "previousRank": 29,
-      "rankChange": 0,
+      "rankChange": 1,
       "previousScore": 68,
       "scoreChange": 0,
-      "movement": "unchanged"
+      "movement": "up"
     },
     {
       "id": "bath-textiles",
       "name": "浴裙与浴室帘垫套装",
-      "rank": 30,
+      "rank": 29,
       "score": 62.6,
       "status": "candidate",
       "productCount": 4,
@@ -23327,15 +22430,15 @@
         "fallback": false
       },
       "previousRank": 30,
-      "rankChange": 0,
+      "rankChange": 1,
       "previousScore": 62.6,
       "scoreChange": 0,
-      "movement": "unchanged"
+      "movement": "up"
     },
     {
       "id": "curtains-canopies",
       "name": "窗帘与户外天幕",
-      "rank": 31,
+      "rank": 30,
       "score": 62.5,
       "status": "candidate",
       "productCount": 2,
@@ -24027,15 +23130,15 @@
         "fallback": false
       },
       "previousRank": 31,
-      "rankChange": 0,
+      "rankChange": 1,
       "previousScore": 62.5,
       "scoreChange": 0,
-      "movement": "unchanged"
+      "movement": "up"
     },
     {
       "id": "automotive-textiles",
       "name": "汽车头枕套与车垫",
-      "rank": 32,
+      "rank": 31,
       "score": 59.5,
       "status": "candidate",
       "productCount": 3,
@@ -24789,15 +23892,15 @@
         "fallback": false
       },
       "previousRank": 32,
-      "rankChange": 0,
+      "rankChange": 1,
       "previousScore": 59.5,
       "scoreChange": 0,
-      "movement": "unchanged"
+      "movement": "up"
     },
     {
       "id": "umbrellas",
       "name": "晴雨伞",
-      "rank": 33,
+      "rank": 32,
       "score": 55.1,
       "status": "candidate",
       "productCount": 3,
@@ -25542,15 +24645,15 @@
         "fallback": false
       },
       "previousRank": 33,
-      "rankChange": 0,
+      "rankChange": 1,
       "previousScore": 55.1,
       "scoreChange": 0,
-      "movement": "unchanged"
+      "movement": "up"
     },
     {
       "id": "furniture-covers",
       "name": "沙发椅套与坐垫",
-      "rank": 34,
+      "rank": 33,
       "score": 54,
       "status": "candidate",
       "productCount": 6,
@@ -27142,15 +26245,15 @@
         "fallback": false
       },
       "previousRank": 34,
-      "rankChange": 0,
+      "rankChange": 1,
       "previousScore": 54,
       "scoreChange": 0,
-      "movement": "unchanged"
+      "movement": "up"
     },
     {
       "id": "yoga-mats",
       "name": "瑜伽垫",
-      "rank": 35,
+      "rank": 34,
       "score": 50.9,
       "status": "candidate",
       "productCount": 1,
@@ -27589,342 +26692,10 @@
         "fallback": false
       },
       "previousRank": 35,
-      "rankChange": 0,
+      "rankChange": 1,
       "previousScore": 50.9,
       "scoreChange": 0,
-      "movement": "unchanged"
-    },
-    {
-      "id": "rainwear",
-      "name": "骑行雨披",
-      "rank": 36,
-      "score": 49.9,
-      "status": "candidate",
-      "productCount": 1,
-      "sourceCategories": [
-        {
-          "id": "268",
-          "name": "沙滩椅垫"
-        }
-      ],
-      "productIds": [
-        "39"
-      ],
-      "isControl": false,
-      "confidence": {
-        "supplyCoveragePct": 100,
-        "marketCoveragePct": 0,
-        "label": "供应资料覆盖率；市场证据未验证",
-        "sampleSize": 1
-      },
-      "dimensions": {
-        "workflowFit": {
-          "score": 65,
-          "weight": 30,
-          "knownCount": 1,
-          "totalCount": 1,
-          "scoredProductCount": 1,
-          "basis": "运营先验 + 目录字段；逐商品得分的中位数"
-        },
-        "costEfficiency": {
-          "score": 20,
-          "weight": 25,
-          "knownCount": 1,
-          "totalCount": 1,
-          "scoredProductCount": 1,
-          "basis": "逐商品选定SKU/发货字段的得分中位数"
-        },
-        "logistics": {
-          "score": 50,
-          "weight": 20,
-          "knownCount": 1,
-          "totalCount": 1,
-          "scoredProductCount": 1,
-          "basis": "逐商品选定SKU/发货字段的得分中位数"
-        },
-        "operations": {
-          "score": 52,
-          "weight": 20,
-          "knownCount": 1,
-          "totalCount": 1,
-          "scoredProductCount": 1,
-          "basis": "运营先验 + 目录字段；逐商品得分的中位数"
-        },
-        "fulfillment": {
-          "score": 100,
-          "weight": 5,
-          "knownCount": 1,
-          "totalCount": 1,
-          "scoredProductCount": 1,
-          "basis": "逐商品选定SKU/发货字段的得分中位数"
-        }
-      },
-      "reasons": [
-        "有印花入口，但防水、穿着和功能验证负担较高。",
-        "各商品入门SKU供货价中位数 ¥35.84（不含运费/包装/售后）",
-        "各商品同SKU物流参考重中位数 665.6g"
-      ],
-      "risks": [
-        "源站归入沙滩椅垫，已按标题纠正分组",
-        "防水性能和骑行适用主张没有证据",
-        "当前只有1款供应商品；不能代表整个市场或供应商多样性",
-        "需求、竞争、真实核价与利润证据未齐，不作为销量或盈利预测"
-      ],
-      "nextSteps": [
-        "先确认实际用途并验证防水、接缝和穿着尺寸",
-        "确认报价是否包含印刷、包装与履约，按真实SKU记录完整成本",
-        "完成小样质量检查后，用小额订单记录曝光、订单、退货和贡献毛利"
-      ],
-      "recommendedProducts": [
-        {
-          "id": "39",
-          "title": "1pc  涤纶  骑行雨披",
-          "sourceUrl": "https://taojinchuhai.cn/merchant/selection/goods/39",
-          "image": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/08/08/0f8d11a2-9786-4711-a625-13591323bf4e.png",
-          "sourceCategory": {
-            "id": "268",
-            "name": "沙滩椅垫"
-          },
-          "selectedSku": {
-            "id": "166",
-            "supplyPriceCny": 35.84,
-            "weightG": 271,
-            "dimensions": {
-              "lengthCm": 32,
-              "widthCm": 26,
-              "heightCm": 4
-            },
-            "volumetricWeightG": 665.6,
-            "referenceWeightG": 665.6,
-            "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-            "specs": [
-              {
-                "name": "尺码",
-                "value": "140cmX105cm"
-              }
-            ],
-            "specLabel": "尺码：140cmX105cm",
-            "packUnits": null
-          },
-          "skus": [
-            {
-              "id": "166",
-              "supplyPriceCny": 35.84,
-              "weightG": 271,
-              "dimensions": {
-                "lengthCm": 32,
-                "widthCm": 26,
-                "heightCm": 4
-              },
-              "volumetricWeightG": 665.6,
-              "referenceWeightG": 665.6,
-              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-              "specs": [
-                {
-                  "name": "尺码",
-                  "value": "140cmX105cm"
-                }
-              ],
-              "specLabel": "尺码：140cmX105cm",
-              "packUnits": null
-            }
-          ],
-          "selectedSkuPolicy": "最便宜的完整SKU；价格、实重、尺寸始终对应同一SKU。无完整SKU则只展示已有字段。",
-          "priceRangeCny": {
-            "min": 35.84,
-            "median": 35.84,
-            "max": 35.84,
-            "count": 1
-          },
-          "weightRangeG": {
-            "min": 665.6,
-            "median": 665.6,
-            "max": 665.6,
-            "count": 1
-          },
-          "skuCount": 1,
-          "delivery": "24小时发货",
-          "craft": "热转印",
-          "material": "涤纶",
-          "score": 49.9,
-          "components": {
-            "workflowFit": 65,
-            "costEfficiency": 20,
-            "logistics": 50,
-            "operations": 52,
-            "fulfillment": 100
-          },
-          "supplyCoveragePct": 100,
-          "coverageSignals": {
-            "skuPrice": true,
-            "skuWeight": true,
-            "skuDimensions": true,
-            "craft": true,
-            "source": true,
-            "delivery": true
-          },
-          "observedCurrent": true,
-          "status": "candidate",
-          "reasons": [
-            "同SKU供货价 ¥35.84",
-            "同SKU物流参考重 665.6g",
-            "源站承诺24小时发货"
-          ],
-          "risks": [
-            "SKU套数未明确识别，报价按该SKU整包记录，不折算单件"
-          ]
-        }
-      ],
-      "products": [
-        {
-          "id": "39",
-          "title": "1pc  涤纶  骑行雨披",
-          "sourceUrl": "https://taojinchuhai.cn/merchant/selection/goods/39",
-          "image": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/08/08/0f8d11a2-9786-4711-a625-13591323bf4e.png",
-          "sourceCategory": {
-            "id": "268",
-            "name": "沙滩椅垫"
-          },
-          "selectedSku": {
-            "id": "166",
-            "supplyPriceCny": 35.84,
-            "weightG": 271,
-            "dimensions": {
-              "lengthCm": 32,
-              "widthCm": 26,
-              "heightCm": 4
-            },
-            "volumetricWeightG": 665.6,
-            "referenceWeightG": 665.6,
-            "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-            "specs": [
-              {
-                "name": "尺码",
-                "value": "140cmX105cm"
-              }
-            ],
-            "specLabel": "尺码：140cmX105cm",
-            "packUnits": null
-          },
-          "skus": [
-            {
-              "id": "166",
-              "supplyPriceCny": 35.84,
-              "weightG": 271,
-              "dimensions": {
-                "lengthCm": 32,
-                "widthCm": 26,
-                "heightCm": 4
-              },
-              "volumetricWeightG": 665.6,
-              "referenceWeightG": 665.6,
-              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
-              "specs": [
-                {
-                  "name": "尺码",
-                  "value": "140cmX105cm"
-                }
-              ],
-              "specLabel": "尺码：140cmX105cm",
-              "packUnits": null
-            }
-          ],
-          "selectedSkuPolicy": "最便宜的完整SKU；价格、实重、尺寸始终对应同一SKU。无完整SKU则只展示已有字段。",
-          "priceRangeCny": {
-            "min": 35.84,
-            "median": 35.84,
-            "max": 35.84,
-            "count": 1
-          },
-          "weightRangeG": {
-            "min": 665.6,
-            "median": 665.6,
-            "max": 665.6,
-            "count": 1
-          },
-          "skuCount": 1,
-          "delivery": "24小时发货",
-          "craft": "热转印",
-          "material": "涤纶",
-          "score": 49.9,
-          "components": {
-            "workflowFit": 65,
-            "costEfficiency": 20,
-            "logistics": 50,
-            "operations": 52,
-            "fulfillment": 100
-          },
-          "supplyCoveragePct": 100,
-          "coverageSignals": {
-            "skuPrice": true,
-            "skuWeight": true,
-            "skuDimensions": true,
-            "craft": true,
-            "source": true,
-            "delivery": true
-          },
-          "observedCurrent": true,
-          "status": "candidate",
-          "reasons": [
-            "同SKU供货价 ¥35.84",
-            "同SKU物流参考重 665.6g",
-            "源站承诺24小时发货"
-          ],
-          "risks": [
-            "SKU套数未明确识别，报价按该SKU整包记录，不折算单件"
-          ]
-        }
-      ],
-      "stats": {
-        "supplyPriceCny": {
-          "min": 35.84,
-          "median": 35.84,
-          "max": 35.84,
-          "count": 1
-        },
-        "referenceWeightG": {
-          "min": 665.6,
-          "median": 665.6,
-          "max": 665.6,
-          "count": 1
-        },
-        "entrySupplyPriceCny": {
-          "min": 35.84,
-          "median": 35.84,
-          "max": 35.84,
-          "count": 1
-        },
-        "entryReferenceWeightG": {
-          "min": 665.6,
-          "median": 665.6,
-          "max": 665.6,
-          "count": 1
-        },
-        "skuCount": 1,
-        "validQuoteSkuCount": 1
-      },
-      "marketEvidence": {
-        "demand": null,
-        "competition": null,
-        "margin": null,
-        "status": "unverified"
-      },
-      "caveats": [
-        "排名比较入门SKU供给适配；全SKU范围用于查看跨度，不是销量加权平均。",
-        "来源为同一供应目录；款数不是供应商数。",
-        "运营判断分值是可调整先验，没有历史收益校准。"
-      ],
-      "playbook": {
-        "provenance": "operator_hypothesis",
-        "workflowFit": 65,
-        "operationalEase": 40,
-        "fallback": false
-      },
-      "previousRank": 36,
-      "rankChange": 0,
-      "previousScore": 49.9,
-      "scoreChange": 0,
-      "movement": "unchanged"
+      "movement": "up"
     },
     {
       "id": "pillow-covers",
@@ -31353,6 +30124,1237 @@
       "previousScore": 56.1,
       "scoreChange": 0,
       "movement": "not_ranked"
+    },
+    {
+      "id": "phone-cases",
+      "name": "手机壳",
+      "rank": null,
+      "score": null,
+      "status": "needs_data",
+      "productCount": 1,
+      "sourceCategories": [
+        {
+          "id": "111",
+          "name": "透明软壳"
+        }
+      ],
+      "productIds": [
+        "61"
+      ],
+      "isControl": false,
+      "confidence": {
+        "supplyCoveragePct": 0,
+        "marketCoveragePct": 0,
+        "label": "供应资料覆盖率；市场证据未验证",
+        "sampleSize": 1
+      },
+      "dimensions": {
+        "workflowFit": {
+          "score": null,
+          "weight": 30,
+          "knownCount": 0,
+          "totalCount": 1,
+          "scoredProductCount": 0,
+          "basis": "运营先验 + 目录字段；逐商品得分的中位数"
+        },
+        "costEfficiency": {
+          "score": null,
+          "weight": 25,
+          "knownCount": 0,
+          "totalCount": 1,
+          "scoredProductCount": 0,
+          "basis": "逐商品选定SKU/发货字段的得分中位数"
+        },
+        "logistics": {
+          "score": null,
+          "weight": 20,
+          "knownCount": 0,
+          "totalCount": 1,
+          "scoredProductCount": 0,
+          "basis": "逐商品选定SKU/发货字段的得分中位数"
+        },
+        "operations": {
+          "score": null,
+          "weight": 20,
+          "knownCount": 0,
+          "totalCount": 1,
+          "scoredProductCount": 0,
+          "basis": "运营先验 + 目录字段；逐商品得分的中位数"
+        },
+        "fulfillment": {
+          "score": null,
+          "weight": 5,
+          "knownCount": 0,
+          "totalCount": 1,
+          "scoredProductCount": 0,
+          "basis": "逐商品选定SKU/发货字段的得分中位数"
+        }
+      },
+      "reasons": [
+        "UV图案可复用，机型矩阵与开孔适配增加运营成本。"
+      ],
+      "risks": [
+        "多机型开孔、黄变和印花附着力未知",
+        "当前只有1款供应商品；不能代表整个市场或供应商多样性",
+        "需求、竞争、真实核价与利润证据未齐，不作为销量或盈利预测",
+        "存在报价或物流字段缺失商品，相关维度仅统计已知值"
+      ],
+      "nextSteps": [
+        "只选一个有证据的机型，拿真机打样适配",
+        "确认报价是否包含印刷、包装与履约，按真实SKU记录完整成本",
+        "完成小样质量检查后，用小额订单记录曝光、订单、退货和贡献毛利"
+      ],
+      "recommendedProducts": [
+        {
+          "id": "61",
+          "title": "1PC   TPU定制  半包软壳（多型号可选）",
+          "sourceUrl": "https://taojinchuhai.cn/merchant/selection/goods/61",
+          "image": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/07/22/10fb5d20-5079-46ea-80c9-de3df999ad00.png",
+          "sourceCategory": {
+            "id": "111",
+            "name": "透明软壳"
+          },
+          "selectedSku": {
+            "id": "231",
+            "supplyPriceCny": 3,
+            "weightG": 25.55,
+            "dimensions": {
+              "lengthCm": 30,
+              "widthCm": 15,
+              "heightCm": 1
+            },
+            "volumetricWeightG": 90,
+            "referenceWeightG": 90,
+            "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+            "specs": [
+              {
+                "name": "颜色",
+                "value": "黑色"
+              },
+              {
+                "name": "型号",
+                "value": "苹果15"
+              }
+            ],
+            "specLabel": "颜色：黑色；型号：苹果15",
+            "packUnits": null
+          },
+          "skus": [
+            {
+              "id": "231",
+              "supplyPriceCny": 3,
+              "weightG": 25.55,
+              "dimensions": {
+                "lengthCm": 30,
+                "widthCm": 15,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 90,
+              "referenceWeightG": 90,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "颜色",
+                  "value": "黑色"
+                },
+                {
+                  "name": "型号",
+                  "value": "苹果15"
+                }
+              ],
+              "specLabel": "颜色：黑色；型号：苹果15",
+              "packUnits": null
+            },
+            {
+              "id": "232",
+              "supplyPriceCny": 3,
+              "weightG": 29.75,
+              "dimensions": {
+                "lengthCm": 30,
+                "widthCm": 15,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 90,
+              "referenceWeightG": 90,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "颜色",
+                  "value": "黑色"
+                },
+                {
+                  "name": "型号",
+                  "value": "苹果15 Plus"
+                }
+              ],
+              "specLabel": "颜色：黑色；型号：苹果15 Plus",
+              "packUnits": null
+            },
+            {
+              "id": "233",
+              "supplyPriceCny": 3,
+              "weightG": 24.11,
+              "dimensions": {
+                "lengthCm": 30,
+                "widthCm": 15,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 90,
+              "referenceWeightG": 90,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "颜色",
+                  "value": "黑色"
+                },
+                {
+                  "name": "型号",
+                  "value": "苹果15 Pro"
+                }
+              ],
+              "specLabel": "颜色：黑色；型号：苹果15 Pro",
+              "packUnits": null
+            },
+            {
+              "id": "234",
+              "supplyPriceCny": 3,
+              "weightG": 28.03,
+              "dimensions": {
+                "lengthCm": 30,
+                "widthCm": 15,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 90,
+              "referenceWeightG": 90,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "颜色",
+                  "value": "黑色"
+                },
+                {
+                  "name": "型号",
+                  "value": "苹果15 Pro  Max"
+                }
+              ],
+              "specLabel": "颜色：黑色；型号：苹果15 Pro  Max",
+              "packUnits": null
+            },
+            {
+              "id": "235",
+              "supplyPriceCny": 3,
+              "weightG": 26.46,
+              "dimensions": {
+                "lengthCm": 30,
+                "widthCm": 15,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 90,
+              "referenceWeightG": 90,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "颜色",
+                  "value": "黑色"
+                },
+                {
+                  "name": "型号",
+                  "value": "苹果16"
+                }
+              ],
+              "specLabel": "颜色：黑色；型号：苹果16",
+              "packUnits": null
+            },
+            {
+              "id": "236",
+              "supplyPriceCny": 3,
+              "weightG": 26.46,
+              "dimensions": {
+                "lengthCm": 30,
+                "widthCm": 15,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 90,
+              "referenceWeightG": 90,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "颜色",
+                  "value": "黑色"
+                },
+                {
+                  "name": "型号",
+                  "value": "苹果16 Plus"
+                }
+              ],
+              "specLabel": "颜色：黑色；型号：苹果16 Plus",
+              "packUnits": null
+            },
+            {
+              "id": "237",
+              "supplyPriceCny": 3,
+              "weightG": 30.31,
+              "dimensions": {
+                "lengthCm": 30,
+                "widthCm": 15,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 90,
+              "referenceWeightG": 90,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "颜色",
+                  "value": "黑色"
+                },
+                {
+                  "name": "型号",
+                  "value": "苹果16 Pro"
+                }
+              ],
+              "specLabel": "颜色：黑色；型号：苹果16 Pro",
+              "packUnits": null
+            },
+            {
+              "id": "238",
+              "supplyPriceCny": 3,
+              "weightG": 25.98,
+              "dimensions": {
+                "lengthCm": 30,
+                "widthCm": 15,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 90,
+              "referenceWeightG": 90,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "颜色",
+                  "value": "黑色"
+                },
+                {
+                  "name": "型号",
+                  "value": "苹果16 Pro  Max"
+                }
+              ],
+              "specLabel": "颜色：黑色；型号：苹果16 Pro  Max",
+              "packUnits": null
+            },
+            {
+              "id": "239",
+              "supplyPriceCny": 3,
+              "weightG": 27.67,
+              "dimensions": {
+                "lengthCm": 30,
+                "widthCm": 15,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 90,
+              "referenceWeightG": 90,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "颜色",
+                  "value": "黑色"
+                },
+                {
+                  "name": "型号",
+                  "value": "苹果17"
+                }
+              ],
+              "specLabel": "颜色：黑色；型号：苹果17",
+              "packUnits": null
+            },
+            {
+              "id": "240",
+              "supplyPriceCny": 3,
+              "weightG": 28.89,
+              "dimensions": {
+                "lengthCm": 30,
+                "widthCm": 15,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 90,
+              "referenceWeightG": 90,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "颜色",
+                  "value": "黑色"
+                },
+                {
+                  "name": "型号",
+                  "value": "苹果17 AIR"
+                }
+              ],
+              "specLabel": "颜色：黑色；型号：苹果17 AIR",
+              "packUnits": null
+            },
+            {
+              "id": "241",
+              "supplyPriceCny": 3,
+              "weightG": 26.17,
+              "dimensions": {
+                "lengthCm": 30,
+                "widthCm": 15,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 90,
+              "referenceWeightG": 90,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "颜色",
+                  "value": "黑色"
+                },
+                {
+                  "name": "型号",
+                  "value": "苹果17 Pro"
+                }
+              ],
+              "specLabel": "颜色：黑色；型号：苹果17 Pro",
+              "packUnits": null
+            },
+            {
+              "id": "242",
+              "supplyPriceCny": 3,
+              "weightG": 30.01,
+              "dimensions": {
+                "lengthCm": 30,
+                "widthCm": 15,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 90,
+              "referenceWeightG": 90,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "颜色",
+                  "value": "黑色"
+                },
+                {
+                  "name": "型号",
+                  "value": "苹果17 Pro  Max"
+                }
+              ],
+              "specLabel": "颜色：黑色；型号：苹果17 Pro  Max",
+              "packUnits": null
+            }
+          ],
+          "selectedSkuPolicy": "最便宜的完整SKU；价格、实重、尺寸始终对应同一SKU。无完整SKU则只展示已有字段。",
+          "priceRangeCny": {
+            "min": 3,
+            "median": 3,
+            "max": 3,
+            "count": 12
+          },
+          "weightRangeG": {
+            "min": 90,
+            "median": 90,
+            "max": 90,
+            "count": 12
+          },
+          "skuCount": 12,
+          "delivery": "48小时发货",
+          "craft": "UV打印",
+          "material": "TPU",
+          "score": null,
+          "components": {
+            "workflowFit": null,
+            "costEfficiency": null,
+            "logistics": null,
+            "operations": null,
+            "fulfillment": null
+          },
+          "supplyCoveragePct": 0,
+          "coverageSignals": {
+            "skuPrice": true,
+            "skuWeight": true,
+            "skuDimensions": true,
+            "craft": true,
+            "source": true,
+            "delivery": true
+          },
+          "observedCurrent": false,
+          "status": "needs_data",
+          "reasons": [
+            "同SKU供货价 ¥3",
+            "同SKU物流参考重 90g",
+            "源站承诺48小时发货"
+          ],
+          "risks": [
+            "SKU套数未明确识别，报价按该SKU整包记录，不折算单件",
+            "本轮目录未发现该商品，等待下一轮确认"
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "61",
+          "title": "1PC   TPU定制  半包软壳（多型号可选）",
+          "sourceUrl": "https://taojinchuhai.cn/merchant/selection/goods/61",
+          "image": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/07/22/10fb5d20-5079-46ea-80c9-de3df999ad00.png",
+          "sourceCategory": {
+            "id": "111",
+            "name": "透明软壳"
+          },
+          "selectedSku": {
+            "id": "231",
+            "supplyPriceCny": 3,
+            "weightG": 25.55,
+            "dimensions": {
+              "lengthCm": 30,
+              "widthCm": 15,
+              "heightCm": 1
+            },
+            "volumetricWeightG": 90,
+            "referenceWeightG": 90,
+            "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+            "specs": [
+              {
+                "name": "颜色",
+                "value": "黑色"
+              },
+              {
+                "name": "型号",
+                "value": "苹果15"
+              }
+            ],
+            "specLabel": "颜色：黑色；型号：苹果15",
+            "packUnits": null
+          },
+          "skus": [
+            {
+              "id": "231",
+              "supplyPriceCny": 3,
+              "weightG": 25.55,
+              "dimensions": {
+                "lengthCm": 30,
+                "widthCm": 15,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 90,
+              "referenceWeightG": 90,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "颜色",
+                  "value": "黑色"
+                },
+                {
+                  "name": "型号",
+                  "value": "苹果15"
+                }
+              ],
+              "specLabel": "颜色：黑色；型号：苹果15",
+              "packUnits": null
+            },
+            {
+              "id": "232",
+              "supplyPriceCny": 3,
+              "weightG": 29.75,
+              "dimensions": {
+                "lengthCm": 30,
+                "widthCm": 15,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 90,
+              "referenceWeightG": 90,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "颜色",
+                  "value": "黑色"
+                },
+                {
+                  "name": "型号",
+                  "value": "苹果15 Plus"
+                }
+              ],
+              "specLabel": "颜色：黑色；型号：苹果15 Plus",
+              "packUnits": null
+            },
+            {
+              "id": "233",
+              "supplyPriceCny": 3,
+              "weightG": 24.11,
+              "dimensions": {
+                "lengthCm": 30,
+                "widthCm": 15,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 90,
+              "referenceWeightG": 90,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "颜色",
+                  "value": "黑色"
+                },
+                {
+                  "name": "型号",
+                  "value": "苹果15 Pro"
+                }
+              ],
+              "specLabel": "颜色：黑色；型号：苹果15 Pro",
+              "packUnits": null
+            },
+            {
+              "id": "234",
+              "supplyPriceCny": 3,
+              "weightG": 28.03,
+              "dimensions": {
+                "lengthCm": 30,
+                "widthCm": 15,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 90,
+              "referenceWeightG": 90,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "颜色",
+                  "value": "黑色"
+                },
+                {
+                  "name": "型号",
+                  "value": "苹果15 Pro  Max"
+                }
+              ],
+              "specLabel": "颜色：黑色；型号：苹果15 Pro  Max",
+              "packUnits": null
+            },
+            {
+              "id": "235",
+              "supplyPriceCny": 3,
+              "weightG": 26.46,
+              "dimensions": {
+                "lengthCm": 30,
+                "widthCm": 15,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 90,
+              "referenceWeightG": 90,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "颜色",
+                  "value": "黑色"
+                },
+                {
+                  "name": "型号",
+                  "value": "苹果16"
+                }
+              ],
+              "specLabel": "颜色：黑色；型号：苹果16",
+              "packUnits": null
+            },
+            {
+              "id": "236",
+              "supplyPriceCny": 3,
+              "weightG": 26.46,
+              "dimensions": {
+                "lengthCm": 30,
+                "widthCm": 15,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 90,
+              "referenceWeightG": 90,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "颜色",
+                  "value": "黑色"
+                },
+                {
+                  "name": "型号",
+                  "value": "苹果16 Plus"
+                }
+              ],
+              "specLabel": "颜色：黑色；型号：苹果16 Plus",
+              "packUnits": null
+            },
+            {
+              "id": "237",
+              "supplyPriceCny": 3,
+              "weightG": 30.31,
+              "dimensions": {
+                "lengthCm": 30,
+                "widthCm": 15,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 90,
+              "referenceWeightG": 90,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "颜色",
+                  "value": "黑色"
+                },
+                {
+                  "name": "型号",
+                  "value": "苹果16 Pro"
+                }
+              ],
+              "specLabel": "颜色：黑色；型号：苹果16 Pro",
+              "packUnits": null
+            },
+            {
+              "id": "238",
+              "supplyPriceCny": 3,
+              "weightG": 25.98,
+              "dimensions": {
+                "lengthCm": 30,
+                "widthCm": 15,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 90,
+              "referenceWeightG": 90,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "颜色",
+                  "value": "黑色"
+                },
+                {
+                  "name": "型号",
+                  "value": "苹果16 Pro  Max"
+                }
+              ],
+              "specLabel": "颜色：黑色；型号：苹果16 Pro  Max",
+              "packUnits": null
+            },
+            {
+              "id": "239",
+              "supplyPriceCny": 3,
+              "weightG": 27.67,
+              "dimensions": {
+                "lengthCm": 30,
+                "widthCm": 15,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 90,
+              "referenceWeightG": 90,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "颜色",
+                  "value": "黑色"
+                },
+                {
+                  "name": "型号",
+                  "value": "苹果17"
+                }
+              ],
+              "specLabel": "颜色：黑色；型号：苹果17",
+              "packUnits": null
+            },
+            {
+              "id": "240",
+              "supplyPriceCny": 3,
+              "weightG": 28.89,
+              "dimensions": {
+                "lengthCm": 30,
+                "widthCm": 15,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 90,
+              "referenceWeightG": 90,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "颜色",
+                  "value": "黑色"
+                },
+                {
+                  "name": "型号",
+                  "value": "苹果17 AIR"
+                }
+              ],
+              "specLabel": "颜色：黑色；型号：苹果17 AIR",
+              "packUnits": null
+            },
+            {
+              "id": "241",
+              "supplyPriceCny": 3,
+              "weightG": 26.17,
+              "dimensions": {
+                "lengthCm": 30,
+                "widthCm": 15,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 90,
+              "referenceWeightG": 90,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "颜色",
+                  "value": "黑色"
+                },
+                {
+                  "name": "型号",
+                  "value": "苹果17 Pro"
+                }
+              ],
+              "specLabel": "颜色：黑色；型号：苹果17 Pro",
+              "packUnits": null
+            },
+            {
+              "id": "242",
+              "supplyPriceCny": 3,
+              "weightG": 30.01,
+              "dimensions": {
+                "lengthCm": 30,
+                "widthCm": 15,
+                "heightCm": 1
+              },
+              "volumetricWeightG": 90,
+              "referenceWeightG": 90,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "颜色",
+                  "value": "黑色"
+                },
+                {
+                  "name": "型号",
+                  "value": "苹果17 Pro  Max"
+                }
+              ],
+              "specLabel": "颜色：黑色；型号：苹果17 Pro  Max",
+              "packUnits": null
+            }
+          ],
+          "selectedSkuPolicy": "最便宜的完整SKU；价格、实重、尺寸始终对应同一SKU。无完整SKU则只展示已有字段。",
+          "priceRangeCny": {
+            "min": 3,
+            "median": 3,
+            "max": 3,
+            "count": 12
+          },
+          "weightRangeG": {
+            "min": 90,
+            "median": 90,
+            "max": 90,
+            "count": 12
+          },
+          "skuCount": 12,
+          "delivery": "48小时发货",
+          "craft": "UV打印",
+          "material": "TPU",
+          "score": null,
+          "components": {
+            "workflowFit": null,
+            "costEfficiency": null,
+            "logistics": null,
+            "operations": null,
+            "fulfillment": null
+          },
+          "supplyCoveragePct": 0,
+          "coverageSignals": {
+            "skuPrice": true,
+            "skuWeight": true,
+            "skuDimensions": true,
+            "craft": true,
+            "source": true,
+            "delivery": true
+          },
+          "observedCurrent": false,
+          "status": "needs_data",
+          "reasons": [
+            "同SKU供货价 ¥3",
+            "同SKU物流参考重 90g",
+            "源站承诺48小时发货"
+          ],
+          "risks": [
+            "SKU套数未明确识别，报价按该SKU整包记录，不折算单件",
+            "本轮目录未发现该商品，等待下一轮确认"
+          ]
+        }
+      ],
+      "stats": {
+        "supplyPriceCny": {
+          "min": null,
+          "median": null,
+          "max": null,
+          "count": 0
+        },
+        "referenceWeightG": {
+          "min": null,
+          "median": null,
+          "max": null,
+          "count": 0
+        },
+        "entrySupplyPriceCny": {
+          "min": null,
+          "median": null,
+          "max": null,
+          "count": 0
+        },
+        "entryReferenceWeightG": {
+          "min": null,
+          "median": null,
+          "max": null,
+          "count": 0
+        },
+        "skuCount": 0,
+        "validQuoteSkuCount": 0
+      },
+      "marketEvidence": {
+        "demand": null,
+        "competition": null,
+        "margin": null,
+        "status": "unverified"
+      },
+      "caveats": [
+        "排名比较入门SKU供给适配；全SKU范围用于查看跨度，不是销量加权平均。",
+        "来源为同一供应目录；款数不是供应商数。",
+        "运营判断分值是可调整先验，没有历史收益校准。"
+      ],
+      "playbook": {
+        "provenance": "operator_hypothesis",
+        "workflowFit": 50,
+        "operationalEase": 35,
+        "fallback": false
+      },
+      "previousRank": 27,
+      "rankChange": null,
+      "previousScore": 70.7,
+      "scoreChange": null,
+      "movement": "left_candidates"
+    },
+    {
+      "id": "rainwear",
+      "name": "骑行雨披",
+      "rank": null,
+      "score": null,
+      "status": "needs_data",
+      "productCount": 1,
+      "sourceCategories": [
+        {
+          "id": "268",
+          "name": "沙滩椅垫"
+        }
+      ],
+      "productIds": [
+        "39"
+      ],
+      "isControl": false,
+      "confidence": {
+        "supplyCoveragePct": 0,
+        "marketCoveragePct": 0,
+        "label": "供应资料覆盖率；市场证据未验证",
+        "sampleSize": 1
+      },
+      "dimensions": {
+        "workflowFit": {
+          "score": null,
+          "weight": 30,
+          "knownCount": 0,
+          "totalCount": 1,
+          "scoredProductCount": 0,
+          "basis": "运营先验 + 目录字段；逐商品得分的中位数"
+        },
+        "costEfficiency": {
+          "score": null,
+          "weight": 25,
+          "knownCount": 0,
+          "totalCount": 1,
+          "scoredProductCount": 0,
+          "basis": "逐商品选定SKU/发货字段的得分中位数"
+        },
+        "logistics": {
+          "score": null,
+          "weight": 20,
+          "knownCount": 0,
+          "totalCount": 1,
+          "scoredProductCount": 0,
+          "basis": "逐商品选定SKU/发货字段的得分中位数"
+        },
+        "operations": {
+          "score": null,
+          "weight": 20,
+          "knownCount": 0,
+          "totalCount": 1,
+          "scoredProductCount": 0,
+          "basis": "运营先验 + 目录字段；逐商品得分的中位数"
+        },
+        "fulfillment": {
+          "score": null,
+          "weight": 5,
+          "knownCount": 0,
+          "totalCount": 1,
+          "scoredProductCount": 0,
+          "basis": "逐商品选定SKU/发货字段的得分中位数"
+        }
+      },
+      "reasons": [
+        "有印花入口，但防水、穿着和功能验证负担较高。"
+      ],
+      "risks": [
+        "源站归入沙滩椅垫，已按标题纠正分组",
+        "防水性能和骑行适用主张没有证据",
+        "当前只有1款供应商品；不能代表整个市场或供应商多样性",
+        "需求、竞争、真实核价与利润证据未齐，不作为销量或盈利预测",
+        "存在报价或物流字段缺失商品，相关维度仅统计已知值"
+      ],
+      "nextSteps": [
+        "先确认实际用途并验证防水、接缝和穿着尺寸",
+        "确认报价是否包含印刷、包装与履约，按真实SKU记录完整成本",
+        "完成小样质量检查后，用小额订单记录曝光、订单、退货和贡献毛利"
+      ],
+      "recommendedProducts": [
+        {
+          "id": "39",
+          "title": "1pc  涤纶  骑行雨披",
+          "sourceUrl": "https://taojinchuhai.cn/merchant/selection/goods/39",
+          "image": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/08/08/0f8d11a2-9786-4711-a625-13591323bf4e.png",
+          "sourceCategory": {
+            "id": "268",
+            "name": "沙滩椅垫"
+          },
+          "selectedSku": {
+            "id": "166",
+            "supplyPriceCny": 35.84,
+            "weightG": 271,
+            "dimensions": {
+              "lengthCm": 32,
+              "widthCm": 26,
+              "heightCm": 4
+            },
+            "volumetricWeightG": 665.6,
+            "referenceWeightG": 665.6,
+            "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+            "specs": [
+              {
+                "name": "尺码",
+                "value": "140cmX105cm"
+              }
+            ],
+            "specLabel": "尺码：140cmX105cm",
+            "packUnits": null
+          },
+          "skus": [
+            {
+              "id": "166",
+              "supplyPriceCny": 35.84,
+              "weightG": 271,
+              "dimensions": {
+                "lengthCm": 32,
+                "widthCm": 26,
+                "heightCm": 4
+              },
+              "volumetricWeightG": 665.6,
+              "referenceWeightG": 665.6,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "尺码",
+                  "value": "140cmX105cm"
+                }
+              ],
+              "specLabel": "尺码：140cmX105cm",
+              "packUnits": null
+            }
+          ],
+          "selectedSkuPolicy": "最便宜的完整SKU；价格、实重、尺寸始终对应同一SKU。无完整SKU则只展示已有字段。",
+          "priceRangeCny": {
+            "min": 35.84,
+            "median": 35.84,
+            "max": 35.84,
+            "count": 1
+          },
+          "weightRangeG": {
+            "min": 665.6,
+            "median": 665.6,
+            "max": 665.6,
+            "count": 1
+          },
+          "skuCount": 1,
+          "delivery": "24小时发货",
+          "craft": "热转印",
+          "material": "涤纶",
+          "score": null,
+          "components": {
+            "workflowFit": null,
+            "costEfficiency": null,
+            "logistics": null,
+            "operations": null,
+            "fulfillment": null
+          },
+          "supplyCoveragePct": 0,
+          "coverageSignals": {
+            "skuPrice": true,
+            "skuWeight": true,
+            "skuDimensions": true,
+            "craft": true,
+            "source": true,
+            "delivery": true
+          },
+          "observedCurrent": false,
+          "status": "needs_data",
+          "reasons": [
+            "同SKU供货价 ¥35.84",
+            "同SKU物流参考重 665.6g",
+            "源站承诺24小时发货"
+          ],
+          "risks": [
+            "SKU套数未明确识别，报价按该SKU整包记录，不折算单件",
+            "本轮目录未发现该商品，等待下一轮确认"
+          ]
+        }
+      ],
+      "products": [
+        {
+          "id": "39",
+          "title": "1pc  涤纶  骑行雨披",
+          "sourceUrl": "https://taojinchuhai.cn/merchant/selection/goods/39",
+          "image": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/08/08/0f8d11a2-9786-4711-a625-13591323bf4e.png",
+          "sourceCategory": {
+            "id": "268",
+            "name": "沙滩椅垫"
+          },
+          "selectedSku": {
+            "id": "166",
+            "supplyPriceCny": 35.84,
+            "weightG": 271,
+            "dimensions": {
+              "lengthCm": 32,
+              "widthCm": 26,
+              "heightCm": 4
+            },
+            "volumetricWeightG": 665.6,
+            "referenceWeightG": 665.6,
+            "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+            "specs": [
+              {
+                "name": "尺码",
+                "value": "140cmX105cm"
+              }
+            ],
+            "specLabel": "尺码：140cmX105cm",
+            "packUnits": null
+          },
+          "skus": [
+            {
+              "id": "166",
+              "supplyPriceCny": 35.84,
+              "weightG": 271,
+              "dimensions": {
+                "lengthCm": 32,
+                "widthCm": 26,
+                "heightCm": 4
+              },
+              "volumetricWeightG": 665.6,
+              "referenceWeightG": 665.6,
+              "weightBasis": "max(source SKU actual weight, source SKU L×W×H/5000); package dimensions unverified",
+              "specs": [
+                {
+                  "name": "尺码",
+                  "value": "140cmX105cm"
+                }
+              ],
+              "specLabel": "尺码：140cmX105cm",
+              "packUnits": null
+            }
+          ],
+          "selectedSkuPolicy": "最便宜的完整SKU；价格、实重、尺寸始终对应同一SKU。无完整SKU则只展示已有字段。",
+          "priceRangeCny": {
+            "min": 35.84,
+            "median": 35.84,
+            "max": 35.84,
+            "count": 1
+          },
+          "weightRangeG": {
+            "min": 665.6,
+            "median": 665.6,
+            "max": 665.6,
+            "count": 1
+          },
+          "skuCount": 1,
+          "delivery": "24小时发货",
+          "craft": "热转印",
+          "material": "涤纶",
+          "score": null,
+          "components": {
+            "workflowFit": null,
+            "costEfficiency": null,
+            "logistics": null,
+            "operations": null,
+            "fulfillment": null
+          },
+          "supplyCoveragePct": 0,
+          "coverageSignals": {
+            "skuPrice": true,
+            "skuWeight": true,
+            "skuDimensions": true,
+            "craft": true,
+            "source": true,
+            "delivery": true
+          },
+          "observedCurrent": false,
+          "status": "needs_data",
+          "reasons": [
+            "同SKU供货价 ¥35.84",
+            "同SKU物流参考重 665.6g",
+            "源站承诺24小时发货"
+          ],
+          "risks": [
+            "SKU套数未明确识别，报价按该SKU整包记录，不折算单件",
+            "本轮目录未发现该商品，等待下一轮确认"
+          ]
+        }
+      ],
+      "stats": {
+        "supplyPriceCny": {
+          "min": null,
+          "median": null,
+          "max": null,
+          "count": 0
+        },
+        "referenceWeightG": {
+          "min": null,
+          "median": null,
+          "max": null,
+          "count": 0
+        },
+        "entrySupplyPriceCny": {
+          "min": null,
+          "median": null,
+          "max": null,
+          "count": 0
+        },
+        "entryReferenceWeightG": {
+          "min": null,
+          "median": null,
+          "max": null,
+          "count": 0
+        },
+        "skuCount": 0,
+        "validQuoteSkuCount": 0
+      },
+      "marketEvidence": {
+        "demand": null,
+        "competition": null,
+        "margin": null,
+        "status": "unverified"
+      },
+      "caveats": [
+        "排名比较入门SKU供给适配；全SKU范围用于查看跨度，不是销量加权平均。",
+        "来源为同一供应目录；款数不是供应商数。",
+        "运营判断分值是可调整先验，没有历史收益校准。"
+      ],
+      "playbook": {
+        "provenance": "operator_hypothesis",
+        "workflowFit": 65,
+        "operationalEase": 40,
+        "fallback": false
+      },
+      "previousRank": 36,
+      "rankChange": null,
+      "previousScore": 49.9,
+      "scoreChange": null,
+      "movement": "left_candidates"
     },
     {
       "id": "source-305",

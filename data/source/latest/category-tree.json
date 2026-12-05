@@ -10,7 +10,7 @@
       "categoryPath": null,
       "sort": 0,
       "favoriteCount": 0,
-      "goodsCount": 113,
+      "goodsCount": 111,
       "children": []
     },
     {
@@ -493,7 +493,7 @@
       "categoryPath": "72",
       "sort": 1,
       "favoriteCount": 0,
-      "goodsCount": 34,
+      "goodsCount": 33,
       "children": [
         {
           "nodeType": "CATEGORY",
@@ -837,7 +837,7 @@
           "categoryPath": "72,81",
           "sort": 4,
           "favoriteCount": 0,
-          "goodsCount": 13,
+          "goodsCount": 12,
           "children": [
             {
               "nodeType": "CATEGORY",
@@ -913,7 +913,7 @@
               "categoryPath": "72,81,268",
               "sort": 6,
               "favoriteCount": 0,
-              "goodsCount": 2,
+              "goodsCount": 1,
               "children": []
             },
             {
@@ -1948,7 +1948,7 @@
       "categoryPath": "108",
       "sort": 5,
       "favoriteCount": 0,
-      "goodsCount": 2,
+      "goodsCount": 1,
       "children": [
         {
           "nodeType": "CATEGORY",
@@ -1958,7 +1958,7 @@
           "categoryPath": "108,109",
           "sort": 0,
           "favoriteCount": 0,
-          "goodsCount": 1,
+          "goodsCount": 0,
           "children": [
             {
               "nodeType": "CATEGORY",
@@ -1968,7 +1968,7 @@
               "categoryPath": "108,109,111",
               "sort": 0,
               "favoriteCount": 0,
-              "goodsCount": 1,
+              "goodsCount": 0,
               "children": []
             },
             {
@@ -2993,8 +2993,8 @@
       ]
     }
   ],
-  "timestamp": "2026-12-04 09:09:00",
-  "traceId": "35888370a4c544bcab1d98b429b92b78",
+  "timestamp": "2026-12-05 15:50:38",
+  "traceId": "46d0dcdd4d91410f90faf424e20205c9",
   "failed": false,
   "success": true
 }

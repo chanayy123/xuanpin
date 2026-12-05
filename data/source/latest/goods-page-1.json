@@ -4,7 +4,7 @@
   "data": {
     "pageNo": 1,
     "pageSize": 100,
-    "total": 113,
+    "total": 111,
     "records": [
       {
         "goodsId": 129,
@@ -1471,30 +1471,6 @@
         "shareUrl": "/merchant/selection/goods/63"
       },
       {
-        "goodsId": 61,
-        "goodsTitle": "1PC   TPU定制  半包软壳（多型号可选）",
-        "status": 1,
-        "coverImageUrl": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/07/22/10fb5d20-5079-46ea-80c9-de3df999ad00.png",
-        "carouselImageUrl": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/07/22/10fb5d20-5079-46ea-80c9-de3df999ad00.png",
-        "priceMin": 3,
-        "priceMax": 3,
-        "weightMin": 24.11,
-        "weightMax": 30.31,
-        "deliveryTime": 1,
-        "deliveryTimeText": "48小时发货",
-        "selfDeliveryWarehouse": 2,
-        "selfDeliveryWarehouseText": "广东仓自送",
-        "platformIds": [
-          1
-        ],
-        "platformNames": [
-          "Temu"
-        ],
-        "multiPlatform": false,
-        "favorite": false,
-        "shareUrl": "/merchant/selection/goods/61"
-      },
-      {
         "goodsId": 60,
         "goodsTitle": "1PC   节日  车库门帘",
         "status": 1,
@@ -1975,30 +1951,6 @@
         "shareUrl": "/merchant/selection/goods/40"
       },
       {
-        "goodsId": 39,
-        "goodsTitle": "1pc  涤纶  骑行雨披",
-        "status": 1,
-        "coverImageUrl": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/08/08/0f8d11a2-9786-4711-a625-13591323bf4e.png",
-        "carouselImageUrl": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/08/08/de5beb32-a211-462a-9033-296b4f0b5ed4.jpg",
-        "priceMin": 35.84,
-        "priceMax": 35.84,
-        "weightMin": 271,
-        "weightMax": 271,
-        "deliveryTime": 0,
-        "deliveryTimeText": "24小时发货",
-        "selfDeliveryWarehouse": 1,
-        "selfDeliveryWarehouseText": "义乌仓自送",
-        "platformIds": [
-          1
-        ],
-        "platformNames": [
-          "Temu"
-        ],
-        "multiPlatform": false,
-        "favorite": false,
-        "shareUrl": "/merchant/selection/goods/39"
-      },
-      {
         "goodsId": 38,
         "goodsTitle": "1PC  涤纶  休闲桌椅马蹄垫",
         "status": 1,
@@ -2405,12 +2357,60 @@
         "multiPlatform": false,
         "favorite": false,
         "shareUrl": "/merchant/selection/goods/18"
+      },
+      {
+        "goodsId": 17,
+        "goodsTitle": "常用 涤纶 矩形眼镜布",
+        "status": 1,
+        "coverImageUrl": "https://cdn.taojinchuhai.cn/public/prod/product/202606/07/2772/c0fddd1e-e6c4-4bbb-984f-8151fe99da22.jpg",
+        "carouselImageUrl": "https://cdn.taojinchuhai.cn/public/prod/product/202606/07/2772/c0fddd1e-e6c4-4bbb-984f-8151fe99da22.jpg",
+        "priceMin": 2.1,
+        "priceMax": 16.2,
+        "weightMin": 15,
+        "weightMax": 100,
+        "deliveryTime": 0,
+        "deliveryTimeText": "24小时发货",
+        "selfDeliveryWarehouse": 1,
+        "selfDeliveryWarehouseText": "义乌仓自送",
+        "platformIds": [
+          1
+        ],
+        "platformNames": [
+          "Temu"
+        ],
+        "multiPlatform": false,
+        "favorite": false,
+        "shareUrl": "/merchant/selection/goods/17"
+      },
+      {
+        "goodsId": 16,
+        "goodsTitle": "1PC   涤纶  走廊毯",
+        "status": 1,
+        "coverImageUrl": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/10/27/b253e48a-4d72-4a27-a73a-db8182857263.png",
+        "carouselImageUrl": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/10/26/f2bb21b9-d1dc-476a-b670-130c008d8b92.jpg",
+        "priceMin": 24,
+        "priceMax": 52.6,
+        "weightMin": 660,
+        "weightMax": 1100,
+        "deliveryTime": 0,
+        "deliveryTimeText": "24小时发货",
+        "selfDeliveryWarehouse": 1,
+        "selfDeliveryWarehouseText": "义乌仓自送",
+        "platformIds": [
+          1
+        ],
+        "platformNames": [
+          "Temu"
+        ],
+        "multiPlatform": false,
+        "favorite": false,
+        "shareUrl": "/merchant/selection/goods/16"
       }
     ],
     "empty": false
   },
-  "timestamp": "2026-12-04 09:09:00",
-  "traceId": "a9aebf17fd624cc3b15a903ed1e3b9de",
+  "timestamp": "2026-12-05 15:50:39",
+  "traceId": "62a5766b9f524a8d8ddc73ccf3219f4e",
   "failed": false,
   "success": true
 }

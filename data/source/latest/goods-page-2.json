@@ -4,56 +4,8 @@
   "data": {
     "pageNo": 2,
     "pageSize": 100,
-    "total": 113,
+    "total": 111,
     "records": [
-      {
-        "goodsId": 17,
-        "goodsTitle": "常用 涤纶 矩形眼镜布",
-        "status": 1,
-        "coverImageUrl": "https://cdn.taojinchuhai.cn/public/prod/product/202606/07/2772/c0fddd1e-e6c4-4bbb-984f-8151fe99da22.jpg",
-        "carouselImageUrl": "https://cdn.taojinchuhai.cn/public/prod/product/202606/07/2772/c0fddd1e-e6c4-4bbb-984f-8151fe99da22.jpg",
-        "priceMin": 2.1,
-        "priceMax": 16.2,
-        "weightMin": 15,
-        "weightMax": 100,
-        "deliveryTime": 0,
-        "deliveryTimeText": "24小时发货",
-        "selfDeliveryWarehouse": 1,
-        "selfDeliveryWarehouseText": "义乌仓自送",
-        "platformIds": [
-          1
-        ],
-        "platformNames": [
-          "Temu"
-        ],
-        "multiPlatform": false,
-        "favorite": false,
-        "shareUrl": "/merchant/selection/goods/17"
-      },
-      {
-        "goodsId": 16,
-        "goodsTitle": "1PC   涤纶  走廊毯",
-        "status": 1,
-        "coverImageUrl": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/10/27/b253e48a-4d72-4a27-a73a-db8182857263.png",
-        "carouselImageUrl": "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/10/26/f2bb21b9-d1dc-476a-b670-130c008d8b92.jpg",
-        "priceMin": 24,
-        "priceMax": 52.6,
-        "weightMin": 660,
-        "weightMax": 1100,
-        "deliveryTime": 0,
-        "deliveryTimeText": "24小时发货",
-        "selfDeliveryWarehouse": 1,
-        "selfDeliveryWarehouseText": "义乌仓自送",
-        "platformIds": [
-          1
-        ],
-        "platformNames": [
-          "Temu"
-        ],
-        "multiPlatform": false,
-        "favorite": false,
-        "shareUrl": "/merchant/selection/goods/16"
-      },
       {
         "goodsId": 14,
         "goodsTitle": "1PC/10PCS   涤纶  楼梯垫",
@@ -321,8 +273,8 @@
     ],
     "empty": false
   },
-  "timestamp": "2026-12-04 09:09:00",
-  "traceId": "0cb7b8e8294d4748a01dc37ddec6a31c",
+  "timestamp": "2026-12-05 15:50:39",
+  "traceId": "47a7b7f439524a2a9d3ad5477f6c614e",
   "failed": false,
   "success": true
 }

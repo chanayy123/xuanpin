@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "source": "https://taojinchuhai.cn/merchant/selection",
-  "sourceTotal": 113,
+  "sourceTotal": 111,
   "activeCount": 113,
-  "generatedAt": "2026-12-02T21:36:24.360Z",
-  "catalogHash": "d41bbf6b1ee3c880283fe96c65d3d01d70d0dd7c4d8d1c15a18f4591600086ca",
+  "generatedAt": "2026-12-05T07:50:37.837Z",
+  "catalogHash": "ea541767563574fd2f8906b97767862f40cc51d35be0e133deb718fc7cb66817",
   "categories": [
     {
       "nodeType": "ALL",
@@ -14,7 +14,7 @@
       "categoryPath": null,
       "sort": 0,
       "favoriteCount": 0,
-      "goodsCount": 113,
+      "goodsCount": 111,
       "children": []
     },
     {
@@ -497,7 +497,7 @@
       "categoryPath": "72",
       "sort": 1,
       "favoriteCount": 0,
-      "goodsCount": 34,
+      "goodsCount": 33,
       "children": [
         {
           "nodeType": "CATEGORY",
@@ -841,7 +841,7 @@
           "categoryPath": "72,81",
           "sort": 4,
           "favoriteCount": 0,
-          "goodsCount": 13,
+          "goodsCount": 12,
           "children": [
             {
               "nodeType": "CATEGORY",
@@ -917,7 +917,7 @@
               "categoryPath": "72,81,268",
               "sort": 6,
               "favoriteCount": 0,
-              "goodsCount": 2,
+              "goodsCount": 1,
               "children": []
             },
             {
@@ -1952,7 +1952,7 @@
       "categoryPath": "108",
       "sort": 5,
       "favoriteCount": 0,
-      "goodsCount": 2,
+      "goodsCount": 1,
       "children": [
         {
           "nodeType": "CATEGORY",
@@ -1962,7 +1962,7 @@
           "categoryPath": "108,109",
           "sort": 0,
           "favoriteCount": 0,
-          "goodsCount": 1,
+          "goodsCount": 0,
           "children": [
             {
               "nodeType": "CATEGORY",
@@ -1972,7 +1972,7 @@
               "categoryPath": "108,109,111",
               "sort": 0,
               "favoriteCount": 0,
-              "goodsCount": 1,
+              "goodsCount": 0,
               "children": []
             },
             {
@@ -4477,8 +4477,7 @@
         "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/10/21/9aa07152-01d7-4395-b3ac-411f034df0d6.jpg",
         "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/10/21/a6e62ad5-c102-49be-9f60-92777db67588.jpg",
         "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/10/21/74ade335-c19d-44e3-8937-ed8552aeda57.jpg",
-        "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/10/21/d5272ff3-3dd8-4989-b9e3-f5444f815c44.jpg",
-        "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/10/21/28bfd233-af7d-4c30-bcff-7fa28db834fa.png"
+        "https://cdn.taojinchuhai.cn/v2/product/goods-image/2026/10/21/d5272ff3-3dd8-4989-b9e3-f5444f815c44.jpg"
       ],
       "skus": [
         {
@@ -4557,7 +4556,7 @@
         "estimatedMargin": null
       },
       "firstSeenAt": "2026-10-21T04:51:43.722Z",
-      "lastChangedAt": "2026-11-18T07:31:41.420Z"
+      "lastChangedAt": "2026-12-05T07:50:37.837Z"
     },
     {
       "id": "114",
@@ -11102,7 +11101,7 @@
       ],
       "sourceUrl": "https://taojinchuhai.cn/merchant/selection/goods/61",
       "active": true,
-      "missingRuns": 0,
+      "missingRuns": 1,
       "assessment": {
         "score": 95,
         "status": "可优先测款",
@@ -11123,7 +11122,8 @@
           "价格、重量、尺寸、类目和 SKU 数据完整"
         ],
         "risks": [
-          "48小时发货，时效竞争力一般"
+          "48小时发货，时效竞争力一般",
+          "本次同步未发现，等待下一次确认"
         ],
         "marketEvidence": null,
         "marketPriceUsd": null,
@@ -13761,7 +13761,7 @@
       ],
       "sourceUrl": "https://taojinchuhai.cn/merchant/selection/goods/39",
       "active": true,
-      "missingRuns": 0,
+      "missingRuns": 1,
       "assessment": {
         "score": 70,
         "status": "普通测款",
@@ -13782,7 +13782,8 @@
         ],
         "risks": [
           "最大计费重量约 665.6g，需重点核算物流",
-          "最低供货价 ¥35.84，测试预算相对较高"
+          "最低供货价 ¥35.84，测试预算相对较高",
+          "本次同步未发现，等待下一次确认"
         ],
         "marketEvidence": null,
         "marketPriceUsd": null,
