@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "status": "success",
+  "status": "failed",
   "startedAt": "2026-12-05T07:50:37.837Z",
   "completedAt": "2026-12-05T07:50:48.547Z",
   "lastSuccessAt": "2026-12-05T07:50:48.547Z",
@@ -11,5 +11,7 @@
   "catalogChanged": true,
   "changeCount": 3,
   "catalogHash": "ea541767563574fd2f8906b97767862f40cc51d35be0e133deb718fc7cb66817",
-  "warnings": []
+  "warnings": [],
+  "lastAttemptAt": "2026-12-06T07:38:24.402Z",
+  "error": "test: 命令退出码 1"
 }
