@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "status": "failed",
-  "startedAt": "2026-12-29T07:49:39.284Z",
-  "completedAt": "2026-12-29T07:49:49.896Z",
+  "startedAt": "2026-12-30T06:33:51.804Z",
+  "completedAt": "2026-12-30T06:34:02.200Z",
   "lastSuccessAt": "2026-12-05T07:50:49.088Z",
   "failureStage": "test",
   "error": "命令退出码 1",
@@ -21,8 +21,8 @@
     "applicationUrl": "https://github.com/chanayy123/xuanpin/actions/workflows/sync-catalog.yml?query=branch%3Afeature%2Fcatalog-sync-dashboard"
   },
   "run": {
-    "id": "52470695094",
-    "url": "https://github.com/chanayy123/xuanpin/actions/runs/52470695094",
+    "id": "52695597411",
+    "url": "https://github.com/chanayy123/xuanpin/actions/runs/52695597411",
     "event": "workflow_dispatch"
   },
   "sources": {
